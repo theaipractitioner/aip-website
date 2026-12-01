@@ -19,11 +19,12 @@
      Teal Deep is 5.15:1 and carries teal TEXT at body and small sizes. It also
      doubles as the primary button hover fill, which is where it started. */
   --color-aip-teal-deep: #1a7a73; /* teal text below 18.66px; primary btn hover */
+  --color-aip-teal-dark: #135c57; /* primary btn hover */
   --color-aip-teal-tint: #e8f4f3; /* secondary button hover fill; surface wash */
 
   /* Fonts */
-  --font-heading: "Fraunces", Georgia, serif;
-  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-heading: "Fraunces Variable", "Fraunces", Georgia, serif;
+  --font-body: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", system-ui, sans-serif;
 
   /* Type scale */
   --text-display: 4rem; /* 64px */
@@ -171,7 +172,7 @@
   /* Everything after the closing rule is source attribution: smaller, quieter. */
   .post-body hr ~ p {
     font-size: 14px;
-    color: color-mix(in srgb, var(--color-aip-grey) 70%, transparent);
+    color: var(--color-aip-grey);
   }
 
   .post-body strong {

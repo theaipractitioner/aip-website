@@ -28,7 +28,7 @@ const services = [
   },
   {
     title: "Small Group Workshop",
-    text: "The same half day for four or five people. Small enough to stay hands-on, and often the right first step before committing a whole department.",
+    text: "The same half day for up to five people. Small enough to stay hands-on, and often the right first step before committing a whole department.",
     meta: "$1,750 · up to 5 people",
   },
   {
@@ -49,7 +49,7 @@ const credibility = [
   },
   {
     heading: "Forty-five years of leading change",
-    text: "Theatre, thirteen years at Ericsson across Southeast Asia, then film. The technology is new. Getting people to work differently is not.",
+    text: "Theatre, thirteen years at Ericsson across South and Southeast Asia, then film. The technology is new. Getting people to work differently is not.",
   },
 ];
 ---
@@ -83,7 +83,7 @@ const credibility = [
             <Button variant="primary" href={booking.discoveryCall}>
               Book a free discovery call
             </Button>
-            <Button variant="secondary" href="/services">
+            <Button variant="secondary" href="/services/">
               See services and pricing
             </Button>
           </div>
@@ -96,6 +96,10 @@ const credibility = [
             alt={`${FOUNDER}, founder of ${TRADING_NAME}`}
             width={1200}
             height={900}
+            widths={[480, 800, 1200]}
+            sizes="(min-width: 768px) 50vw, calc(100vw - 48px)"
+            loading="eager"
+            fetchpriority="high"
             class="w-full h-full object-contain"
           />
         </div>
@@ -155,7 +159,7 @@ const credibility = [
         }
       </div>
       <div class="text-center mt-10">
-        <Button variant="secondary" href="/services">
+        <Button variant="secondary" href="/services/">
           See all services and pricing
         </Button>
       </div>
@@ -187,7 +191,7 @@ const credibility = [
         }
       </div>
       <div class="text-center mt-12">
-        <Button variant="secondary" href="/about">Read the full story</Button>
+        <Button variant="secondary" href="/about/">Read the full story</Button>
       </div>
     </div>
   </section>

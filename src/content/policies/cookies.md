@@ -6,7 +6,7 @@ effectiveDate: 1 September 2026
 nextReview: "1 September 2027, or sooner on material change, and after any material website or supplier change"
 owner: "Tim Parkin, Director"
 appliesTo: "theaipractitioner.ai and any cookies or similar technologies it uses"
-summary: "What this site stores on your device. At the time of writing it sets no cookies at all and carries no analytics or tracking."
+summary: "What this site stores on your device. It sets no cookies and uses cookieless Cloudflare Web Analytics."
 group: "legal"
 order: 2
 ---

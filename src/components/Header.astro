@@ -13,7 +13,7 @@ import { booking, visibleNavLinks as navLinks } from "../config/site";
     </a>
 
     <!-- Desktop nav -->
-    <nav class="hidden md:flex items-center gap-8">
+    <nav class="hidden lg:flex items-center gap-8">
       {
         navLinks.map((link) => (
           <a
@@ -35,7 +35,8 @@ import { booking, visibleNavLinks as navLinks } from "../config/site";
       type="button"
       aria-label="Toggle menu"
       aria-expanded="false"
-      class="md:hidden flex flex-col justify-center gap-[5px] w-8 h-8"
+      aria-controls="mobile-menu"
+      class="lg:hidden flex flex-col justify-center gap-[5px] w-8 h-8"
     >
       <span class="block h-[2px] w-6 bg-aip-navy"></span>
       <span class="block h-[2px] w-6 bg-aip-navy"></span>
@@ -46,7 +47,7 @@ import { booking, visibleNavLinks as navLinks } from "../config/site";
   <!-- Mobile menu panel -->
   <nav
     id="mobile-menu"
-    class="hidden md:hidden border-t border-aip-cloud bg-aip-white"
+    class="hidden lg:hidden border-t border-aip-cloud bg-aip-white"
   >
     <div class="mx-auto max-w-[1200px] px-6 py-4 flex flex-col gap-4">
       {
@@ -72,5 +73,11 @@ import { booking, visibleNavLinks as navLinks } from "../config/site";
   toggle?.addEventListener("click", () => {
     const open = menu?.classList.toggle("hidden");
     toggle.setAttribute("aria-expanded", String(open === false));
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || menu?.classList.contains("hidden")) return;
+    menu?.classList.add("hidden");
+    toggle?.setAttribute("aria-expanded", "false");
+    toggle?.focus();
   });
 </script>

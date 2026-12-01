@@ -33,7 +33,7 @@ const recent = (await getPublishedPosts()).slice(0, 3);
 
       <div class="flex flex-wrap gap-3 mt-8">
         <Button href="/">Back to the homepage</Button>
-        <Button href="/blog" variant="secondary">Read the blog</Button>
+        <Button href="/blog/" variant="secondary">Read the blog</Button>
       </div>
     </div>
   </section>
@@ -49,7 +49,7 @@ const recent = (await getPublishedPosts()).slice(0, 3);
             {recent.map((post) => (
               <li>
                 <a
-                  href={`/blog/${post.id}`}
+                  href={`/blog/${post.id}/`}
                   class="font-heading font-semibold text-h4 text-aip-navy hover:text-aip-teal-deep transition-colors no-underline"
                 >
                   {post.data.title}

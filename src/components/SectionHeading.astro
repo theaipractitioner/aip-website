@@ -6,6 +6,8 @@ interface Props {
   subtext?: string;
   align?: "left" | "center";
   class?: string;
+  /** Use "h1" where this is the page heading. */
+  as?: "h1" | "h2";
 }
 const {
   eyebrow,
@@ -13,6 +15,7 @@ const {
   subtext,
   align = "left",
   class: className = "",
+  as: Heading = "h2",
 } = Astro.props;
 const alignCls = align === "center" ? "text-center mx-auto" : "";
 ---
@@ -30,14 +33,14 @@ const alignCls = align === "center" ? "text-center mx-auto" : "";
       </p>
     )
   }
-  <h2
+  <Heading
     class:list={[
       "font-heading font-bold text-[26px] md:text-h2 leading-[1.2] text-aip-navy",
       align === "center" ? "text-center" : "",
     ]}
   >
     {heading}
-  </h2>
+  </Heading>
   {
     subtext && (
       <p

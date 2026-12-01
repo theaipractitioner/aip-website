@@ -119,5 +119,5 @@ plenty have thought less of one for a page that promised something it could not 
 
 ---
 
-*The site is at [theaipractitioner.ai](https://theaipractitioner.ai). The 1:1 session, From Curious
-to Capable, is now bookable at $175.*
+*The site is at [theaipractitioner.ai](https://theaipractitioner.ai). The One-to-One Coaching session
+is now bookable at $175.*

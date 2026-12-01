@@ -33,7 +33,7 @@ const career = [
   },
   {
     period: "13 years",
-    heading: "Ericsson, across Southeast Asia",
+    heading: "Ericsson, across South and Southeast Asia",
     text: "Thirteen years in senior management at Ericsson, working in Bangladesh, Malaysia, Vietnam and the Philippines. Large organisations, complex change, and teams who had every reason to be sceptical of the latest thing head office was enthusiastic about.",
   },
   {
@@ -51,7 +51,7 @@ const career = [
 const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": `${SITE_URL}/about#person`,
+  "@id": `${SITE_URL}/about/#person`,
   name: FOUNDER,
   jobTitle: "AI Trainer and Consultant",
   description:
@@ -75,7 +75,7 @@ const personSchema = {
 
 <BaseLayout
   title={`About Tim Parkin | ${TRADING_NAME}`}
-  description="Tim Parkin learned AI from scratch at 70, with no technical background, after 45 years leading people through change in theatre, at Ericsson across Southeast Asia, and in film. Based in Siem Reap, Cambodia."
+  description="Tim Parkin learned AI from scratch at 70, with no technical background, after 45 years leading people through change in theatre, at Ericsson across South and Southeast Asia, and in film. Based in Siem Reap, Cambodia."
   schema={personSchema}
 >
   <!-- 1. Hero (White) -->
@@ -120,6 +120,10 @@ const personSchema = {
             alt={`${FOUNDER}, founder of ${TRADING_NAME}`}
             width={800}
             height={1000}
+            widths={[400, 600, 800]}
+            sizes="(min-width: 768px) 50vw, calc(100vw - 48px)"
+            loading="eager"
+            fetchpriority="high"
             class="w-full h-full object-cover"
           />
         </div>

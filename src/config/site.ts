@@ -149,12 +149,12 @@ export const booking = {
 /* ------------------------------------------------------------------ */
 
 export const navLinks = [
-  { label: "About", href: "/about", softLaunch: true },
-  { label: "Services", href: "/services", softLaunch: true },
-  { label: "FAQ", href: "/faq", softLaunch: true },
-  { label: "Book", href: "/book", softLaunch: true },
-  { label: "Blog", href: "/blog", softLaunch: true },
-  { label: "Contact", href: "/contact", softLaunch: true },
+  { label: "About", href: "/about/", softLaunch: true },
+  { label: "Services", href: "/services/", softLaunch: true },
+  { label: "FAQ", href: "/faq/", softLaunch: true },
+  { label: "Book", href: "/book/", softLaunch: true },
+  { label: "Blog", href: "/blog/", softLaunch: true },
+  { label: "Contact", href: "/contact/", softLaunch: true },
 ];
 
 /** The links to render now. */

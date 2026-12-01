@@ -44,8 +44,8 @@ DOCS = [
         path=f"{T1}/AIP-PS-002-Cookie-Policy-v1.0.docx",
         group="legal",
         order=2,
-        summary="What this site stores on your device. At the time of writing it "
-                "sets no cookies at all and carries no analytics or tracking.",
+        summary="What this site stores on your device. It sets no cookies and "
+                "uses cookieless Cloudflare Web Analytics.",
     ),
     dict(
         slug="data-protection",
