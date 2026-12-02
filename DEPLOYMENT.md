@@ -251,6 +251,8 @@ command: setting it to `astro build` would silently skip every check in
 | Name | Where | Secret | Required for |
 |---|---|---|---|
 | `NOTION_TOKEN` | Cloudflare Pages | Yes | Contact form |
+| `RESEND_API_KEY` | Cloudflare Pages | Yes | Enquiry notification email to info@ (no key, no email) |
+| `NOTIFY_TO` / `NOTIFY_FROM` | Cloudflare Pages | No | Override recipient / sender |
 | `NOTION_CONTACTS_DB_ID` | Cloudflare Pages | No | Optional override; defaults to DB01 |
 | `NOTION_INTERACTIONS_DB_ID` | Cloudflare Pages | No | Optional override; defaults to DB05 |
 

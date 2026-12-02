@@ -15,6 +15,19 @@
 /*  the visitor still gets a success response — losing the touchpoint  */
 /*  log is recoverable, losing the lead is not.                        */
 /*                                                                     */
+/*  After the CRM write, a notification email is sent to the enquiries */
+/*  inbox through Resend, so a new enquiry shows up where Tim already  */
+/*  looks. It is best-effort: if it is not configured or fails, the    */
+/*  enquiry is still saved and the visitor still sees success. The     */
+/*  failure is logged. Reply-To is the visitor, so Reply just works.   */
+/*                                                                     */
+/*  OPTIONAL environment variables (without the key, no email is sent) */
+/*                                                                     */
+/*    RESEND_API_KEY   Resend API key (starts re_), as a Secret        */
+/*    NOTIFY_TO        Recipient, default info@theaipractitioner.ai    */
+/*    NOTIFY_FROM      Sender on the verified domain, default          */
+/*                     "AIP website <enquiries@theaipractitioner.ai>"  */
+/*                                                                     */
 /*  REQUIRED environment variable, set in the Cloudflare Pages         */
 /*  dashboard under Settings → Environment variables. Never commit it. */
 /*                                                                     */
@@ -30,6 +43,9 @@
 
 interface Env {
   NOTION_TOKEN: string;
+  RESEND_API_KEY?: string;
+  NOTIFY_TO?: string;
+  NOTIFY_FROM?: string;
   NOTION_CONTACTS_DB_ID?: string;
   NOTION_INTERACTIONS_DB_ID?: string;
 }
@@ -45,7 +61,7 @@ const NOTION_VERSION = "2022-06-28";
    CRM's Databases page. Only existing options are used. */
 const CONTACT_STATUS = "Prospect"; // DB01 Status
 const CONTACT_SOURCE = "Inbound"; // DB01 Source
-const INTERACTION_TYPE = "Other"; // DB05 Type — no "Website" option exists
+const INTERACTION_TYPE = "Website Enquiry"; // DB05 Type
 const INTERACTION_OUTCOME = "Pending"; // DB05 Outcome
 
 const json = (body: unknown, status: number) =>
@@ -71,6 +87,49 @@ const notion = (env: Env, body: unknown) =>
     },
     body: JSON.stringify(body),
   });
+
+/** Plain-text notification. Never throws: the enquiry is already saved. */
+const notify = async (
+  env: Env,
+  f: { name: string; email: string; organisation: string; message: string },
+  crmOk: boolean
+) => {
+  if (!env.RESEND_API_KEY) {
+    console.error("contact: RESEND_API_KEY not set, no notification sent");
+    return;
+  }
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        authorization: `Bearer ${env.RESEND_API_KEY}`,
+        "content-type": "application/json",
+      },
+      body: JSON.stringify({
+        from: env.NOTIFY_FROM ?? "AIP website <enquiries@theaipractitioner.ai>",
+        to: [env.NOTIFY_TO ?? "info@theaipractitioner.ai"],
+        reply_to: f.email,
+        subject: `Website enquiry from ${f.name.slice(0, 100)}`,
+        text: [
+          `Name: ${f.name}`,
+          `Email: ${f.email}`,
+          `Organisation: ${f.organisation || "(not given)"}`,
+          "",
+          f.message,
+          "",
+          crmOk
+            ? "Saved to the CRM (DB01 Contacts and DB05 Interactions)."
+            : "NOT saved to the CRM. Add it by hand.",
+        ].join("\n"),
+      }),
+    });
+    if (!res.ok) {
+      console.error("contact: notification failed", res.status, await res.text());
+    }
+  } catch (err) {
+    console.error("contact: notification threw", err);
+  }
+};
 
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   // A plain HTML form post (JavaScript off) is answered with a redirect back
@@ -152,6 +211,8 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
       contactRes.status,
       await contactRes.text()
     );
+    // The lead must not be lost: email it anyway, then report the failure.
+    await notify(env, { name, email, organisation, message }, false);
     return reply({ ok: false, error: "upstream" }, 502);
   }
 
@@ -197,5 +258,6 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     }
   }
 
+  await notify(env, { name, email, organisation, message }, true);
   return reply({ ok: true }, 200);
 };
