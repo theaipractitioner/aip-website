@@ -73,18 +73,32 @@ const notion = (env: Env, body: unknown) =>
   });
 
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
+  // A plain HTML form post (JavaScript off) is answered with a redirect back
+  // to the contact page, whose #sent and #error messages show on their own.
+  // The page script sends JSON and gets JSON, exactly as before.
+  const isForm = (request.headers.get("content-type") ?? "").includes("form");
+  const reply = (payload: { ok: boolean; error?: string }, status: number) =>
+    isForm
+      ? new Response(null, {
+          status: 303,
+          headers: { Location: payload.ok ? "/contact/#sent" : "/contact/#error" },
+        })
+      : json(payload, status);
+
   if (!env.NOTION_TOKEN) {
     // Our misconfiguration, not the visitor's. Say so, so the page can
     // show the email address instead of pretending the enquiry landed.
     console.error("contact: NOTION_TOKEN not set");
-    return json({ ok: false, error: "unconfigured" }, 503);
+    return reply({ ok: false, error: "unconfigured" }, 503);
   }
 
   let data: Record<string, unknown>;
   try {
-    data = await request.json();
+    data = isForm
+      ? Object.fromEntries(await request.formData())
+      : await request.json();
   } catch {
-    return json({ ok: false, error: "invalid_json" }, 400);
+    return reply({ ok: false, error: "invalid_json" }, 400);
   }
 
   const name = String(data.name ?? "").trim();
@@ -93,13 +107,13 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   const organisation = String(data.organisation ?? "").trim();
   // Honeypot: a real person never fills a field they cannot see. Return
   // success so the bot moves on, but write nothing.
-  if (String(data.website ?? "").trim()) return json({ ok: true }, 200);
+  if (String(data.website ?? "").trim()) return reply({ ok: true }, 200);
 
   if (!name || !email || !message) {
-    return json({ ok: false, error: "missing_fields" }, 400);
+    return reply({ ok: false, error: "missing_fields" }, 400);
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) {
-    return json({ ok: false, error: "invalid_email" }, 400);
+    return reply({ ok: false, error: "invalid_email" }, 400);
   }
 
   /* DB01 Organisation is a RELATION to DB02, so a typed-in company name
@@ -138,7 +152,7 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
       contactRes.status,
       await contactRes.text()
     );
-    return json({ ok: false, error: "upstream" }, 502);
+    return reply({ ok: false, error: "upstream" }, 502);
   }
 
   const contact = (await contactRes.json()) as { id?: string };
@@ -183,5 +197,5 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     }
   }
 
-  return json({ ok: true }, 200);
+  return reply({ ok: true }, 200);
 };

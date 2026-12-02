@@ -83,3 +83,20 @@ export async function getMonthGroups(now: Date = new Date()): Promise<MonthGroup
     .sort(([a], [b]) => (a < b ? 1 : -1))
     .map(([key, posts]) => ({ key, label: monthLabel(key), posts }));
 }
+
+/** Up to `count` other published posts most like `post`: shared tags weigh most,
+ *  then the same category, then recency. Future-dated posts never appear. */
+export async function getRelatedPosts(post: Post, count = 3): Promise<Post[]> {
+  const tags = new Set(post.data.tags);
+  return (await getPublishedPosts())
+    .filter((p) => p.id !== post.id)
+    .map((p) => ({
+      p,
+      score:
+        2 * p.data.tags.filter((t) => tags.has(t)).length +
+        (p.data.category === post.data.category ? 1 : 0),
+    }))
+    .sort((a, b) => b.score - a.score || b.p.data.publishDate.valueOf() - a.p.data.publishDate.valueOf())
+    .slice(0, count)
+    .map(({ p }) => p);
+}

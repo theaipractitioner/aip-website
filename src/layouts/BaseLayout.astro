@@ -11,9 +11,9 @@ import {
   CONTACT_EMAIL,
   FOUNDER,
   LEGAL_NAME,
+  LINKEDIN_URL,
   SOCIAL_PROFILES,
   LOCATION,
-  REGISTERED_OFFICE,
   SITE_URL,
   TRADING_NAME,
 } from "../config/site";
@@ -27,6 +27,10 @@ interface Props {
   schema?: Record<string, unknown> | Record<string, unknown>[];
   /** Set true to keep a page out of search results while it is unfinished. */
   noindex?: boolean;
+  /** "article" for blog posts, with the real publish and edit times. */
+  ogType?: "website" | "article";
+  publishedTime?: Date;
+  modifiedTime?: Date;
 }
 
 const {
@@ -35,6 +39,9 @@ const {
   image = "/share-default.png",
   schema,
   noindex = false,
+  ogType = "website",
+  publishedTime,
+  modifiedTime,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site ?? SITE_URL);
@@ -52,18 +59,20 @@ const organizationSchema = {
   url: SITE_URL,
   email: CONTACT_EMAIL,
   logo: new URL("/logo-avatar.png", SITE_URL).href,
+  image: new URL("/share-default.png", SITE_URL).href,
   // Every profile the business runs. This is how a search engine knows the
   // LinkedIn and Facebook pages are the same organisation as this site, so
   // it is built from the same list the footer renders.
-  sameAs: SOCIAL_PROFILES.map((p) => p.url),
+  // The personal LinkedIn profile belongs to the Person, not the Organization.
+  sameAs: SOCIAL_PROFILES.map((p) => p.url).filter((u) => u !== LINKEDIN_URL),
   founder: {
     "@type": "Person",
     "@id": `${SITE_URL}/about/#person`,
     name: FOUNDER,
   },
   // `address` is where the business actually operates from. The registered
-  // office in England is a different fact, carried separately below and
-  // stated in full in the footer — do not collapse the two.
+  // office in England is a different fact, stated in full in the footer and
+  // deliberately not part of this markup — do not collapse the two.
   address: {
     "@type": "PostalAddress",
     addressLocality: LOCATION.city,
@@ -73,18 +82,6 @@ const organizationSchema = {
     "@type": "PropertyValue",
     name: "UK company number",
     value: COMPANY_NUMBER,
-  },
-  location: {
-    "@type": "Place",
-    name: "Registered office",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: REGISTERED_OFFICE.street,
-      addressLocality: REGISTERED_OFFICE.town,
-      addressRegion: REGISTERED_OFFICE.county,
-      postalCode: REGISTERED_OFFICE.postcode,
-      addressCountry: "GB",
-    },
   },
 };
 
@@ -105,7 +102,9 @@ const allSchemas = [organizationSchema, ...pageSchemas];
     {noindex && <meta name="robots" content="noindex, nofollow" />}
 
     <!-- Open Graph -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
+    {publishedTime && <meta property="article:published_time" content={publishedTime.toISOString()} />}
+    {modifiedTime && <meta property="article:modified_time" content={modifiedTime.toISOString()} />}
     <meta property="og:site_name" content={TRADING_NAME} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

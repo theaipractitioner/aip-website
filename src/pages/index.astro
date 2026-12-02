@@ -3,7 +3,7 @@ import { Image } from "astro:assets";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Button from "../components/Button.astro";
 import SectionHeading from "../components/SectionHeading.astro";
-import { ANCHOR_PHRASE, FOUNDER, TRADING_NAME, booking } from "../config/site";
+import { ANCHOR_PHRASE, FOUNDER, SITE_URL, TRADING_NAME, booking } from "../config/site";
 import timParkinHero from "../assets/tim-parkin-hero.png";
 
 /* ------------------------------------------------------------------ */
@@ -19,6 +19,16 @@ import timParkinHero from "../assets/tim-parkin-hero.png";
 /*  (§1.4). Replace that section with real testimonials once they      */
 /*  exist — do not reinstate the placeholder markup.                   */
 /* ------------------------------------------------------------------ */
+
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${SITE_URL}/#website`,
+  name: TRADING_NAME,
+  url: `${SITE_URL}/`,
+  inLanguage: "en-GB",
+  publisher: { "@id": `${SITE_URL}/#organization` },
+};
 
 const services = [
   {
@@ -54,7 +64,10 @@ const credibility = [
 ];
 ---
 
-<BaseLayout title={`${TRADING_NAME} | ${ANCHOR_PHRASE}`}>
+<BaseLayout
+  title={`AI Training for Managers and Their Teams | ${TRADING_NAME}`}
+  schema={websiteSchema}
+>
   <!-- 1. Hero (White) -->
   <section class="bg-aip-white">
     <div class="mx-auto max-w-[1200px] px-6 py-20 md:py-28">
@@ -87,6 +100,15 @@ const credibility = [
               See services and pricing
             </Button>
           </div>
+          <p class="font-body font-light text-[15px] text-aip-grey mt-8 max-w-[560px]">
+            The AI Practitioner is an AI training and consultancy practice
+            founded by <a href="/about/">{FOUNDER}</a> and based in Siem Reap,
+            Cambodia. It offers practical training for managers and experienced
+            professionals who need their teams using AI on real work. No coding
+            or prior AI experience is required. Sessions are delivered in person
+            across Cambodia and the wider region, and online throughout Asia and
+            Australasia.
+          </p>
         </div>
         <div
           class="aspect-[4/3] rounded-lg bg-aip-cloud border border-aip-cloud overflow-hidden"

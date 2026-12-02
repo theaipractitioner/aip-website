@@ -1,0 +1,45 @@
+---
+import type { Post } from "../lib/posts";
+
+interface Props {
+  posts: Post[];
+}
+const { posts } = Astro.props;
+---
+
+<section class="bg-aip-cloud" aria-labelledby="related-heading">
+  <div class="mx-auto max-w-[960px] px-6 py-16">
+    {
+      posts.length > 0 && (
+        <>
+          <h2
+            id="related-heading"
+            class="font-heading font-semibold text-h3 text-aip-navy"
+          >
+            Related reading
+          </h2>
+          <ul class="list-none p-0 mt-6 flex flex-col gap-4">
+            {posts.map((p) => (
+              <li>
+                <a
+                  href={`/blog/${p.id}/`}
+                  class="font-heading font-semibold text-h4 text-aip-navy hover:text-aip-teal-deep no-underline"
+                >
+                  {p.data.title}
+                </a>
+                <p class="font-body font-light text-[16px] text-aip-grey">
+                  {p.data.excerpt}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    }
+    <p class="font-body font-light text-[16px] text-aip-grey mt-8">
+      Want help putting this into practice? See
+      <a href="/services/" class="font-medium">services and prices</a>, or read
+      the <a href="/faq/" class="font-medium">frequently asked questions</a>.
+    </p>
+  </div>
+</section>

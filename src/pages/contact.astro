@@ -36,7 +36,7 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
 ---
 
 <BaseLayout
-  title={`Contact | ${TRADING_NAME}`}
+  title={`Contact The AI Practitioner | AI Training Enquiries`}
   description={`Get in touch about AI training for your team. Based in Siem Reap, Cambodia, working across Asia and Australasia. ${ANCHOR_PHRASE}.`}
 >
   <!-- 1. Hero (White) -->
@@ -76,7 +76,15 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
             class="mb-8"
           />
 
-          <form id="contact-form" class="max-w-[560px] flex flex-col gap-6" novalidate>
+          <form id="contact-form" method="post" action="/api/contact" class="max-w-[560px] flex flex-col gap-6" novalidate>
+            <p id="sent" class="hidden target:block font-body text-[15px] text-aip-teal-deep">
+              Thank you. That has reached me. I will reply within one working day.
+            </p>
+            <p id="error" class="hidden target:block font-body text-[15px] text-aip-amber">
+              Sorry, the form could not send. Please email
+              <a class="underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+              and I will pick it up.
+            </p>
             <div class="flex flex-col gap-2">
               <label
                 for="name"
@@ -86,11 +94,13 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
               <input
                 id="name"
                 name="name"
+                aria-describedby="err-name"
                 type="text"
                 required
                 autocomplete="name"
                 class="font-body text-[16px] text-aip-grey bg-aip-white border border-aip-cloud rounded-md px-4 py-3"
               />
+              <p id="err-name" class="hidden font-body text-[14px] text-aip-amber">Please enter your name.</p>
             </div>
 
             <div class="flex flex-col gap-2">
@@ -117,11 +127,13 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
               <input
                 id="email"
                 name="email"
+                aria-describedby="err-email"
                 type="email"
                 required
                 autocomplete="email"
                 class="font-body text-[16px] text-aip-grey bg-aip-white border border-aip-cloud rounded-md px-4 py-3"
               />
+              <p id="err-email" class="hidden font-body text-[14px] text-aip-amber">Please enter a valid email address.</p>
             </div>
 
             <div class="flex flex-col gap-2">
@@ -135,8 +147,10 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
                 name="message"
                 rows="6"
                 required
+                aria-describedby="err-message"
                 class="font-body text-[16px] text-aip-grey bg-aip-white border border-aip-cloud rounded-md px-4 py-3 resize-y"
               ></textarea>
+              <p id="err-message" class="hidden font-body text-[14px] text-aip-amber">Please write a message.</p>
             </div>
 
             {/* Honeypot — hidden from people, tempting to bots. */}
@@ -241,8 +255,21 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
     e.preventDefault();
     const data = Object.fromEntries(new FormData(form));
 
-    if (!data.name?.trim() || !data.email?.trim() || !data.message?.trim()) {
-      show("Please fill in your name, email and message.", false);
+    const problems = [
+      ["name", !data.name?.trim()],
+      ["email", !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(data.email ?? "").trim())],
+      ["message", !data.message?.trim()],
+    ];
+    let firstBad = null;
+    for (const [field, bad] of problems) {
+      const input = document.getElementById(field);
+      document.getElementById(`err-${field}`)?.classList.toggle("hidden", !bad);
+      input?.setAttribute("aria-invalid", String(bad));
+      if (bad && !firstBad) firstBad = input;
+    }
+    if (firstBad) {
+      status.classList.add("hidden");
+      firstBad.focus();
       return;
     }
 

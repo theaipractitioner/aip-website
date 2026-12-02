@@ -4,7 +4,14 @@ import Button from "../../components/Button.astro";
 import DiscoveryCta from "../../components/DiscoveryCta.astro";
 import { Image } from "astro:assets";
 import { render } from "astro:content";
-import { getPublishedPosts, monthKey, monthLabel } from "../../lib/posts";
+import AuthorBox from "../../components/AuthorBox.astro";
+import RelatedPosts from "../../components/RelatedPosts.astro";
+import {
+  getPublishedPosts,
+  getRelatedPosts,
+  monthKey,
+  monthLabel,
+} from "../../lib/posts";
 import {
   FOUNDER,
   SITE_URL,
@@ -38,33 +45,64 @@ const dateFmt = new Intl.DateTimeFormat("en-GB", {
   year: "numeric",
 });
 
+const related = await getRelatedPosts(post);
+
 // Article entity. `author` and `publisher` point at the Person and
-// Organization already declared site-wide in BaseLayout, so AI engines
-// resolve one author across every post rather than a new entity per page.
-const articleSchema = {
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  headline: post.data.title,
-  description: post.data.excerpt,
-  datePublished: post.data.publishDate.toISOString().slice(0, 10),
-  author: {
-    "@type": "Person",
-    "@id": `${SITE_URL}/about/#person`,
-    name: FOUNDER,
+// Organization declared site-wide, so AI engines resolve one author across
+// every post rather than a new entity per page. All URLs use the canonical
+// trailing-slash form so none of them redirects.
+const postUrl = new URL(`/blog/${post.id}/`, SITE_URL).href;
+const articleSchema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `${postUrl}#article`,
+    url: postUrl,
+    inLanguage: "en-GB",
+    headline: post.data.title,
+    description: post.data.excerpt,
+    datePublished: post.data.publishDate.toISOString().slice(0, 10),
+    ...(post.data.updatedDate && {
+      dateModified: post.data.updatedDate.toISOString().slice(0, 10),
+    }),
+    author: {
+      "@type": "Person",
+      "@id": `${SITE_URL}/about/#person`,
+      name: FOUNDER,
+      url: `${SITE_URL}/about/`,
+    },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    mainEntityOfPage: postUrl,
+    image: new URL(post.data.shareImage, SITE_URL).href,
+    keywords: post.data.tags.join(", "),
+    articleSection: post.data.category,
   },
-  publisher: { "@id": `${SITE_URL}/#organization` },
-  mainEntityOfPage: new URL(`/blog/${post.id}/`, SITE_URL).href,
-  image: new URL(post.data.shareImage, SITE_URL).href,
-  keywords: post.data.tags.join(", "),
-  articleSection: post.data.category,
-};
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": `${postUrl}#breadcrumb`,
+    itemListElement: [
+      { name: "Home", item: `${SITE_URL}/` },
+      { name: "Blog", item: `${SITE_URL}/blog/` },
+      { name: monthLabel(postMonth), item: new URL(backHref, SITE_URL).href },
+      { name: post.data.title, item: postUrl },
+    ].map((crumb, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      ...crumb,
+    })),
+  },
+];
 ---
 
 <BaseLayout
-  title={`${post.data.title} | ${TRADING_NAME}`}
+  title={`${post.data.seoTitle ?? post.data.title} | ${TRADING_NAME}`}
   description={post.data.excerpt}
   image={post.data.shareImage}
   schema={articleSchema}
+  ogType="article"
+  publishedTime={post.data.publishDate}
+  modifiedTime={post.data.updatedDate}
 >
   <!-- Post header (White) -->
   <!-- Pagefind indexes only elements marked data-pagefind-body, so the blog
@@ -96,7 +134,10 @@ const articleSchema = {
           {post.data.title}
         </h1>
         <p class="font-body text-[14px] text-aip-grey mt-6">
-          {dateFmt.format(post.data.publishDate)} · {post.data.readingTime} min read
+          By <a href="/about/" class="font-medium">{FOUNDER}</a>, founder of
+          {TRADING_NAME} · {dateFmt.format(post.data.publishDate)}
+          {post.data.updatedDate && <>, updated {dateFmt.format(post.data.updatedDate)}</>}
+          · {post.data.readingTime} min read
         </p>
         <div class="mt-6" data-pagefind-ignore>
           <Button variant="primary" href={booking.discoveryCall}>
@@ -125,9 +166,12 @@ const articleSchema = {
         <div class="post-body">
           <Content />
         </div>
+        <AuthorBox />
       </div>
     </div>
   </article>
+
+  <RelatedPosts posts={related} />
 
   <!-- Closing CTA -->
   <DiscoveryCta />

@@ -4,7 +4,6 @@ import Button from "../components/Button.astro";
 import SectionHeading from "../components/SectionHeading.astro";
 import NgoRate from "../components/NgoRate.astro";
 import {
-  ANCHOR_PHRASE,
   SITE_URL,
   TRADING_NAME,
   booking,
@@ -187,13 +186,17 @@ const individual = [
   },
 ];
 
-/* ---- Structured data (§5.5) --------------------------------------- */
-/* Workshops are typed as Course: it signals a structured programme    */
-/* rather than consultancy hours. Coaching is typed as Service.        */
-/* Offers are omitted where no price is confirmed — never publish a    */
-/* placeholder into structured data.                                   */
+/* ---- Structured data ------------------------------------------------ */
+/* The three workshops are Course; everything else is Service, because a  */
+/* follow-up, bundle or coaching session is not a course in the schema.org */
+/* sense. Each node has a stable @id and an Offer that links to /book/ and */
+/* states that prices exclude tax. Offers are omitted where no price is    */
+/* confirmed: never publish a placeholder into structured data.            */
 
 const provider = { "@id": `${SITE_URL}/#organization` };
+const areaServed = ["Cambodia", "Southeast Asia", "Asia", "Australasia"];
+const slug = (name: string) =>
+  name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
 const offer = (value: number | null) =>
   value === null
@@ -202,53 +205,50 @@ const offer = (value: number | null) =>
         "@type": "Offer",
         price: value,
         priceCurrency: "USD",
-        availability: "https://schema.org/InStock",
+        url: `${SITE_URL}/book/`,
+        priceSpecification: {
+          "@type": "PriceSpecification",
+          price: value,
+          priceCurrency: "USD",
+          valueAddedTaxIncluded: false,
+        },
       };
 
-const schema = [
-  ...organisational.map((s) =>
-    s.kind === "service"
-      ? {
-          "@context": "https://schema.org",
-          "@type": "Service",
-          name: s.name,
-          description: s.lede,
-          provider,
-          serviceType: "AI readiness consultancy",
-          offers: offer(s.priceValue),
-        }
-      : {
-          "@context": "https://schema.org",
-          "@type": "Course",
-          name: s.name,
-          description: s.lede,
-          provider,
+const courseNames = ["Half-Day Workshop", "Full Day Workshop", "Small Group Workshop"];
+const workload = (name: string) => (name === "Full Day Workshop" ? "PT7H" : "PT3H30M");
+
+const node = (s: { name: string; lede: string; priceValue: number | null }, serviceType: string) => ({
+  "@id": `${SITE_URL}/services/#${slug(s.name)}`,
+  name: s.name,
+  description: s.lede,
+  provider,
+  offers: offer(s.priceValue),
+  ...(courseNames.includes(s.name)
+    ? {
+        "@type": "Course",
+        hasCourseInstance: {
+          "@type": "CourseInstance",
           courseMode: ["Onsite", "Online"],
-          offers: offer(s.priceValue),
-          hasCourseInstance: {
-            "@type": "CourseInstance",
-            courseMode: ["Onsite", "Online"],
-            courseWorkload:
-              s.workload ??
-              (s.name === "Full Day Workshop" ? "PT7H" : "PT3H30M"),
-          },
+          courseWorkload: workload(s.name),
         },
-  ),
-  ...individual.map((s) => ({
-    "@context": "https://schema.org",
-    "@type": "Service",
-    name: s.name,
-    description: s.lede,
-    provider,
-    serviceType: "AI training and coaching",
-    offers: offer(s.priceValue),
-  })),
-];
+      }
+    : { "@type": "Service", serviceType, areaServed }),
+});
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    ...organisational.map((s) =>
+      node(s, s.kind === "service" ? "AI readiness consultancy" : "AI training and consultancy"),
+    ),
+    ...individual.map((s) => node(s, "AI training and coaching")),
+  ],
+};
 ---
 
 <BaseLayout
-  title={`Services and Pricing | ${TRADING_NAME}`}
-  description={`AI training for teams and individuals, with prices published. Half-day workshops $2,500 for up to 15 people, small group workshops $1,750 for up to 5, one-to-one from $175. ${ANCHOR_PHRASE}.`}
+  title={`AI Training for Teams: Workshops and Prices | ${TRADING_NAME}`}
+  description="AI training with published prices: one-to-one $175, small group $1,750 (up to 5), half-day $2,500 (up to 15), plus full days and adoption tracks."
   schema={schema}
 >
   <!-- 1. Hero (White) -->
@@ -260,7 +260,7 @@ const schema = [
         Services
       </p>
       <h1 class="font-heading font-bold text-[32px] md:text-h1 leading-[1.15] text-aip-navy max-w-[820px]">
-        How we can work together
+        AI training for teams: workshops and prices
       </h1>
       <p
         class="font-body font-light text-[18px] text-aip-grey mt-5 max-w-[640px]"

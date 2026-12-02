@@ -1,5 +1,5 @@
 ---
-import { Image } from "astro:assets";
+import { Image, getImage } from "astro:assets";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Button from "../components/Button.astro";
 import SectionHeading from "../components/SectionHeading.astro";
@@ -48,34 +48,43 @@ const career = [
   },
 ];
 
+const portrait = await getImage({ src: timParkinAbout, width: 800, format: "webp" });
+
 const personSchema = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": `${SITE_URL}/about/#person`,
-  name: FOUNDER,
-  jobTitle: "AI Trainer and Consultant",
-  description:
-    "Founder of The AI Practitioner. A 45-year career leading people through change across professional theatre, thirteen years at Ericsson in Bangladesh, Malaysia, Vietnam and the Philippines, and nine years in film and television. Then learning AI from scratch at 70, with no technical background.",
-  url: `${SITE_URL}/about`,
-  sameAs: [LINKEDIN_URL],
-  worksFor: { "@id": `${SITE_URL}/#organization` },
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: LOCATION.city,
-    addressCountry: LOCATION.countryCode,
+  "@type": "ProfilePage",
+  "@id": `${SITE_URL}/about/#profilepage`,
+  url: `${SITE_URL}/about/`,
+  isPartOf: { "@id": `${SITE_URL}/#website` },
+  mainEntity: {
+    "@type": "Person",
+    "@id": `${SITE_URL}/about/#person`,
+    name: FOUNDER,
+    url: `${SITE_URL}/about/`,
+    image: new URL(portrait.src, SITE_URL).href,
+    jobTitle: "AI Trainer and Consultant",
+    description:
+      "Founder of The AI Practitioner. A 45-year career leading people through change across professional theatre, thirteen years at Ericsson in Bangladesh, Malaysia, Vietnam and the Philippines, and nine years in film and television. Then learning AI from scratch at 70, with no technical background.",
+    sameAs: [LINKEDIN_URL],
+    worksFor: { "@id": `${SITE_URL}/#organization` },
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: LOCATION.city,
+      addressCountry: LOCATION.countryCode,
+    },
+    knowsAbout: [
+      "AI training",
+      "AI adoption",
+      "Change management",
+      "Professional development",
+    ],
   },
-  knowsAbout: [
-    "AI training",
-    "AI adoption",
-    "Change management",
-    "Professional development",
-  ],
 };
 ---
 
 <BaseLayout
   title={`About Tim Parkin | ${TRADING_NAME}`}
-  description="Tim Parkin learned AI from scratch at 70, with no technical background, after 45 years leading people through change in theatre, at Ericsson across South and Southeast Asia, and in film and television. Based in Siem Reap, Cambodia."
+  description="Tim Parkin learned AI at 70 after 45 years leading change in theatre, at Ericsson and in film and television. AI training from Siem Reap, Cambodia."
   schema={personSchema}
 >
   <!-- 1. Hero (White) -->

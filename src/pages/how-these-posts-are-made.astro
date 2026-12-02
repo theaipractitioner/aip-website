@@ -1,0 +1,59 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import DiscoveryCta from "../components/DiscoveryCta.astro";
+import { FOUNDER, TRADING_NAME } from "../config/site";
+---
+
+<BaseLayout
+  title={`How these posts are made and checked | ${TRADING_NAME}`}
+  description="How the blog is written: AI tools help with research and drafting, every figure is attributed to its source, and Tim Parkin decides what is published."
+>
+  <section class="bg-aip-white">
+    <div class="mx-auto max-w-[720px] px-6 py-20">
+      <p
+        class="font-body font-medium text-[12px] uppercase tracking-[0.06em] text-aip-teal-deep mb-3"
+      >
+        Editorial note
+      </p>
+      <h1
+        class="font-heading font-bold text-[32px] md:text-h1 leading-[1.15] text-aip-navy"
+      >
+        How these posts are made and checked
+      </h1>
+      <div class="post-body mt-8">
+        <p>
+          The blog is written by {FOUNDER}, who founded {TRADING_NAME}. It is
+          written with AI tools, and that is not hidden: this is a business
+          that teaches people to work that way.
+        </p>
+        <h2>What AI does</h2>
+        <p>
+          AI tools help to find and summarise research, and to draft. They do
+          not decide what is published.
+        </p>
+        <h2>What stays with a person</h2>
+        <ul>
+          <li>
+            Choosing the subject, and what a manager can usefully do about it.
+          </li>
+          <li>
+            Attributing every figure to its source, and saying plainly when the
+            source sells something related to its findings.
+          </li>
+          <li>
+            Stating what a study did not measure, so a survey result is not
+            presented as proof.
+          </li>
+          <li>The decision to publish, and responsibility for what appears.</li>
+        </ul>
+        <h2>Corrections</h2>
+        <p>
+          If you find a mistake, please
+          <a href="/contact/">tell me</a>. Where a post is corrected or an event
+          it describes has moved on, the post carries an updated date.
+        </p>
+      </div>
+    </div>
+  </section>
+  <DiscoveryCta />
+</BaseLayout>

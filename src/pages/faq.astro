@@ -2,7 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Button from "../components/Button.astro";
 import SectionHeading from "../components/SectionHeading.astro";
-import { ANCHOR_PHRASE, TRADING_NAME, booking } from "../config/site";
+import { TRADING_NAME, booking } from "../config/site";
 
 /* ------------------------------------------------------------------ */
 /*  The ten questions the ICP actually asks (Marketing Plan §5.2).     */
@@ -16,14 +16,17 @@ import { ANCHOR_PHRASE, TRADING_NAME, booking } from "../config/site";
 const faqs = [
   {
     q: "How do I get my team actually using AI?",
+    link: { href: "/blog/start-with-a-problem-people-complain-about/", label: "Read: start with a problem people complain about" },
     a: "Start with one team and real work, not a tool rollout. Most teams already have the software; what is missing is the confidence to use it on the tasks they actually do. Pick a genuine piece of work, train on that, and let people leave having finished something.",
   },
   {
     q: "What is the best AI training for managers?",
+    link: { href: "/services/", label: "See how sessions work and what they cost" },
     a: "The training that fits your team's real work, rather than a generic curriculum. Look for sessions built around tasks your people already do, delivered without coding, and structured so participants complete real work during the session itself. Ask any provider to show you their session structure before you book.",
   },
   {
     q: "How do I introduce AI to a team that is resistant?",
+    link: { href: "/blog/nearly-half-your-team-would-rather-not-tell-you/", label: "Read: why staff hide their AI use" },
     a: "Treat the resistance as reasonable, because it usually is. This is a change management problem rather than a technology one. Build the sessions around the expertise people already have, so the message is that their judgement matters more, not less. Start with the willing and let results persuade the rest.",
   },
   {
@@ -32,6 +35,7 @@ const faqs = [
   },
   {
     q: "How much does AI training for a team cost?",
+    link: { href: "/services/", label: "See all prices on the services page" },
     a: "Corporate training for up to fifteen people is $2,500 for a half day and $4,000 for a full day. Small-group workshops for up to five people are $1,750, and an AI Readiness Review, a half day of interviews plus a written report, is $1,800. One-to-one coaching is $175. Prices are in US dollars and net of local taxes. Team rates depend on size and scope, confirmed after a free discovery call. On-site travel and venue costs are extra.",
   },
   {
@@ -44,6 +48,7 @@ const faqs = [
   },
   {
     q: "How do I write an AI usage policy for my team?",
+    link: { href: "/policies/ai-usage-and-governance/", label: "Read our own AI usage and governance policy" },
     a: "Keep it short and practical. Cover what may and may not be put into a model, who signs off on AI-assisted work before it leaves the organisation, and where people go with questions. A policy your team remembers beats a comprehensive one nobody reads. Sessions cover this in plain terms.",
   },
   {
@@ -52,6 +57,7 @@ const faqs = [
   },
   {
     q: "Is there AI training for NGOs?",
+    link: { href: "/services/#for-teams", label: "See the NGO rate table" },
     a: "Yes, and it is a deliberate focus. AI literacy is fast becoming a professional expectation across the development sector. Sessions are built around the work NGO teams actually do (reporting, proposals, donor communication and research) rather than generic examples. Registered non-profit and development organisations in Cambodia, Vietnam or Bangladesh get 30% off every standard rate, published on the Services page.",
   },
 ];
@@ -71,8 +77,8 @@ const faqSchema = {
 ---
 
 <BaseLayout
-  title={`Frequently Asked Questions | ${TRADING_NAME}`}
-  description={`Straight answers on AI training for teams: cost, resistance, non-technical staff, usage policies and delivery across Southeast Asia. ${ANCHOR_PHRASE}.`}
+  title={`AI Training for Teams: FAQ | ${TRADING_NAME}`}
+  description="Answers on AI training for teams: cost, resistance, non-technical staff, usage policies, NGO rates and delivery across Southeast Asia."
   schema={faqSchema}
 >
   <!-- 1. Intro (White) -->
@@ -106,6 +112,11 @@ const faqSchema = {
               <p class="font-body font-light text-[16px] text-aip-grey mt-4">
                 {item.a}
               </p>
+              {item.link && (
+                <p class="font-body font-light text-[15px] mt-3">
+                  <a href={item.link.href} class="font-medium">{item.link.label}</a>
+                </p>
+              )}
             </article>
           ))
         }

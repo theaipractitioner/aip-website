@@ -30,6 +30,11 @@ const blog = defineCollection({
       tags: z.array(z.string()).default([]),
       readingTime: z.number(),
       featured: z.boolean().default(false),
+      // Only for real revisions: feeds dateModified in the page markup.
+      updatedDate: z.coerce.date().optional(),
+      // Optional shorter search title (about 60 characters). The headline stays
+      // the H1; this only replaces the <title>.
+      seoTitle: z.string().optional(),
     }),
 });
 

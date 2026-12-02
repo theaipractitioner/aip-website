@@ -5,7 +5,7 @@ import Button from "../../components/Button.astro";
 import PostGrid from "../../components/PostGrid.astro";
 import BlogSearch from "../../components/BlogSearch.astro";
 import MonthNav from "../../components/MonthNav.astro";
-import { booking } from "../../config/site";
+import { SITE_URL, booking } from "../../config/site";
 import { getMonthGroups, monthKey, monthLabel } from "../../lib/posts";
 
 // Archive page for one earlier month. The current month is served by /blog,
@@ -26,11 +26,22 @@ export async function getStaticPaths() {
 }
 
 const { group, months, current } = Astro.props;
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { name: "Home", item: `${SITE_URL}/` },
+    { name: "Blog", item: `${SITE_URL}/blog/` },
+    { name: group.label, item: `${SITE_URL}/blog/${group.key}/` },
+  ].map((crumb, i) => ({ "@type": "ListItem", position: i + 1, ...crumb })),
+};
 ---
 
 <BaseLayout
   title={`${group.label} | Blog | The AI Practitioner`}
   description={`Blog posts from ${group.label}: notes on using AI properly at work.`}
+  schema={breadcrumbSchema}
 >
   <section class="bg-aip-white">
     <div class="mx-auto max-w-[1200px] px-6 py-20">
