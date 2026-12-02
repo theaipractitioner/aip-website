@@ -1,0 +1,61 @@
+---
+import LandingPage from "../components/LandingPage.astro";
+import NgoRate from "../components/NgoRate.astro";
+import { RATES } from "../config/offers";
+---
+
+<LandingPage
+  title="AI Training for NGOs and Development Organisations"
+  description="AI training for NGO and development teams in Cambodia, Vietnam and Bangladesh: built around reporting, proposals and donor communication, with a published 30% rate."
+  path="/ai-training-for-ngos/"
+  eyebrow="For NGOs and development organisations"
+  heading="AI training for NGOs and development organisations"
+  lede="Sessions built around the work NGO teams actually do: reporting, proposals, donor communication and research. A 30% rate is published, so you do not have to ask."
+  serviceName="AI training for NGOs and development organisations"
+  areaServed={["Cambodia", "Vietnam", "Bangladesh"]}
+>
+  <h2>Why the development sector</h2>
+  <p>
+    AI literacy is fast becoming a professional expectation across the
+    development sector. Teams are under pressure to produce more with the same
+    people, and a generic course rarely touches the work they do.
+  </p>
+
+  <h2>Built on your own work</h2>
+  <p>
+    Examples come from reporting, proposals, donor communication and research,
+    not from generic business scenarios. Participants use AI on a real task
+    from their own work, and the team agrees practices and starting prompts
+    before it leaves. The stage order is on the
+    <a href="/services/#how-a-session-is-built">Services page</a>.
+  </p>
+
+  <h2>The rate</h2>
+  <p>
+    Registered non-profit and development organisations operating in Cambodia,
+    Vietnam or Bangladesh get 30% off every standard rate.
+  </p>
+  <NgoRate />
+  <p>
+    Prices are in US dollars, net of local taxes, with a 25% deposit before work
+    begins. On-site travel and venue costs are extra. Mention the NGO rate when
+    you get in touch.
+  </p>
+
+  <h2>Questions</h2>
+  <h3>Is our data safe to use in a session?</h3>
+  <p>
+    Participants choose the material they bring, and sessions can work on
+    material that has been anonymised or is already public. Agree in the
+    scoping call what will and will not be used.
+  </p>
+  <h3>Do you work in Cambodia?</h3>
+  <p>
+    Yes, from Siem Reap. See <a href="/ai-training-cambodia/">AI training in Cambodia</a>.
+  </p>
+  <h3>What does a half-day workshop cost?</h3>
+  <p>
+    {RATES.halfDay} at the standard rate for up to fifteen people, so $1,750 at
+    the NGO rate.
+  </p>
+</LandingPage>

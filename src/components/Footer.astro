@@ -16,6 +16,7 @@ import {
   booking,
   visibleNavLinks as navLinks,
 } from "../config/site";
+import { audiencePages } from "../config/offers";
 import { getFooterPolicies } from "../lib/policies";
 
 // Only policies that are actually published appear here, so the column fills
@@ -72,6 +73,25 @@ const year = 2026;
                   class="font-body font-light text-[16px] text-aip-white/80 hover:text-aip-white transition-colors inline-block py-1"
                 >
                   {link.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p
+          class="font-body font-medium text-[13px] uppercase tracking-[0.06em] text-aip-white/60 mt-8 mb-4"
+        >
+          Training for
+        </p>
+        <ul class="flex flex-col gap-3">
+          {
+            audiencePages.map((page) => (
+              <li>
+                <a
+                  href={page.href}
+                  class="font-body font-light text-[16px] text-aip-white/80 hover:text-aip-white transition-colors inline-block py-1"
+                >
+                  {page.label}
                 </a>
               </li>
             ))

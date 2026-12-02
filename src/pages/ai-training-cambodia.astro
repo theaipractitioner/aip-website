@@ -1,0 +1,71 @@
+---
+import LandingPage from "../components/LandingPage.astro";
+import { RATES } from "../config/offers";
+---
+
+<LandingPage
+  title="AI Training in Cambodia"
+  description={`AI training in Cambodia from a practitioner based in Siem Reap: in-person or online, published prices from ${RATES.oneToOne} one-to-one to ${RATES.halfDay} half-day workshops.`}
+  path="/ai-training-cambodia/"
+  eyebrow="Cambodia and the region"
+  heading="AI training in Cambodia"
+  lede="Practical AI training for teams, delivered by a practitioner based in Siem Reap, in person across Cambodia and the wider region, or online."
+  serviceName="AI training in Cambodia"
+  areaServed={["Cambodia", "Southeast Asia"]}
+>
+  <h2>Based here, working on Indochina Time</h2>
+  <p>
+    The AI Practitioner is run from Siem Reap, Cambodia. Working hours follow
+    Indochina Time, UTC+7, so scoping calls and online sessions fit a normal
+    working day for teams in Cambodia and neighbouring countries. The business
+    trades as Groundframe Ltd, a UK-registered company.
+  </p>
+
+  <h2>In person or online</h2>
+  <p>
+    Team workshops can be delivered on site in Cambodia and the wider region.
+    Travel, accommodation and venue costs are extra and itemised in the
+    statement of work. Online delivery is available throughout Asia and
+    Australasia.
+  </p>
+
+  <h2>What the training covers</h2>
+  <p>
+    Sessions are built around the work your people already do, with no coding
+    and no prior AI experience needed. Participants use AI on a real task from
+    their own work, and the team leaves with agreed practices and starting
+    prompts. The stage order is on the
+    <a href="/services/#how-a-session-is-built">Services page</a>.
+  </p>
+
+  <h2>Prices</h2>
+  <ul>
+    <li><strong>One-to-one coaching, {RATES.oneToOne}</strong></li>
+    <li>
+      <strong>Small group workshop, {RATES.smallGroup}</strong>: up to five
+      people
+    </li>
+    <li>
+      <strong>Half-day workshop, {RATES.halfDay}</strong>: up to fifteen people
+    </li>
+    <li><strong>90-day adoption track, {RATES.adoption90}</strong></li>
+  </ul>
+  <p>
+    Prices are in US dollars, net of local taxes, with a 25% deposit before work
+    begins. Non-profit and development organisations in Cambodia, Vietnam or
+    Bangladesh get 30% off: see <a href="/ai-training-for-ngos/">AI training for NGOs</a>.
+    Everything else is on the <a href="/services/">Services page</a>.
+  </p>
+
+  <h2>Questions</h2>
+  <h3>Can you come to our office?</h3>
+  <p>
+    Yes, for team workshops, with travel costs extra. Say where you are on the
+    discovery call and it will be costed in the statement of work.
+  </p>
+  <h3>Is there a local company behind this?</h3>
+  <p>
+    The contracting company is Groundframe Ltd, registered in England and
+    Wales. Company details are in the site footer.
+  </p>
+</LandingPage>

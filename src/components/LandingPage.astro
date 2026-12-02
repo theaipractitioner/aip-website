@@ -1,0 +1,85 @@
+---
+/* Shared frame for the audience pages: hero, prose body, rates strip,
+   questions, closing call. Content stays in each page so the copy is easy
+   to edit; this keeps the structure, breadcrumb markup and links identical. */
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Button from "./Button.astro";
+import DiscoveryCta from "./DiscoveryCta.astro";
+import { SITE_URL, TRADING_NAME, booking } from "../config/site";
+
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  eyebrow: string;
+  heading: string;
+  lede: string;
+  serviceName: string;
+  areaServed: string[];
+}
+const { title, description, path, eyebrow, heading, lede, serviceName, areaServed } =
+  Astro.props;
+
+const url = `${SITE_URL}${path}`;
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${url}#service`,
+    name: serviceName,
+    description,
+    url,
+    serviceType: "AI training and consultancy",
+    provider: { "@id": `${SITE_URL}/#organization` },
+    areaServed,
+    availableChannel: { "@type": "ServiceChannel", serviceUrl: booking.discoveryCall },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": `${url}#breadcrumb`,
+    itemListElement: [
+      { name: "Home", item: `${SITE_URL}/` },
+      { name: "Services", item: `${SITE_URL}/services/` },
+      { name: heading, item: url },
+    ].map((crumb, i) => ({ "@type": "ListItem", position: i + 1, ...crumb })),
+  },
+];
+---
+
+<BaseLayout title={`${title} | ${TRADING_NAME}`} description={description} schema={schema}>
+  <section class="bg-aip-white">
+    <div class="mx-auto max-w-[720px] px-6 py-20">
+      <nav aria-label="Breadcrumb" class="font-body text-[13px] mb-8">
+        <a href="/">Home</a> / <a href="/services/">Services</a>
+      </nav>
+      <p
+        class="font-body font-medium text-[12px] uppercase tracking-[0.06em] text-aip-teal-deep mb-3"
+      >
+        {eyebrow}
+      </p>
+      <h1
+        class="font-heading font-bold text-[32px] md:text-h1 leading-[1.15] text-aip-navy"
+      >
+        {heading}
+      </h1>
+      <p class="font-body font-light text-[18px] text-aip-grey mt-5">{lede}</p>
+      <div class="flex flex-wrap gap-4 mt-8">
+        <Button variant="primary" href={booking.discoveryCall}>
+          Book a free discovery call
+        </Button>
+        <Button variant="secondary" href="/services/">See all services and prices</Button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-aip-white">
+    <div class="mx-auto max-w-[720px] px-6 pb-20">
+      <div class="post-body">
+        <slot />
+      </div>
+    </div>
+  </section>
+
+  <DiscoveryCta />
+</BaseLayout>
