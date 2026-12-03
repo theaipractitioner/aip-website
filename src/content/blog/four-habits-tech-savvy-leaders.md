@@ -59,14 +59,14 @@ Here is our own version for a department head with little spare time. It is a su
 
 1. **One source.** Pick a single newsletter or podcast you will still be reading in March.
 2. **One conversation a fortnight.** Ask a colleague what they tried, and what went wrong.
-3. **One real task a week.** Use work you know well, so you can judge the answer. Keep confidential material out unless your organisation has approved the tool for it.
+3. **One real task a week.** Use work you know well, so you can judge the answer. Keep confidential material out [unless your organisation has approved the tool for it](/blog/who-can-read-what-your-team-pasted/).
 4. **One honest note.** Write down one thing it did well and one it did badly.
 
 The fourth step builds the balance Swift describes. After a few weeks you will have your own evidence, and a vendor's demonstration will be easier to question.
 
 ## Make the habits visible
 
-A team notices what its manager does with spare minutes. Mention what you read, including the part you did not follow. Share a test that failed, with the reason if you know it.
+[A team notices what its manager does](/blog/middle-managers-decide-ai-adoption/) with spare minutes. Mention what you read, including the part you did not follow. Share a test that failed, with the reason if you know it.
 
 That behaviour gives others permission to be beginners. It also separates curiosity from pressure, because you are showing the routine instead of ordering it. People can borrow the parts that suit them.
 
@@ -82,10 +82,10 @@ She also changes the questions she asks suppliers. She now requests a demonstrat
 
 ## Where the argument stops
 
-Habits do not replace decisions. A leader can read widely and still avoid saying what the team should do with AI. The column also offers no evidence that these habits improve business results.
+Habits do not replace decisions. A leader can read widely and still avoid saying [what the team should do with AI](/blog/clear-on-the-ai-strategy/). The column also offers no evidence that these habits improve business results.
 
 Nor will they make anyone a technical expert. For security, data protection or system design, you still need people who hold that knowledge, and you need to listen to them.
 
 The narrower claim is the encouraging one. Feeling behind is not proof that you lack the background. It may only mean you have not yet built a routine, and a routine is something you can choose.
 
-*Source: Melissa Swift, "Four Habits of Tech-Savvy Leaders", MIT Sloan Management Review, 24 November 2026.*
+*Source: Melissa Swift, ["Four Habits of Tech-Savvy Leaders"](https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/), MIT Sloan Management Review, 24 November 2026.*

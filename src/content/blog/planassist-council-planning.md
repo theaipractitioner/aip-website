@@ -37,7 +37,7 @@ One more figure explains why the choice of case matters. DeepMind says routine h
 
 The post does not give baseline hours, so a 58% fall cannot be turned into minutes saved. It does not say how many applications were assessed or how officer time was measured. It does not say how many reports were edited or rejected, and it cites no independent evaluation.
 
-Three councils is a small early sample, and all three are in England. A report approved without edits is also not the same as a correct decision, because an officer under time pressure may approve a plausible draft. DeepMind's own statement of the control matters here: planning officers keep the final say on every application.
+Three councils is a small early sample, and all three are in England. A report approved without edits is also not the same as a correct decision, because an officer under time pressure may approve a plausible draft. DeepMind's own statement of the control matters here: [planning officers keep the final say](/blog/qualified-person-change-ai-recommendation/) on every application.
 
 ## The rollout so far
 
@@ -75,7 +75,7 @@ A planning authority is also an unusual setting. Its rules are published and its
 
 The 70% figure is the easiest one to misread. It sounds like accuracy, and DeepMind's post does not claim that. It counts reports an officer approved without changing them.
 
-Approval is a human act, and humans get tired. If an officer has forty applications waiting, a clear and confident draft is easy to wave through. The risk is not that the tool is careless. The risk is that a good draft lowers the reviewer's guard.
+Approval is a human act, and humans get tired. If an officer has forty applications waiting, a clear and confident draft is easy to wave through. The risk is not that the tool is careless. The risk is that [a good draft lowers the reviewer's guard](/blog/polished-work-hides-who-can-do-it/).
 
 If you copy this pattern, build a way to catch that. Have a second person check a small sample of approved drafts each month. Track how often the sampled drafts turn out to need a change the first reviewer missed. That number tells you whether the review is working.
 
@@ -83,4 +83,4 @@ If you copy this pattern, build a way to catch that. Have a second person check 
 
 Look for the case type that arrives most often and follows the clearest rules. Give the checking to AI, and keep a named person responsible for the decision. Record your baseline first, so the result means something.
 
-*Source: Google DeepMind, "Speeding up planning decisions with AI", by Owen Larter and David Thacker, published 30 October 2026. DeepMind built PlanAssist and is the only source for the figures reported here.*
+*Source: Google DeepMind, ["Speeding up planning decisions with AI"](https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/), by Owen Larter and David Thacker, published 30 October 2026. DeepMind built PlanAssist and is the only source for the figures reported here.*

@@ -31,7 +31,7 @@ Notice what this is. It is a folder structure that would not have existed otherw
 
 The count is the point. Carey can state "133 vendors, 1,463 subfolders" with confidence because he compared the output with the input. Without that comparison, the numbers would be whatever the script said they were.
 
-Anyone who has trusted a spreadsheet formula knows the risk. A script can run without errors and still drop a row, duplicate a name or merge two vendors. Silence from the tool does not mean the result is right.
+Anyone who has trusted a spreadsheet formula knows the risk. [A script can run without errors](/blog/i-automated-the-publishing/) and still drop a row, duplicate a name or merge two vendors. Silence from the tool does not mean the result is right.
 
 This is a plain act of verification. It needs no technical knowledge, only the habit of asking whether the end matches the start.
 
@@ -71,7 +71,7 @@ I also do not know how Carey checked beyond the count. He may have done more. Th
 
 The check is easy to skip because the result looks finished. A tidy folder tree, a clean table or a polished summary looks right at a glance. The moment of delivery feels like the end of the job, so the check feels like extra work.
 
-It helps to treat the check as part of the job. Build it into the task before you start, the way you would agree a deadline. That turns it from an optional extra into a step with its own place in the plan.
+It helps to [treat the check as part of the job](/blog/budget-for-the-checking/). Build it into the task before you start, the way you would agree a deadline. That turns it from an optional extra into a step with its own place in the plan.
 
 It also helps to keep the check small. Nobody needs a long audit for a folder structure. A count and a five-item sample take a few minutes, and they catch the faults that matter most.
 
@@ -85,4 +85,4 @@ That division is worth copying. Decide what goes in, let the tool do the volume,
 
 The tool did the building. The count made the result trustworthy. Whatever you ask AI to produce, decide in advance how you will check it.
 
-*Source: The Rundown AI, issue of 27 August 2026, community workflow section, account by Brian Carey of a boutique accounting practice. A single practitioner's account, published in a newsletter and not audited.*
+*Source: The Rundown AI, [issue of 27 August 2026](https://www.therundown.ai/articles/the-ox-alpha-mystery-ends-with-z-ai), community workflow section, account by Brian Carey of a boutique accounting practice. A single practitioner's account, published in a newsletter and not audited.*

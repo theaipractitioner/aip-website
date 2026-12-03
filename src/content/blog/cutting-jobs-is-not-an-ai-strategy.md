@@ -19,7 +19,7 @@ The evidence so far suggests that story is thinner than the headlines. It also s
 
 In *Harvard Business Review* on 28 August 2026, Faisal Hoque, Thomas Davenport and Paul Scade argue that AI transformation means redesigning work, not cutting roles. They say many layoff announcements are better understood as AI-washing. That means ordinary restructuring packaged in AI language to reassure investors that leaders have a grip on the technology.
 
-HBR's own summary adds that early AI-driven layoffs have often failed to deliver the expected returns. It says they exposed gaps in organisational knowledge and created new demands for human oversight, which has led some employers to reverse course. The recommended alternative starts with the work: break roles into tasks, find where AI genuinely improves performance, and redesign the process around the right mix of people and technology.
+HBR's own summary adds that early AI-driven layoffs have often failed to deliver the expected returns. It says they exposed gaps in organisational knowledge and created new demands for human oversight, which has led some employers to reverse course. The recommended alternative starts with the work: break roles into tasks, find where AI genuinely improves performance, and [redesign the process](/blog/redesign-the-workflow-first/) around the right mix of people and technology.
 
 A note on what was read. The full article sits behind HBR's paywall. Everything above comes from the published summary and the opening paragraphs, so this post does not describe the rest.
 
@@ -53,7 +53,7 @@ Start with the work, and keep any job out of the business case.
 3. **Measure the work, not the worker.** Choose turnaround time, error rate or rework as the measure, and record today's figure first.
 4. **Say what the project is not.** If no job is attached to the business case, tell the team so in plain words before the pilot starts.
 
-The fourth step matters most. People will tell you how the work really runs only when they are not afraid of the answer.
+The fourth step matters most. People will tell you how the work really runs [only when they are not afraid of the answer](/blog/nearly-half-your-team-would-rather-not-tell-you/).
 
 ## A short invented example
 
@@ -67,4 +67,4 @@ Two limits are worth stating. The Goldman estimate describes the US economy, and
 
 The narrower claim is the one to keep. A first AI project framed as a saving on headcount is usually restructuring with a new label, and the evidence for large job effects so far is smaller than the confidence of the headlines.
 
-*Sources: Hoque, Davenport and Scade, "AI Transformation Requires Redesigning Work, Not Cutting Roles", Harvard Business Review, 28 August 2026 (summary and opening read; the body is paywalled). Goldman Sachs Research, "The jobs AI is likely to boost and those it may disrupt", April 2026. Fortune, 6 April 2026.*
+*Sources: Hoque, Davenport and Scade, ["AI Transformation Requires Redesigning Work, Not Cutting Roles"](https://hbr.org/2026/08/ai-transformation-requires-redesigning-work-not-cutting-roles), Harvard Business Review, 28 August 2026 (summary and opening read; the body is paywalled). Goldman Sachs Research, ["The jobs AI is likely to boost and those it may disrupt"](https://www.goldmansachs.com/insights/articles/the-jobs-ai-is-likely-to-boost-and-those-it-may-disrupt), April 2026. [Fortune, 6 April 2026](https://fortune.com/2026/04/06/ai-tech-displacement-effect-gen-z-16000-jobs-per-month/).*

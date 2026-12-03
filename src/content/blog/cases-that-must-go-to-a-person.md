@@ -38,7 +38,7 @@ This is the part to copy. Li lists the situations that go to a person.
 - Security concerns
 - Any situation where government discretion materially changes the outcome
 
-Look at what the list has in common. In each case the answer depends on judgement, discretion or a person's circumstances, and a wrong answer is expensive. The tool is allowed near the paperwork and kept away from the decision.
+Look at what the list has in common. In each case the answer depends on judgement, discretion or a person's circumstances, and a wrong answer is expensive. The tool is allowed near the paperwork and [kept away from the decision](/blog/qualified-person-change-ai-recommendation/).
 
 ## What he measures
 
@@ -92,10 +92,10 @@ Take a finance team that checks supplier invoices. A tool can match each invoice
 
 The list for a person might read like this. An invoice that disagrees with the order by more than a set amount. A new supplier with no history. A payment request marked urgent by a senior colleague. A dispute that involves a contract term.
 
-Each of those depends on judgement or on a relationship, and a wrong call costs money or trust. The measures follow the same logic. Count wrong matches, count invoices sent back for correction, and check whether two similar invoices get the same treatment. Speed is a useful extra, and it is never the test.
+Each of those depends on judgement or on a relationship, and a wrong call costs money or trust. The measures follow the same logic. Count wrong matches, count [invoices sent back for correction](/blog/budget-for-the-checking/), and check whether two similar invoices get the same treatment. Speed is a useful extra, and it is never the test.
 
 ## The takeaway
 
 Write down which cases must go to a person before the tool arrives. Measure the work by accuracy, rework and consistency, not by speed alone. A boundary written in advance is easier to defend than one drawn after something goes wrong.
 
-*Source: TNGlobal, 3 September 2026, a Q&A by J. Angelo Racoma with Yang Li, Partner, Immigration at Vialto. Vialto sells immigration and global mobility services, and the practices described are its own. The interview gives no figures.*
+*Source: TNGlobal, 3 September 2026, [a Q&A by J. Angelo Racoma with Yang Li](https://technode.global/2026/09/03/yang-li-vialto-ai-global-mobility-human-judgment-qa/), Partner, Immigration at Vialto. Vialto sells immigration and global mobility services, and the practices described are its own. The interview gives no figures.*

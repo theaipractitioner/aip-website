@@ -55,7 +55,7 @@ Each entry is a condition that disappears at rollout. None of them is a flaw in 
 
 Nambiar's term is technical. The manager's version is plainer. The integration layer is everything the pilot did not touch: the approval step, the spreadsheet that feeds the report, the system of record, the colleague who reformats the output, and the team that owns the data.
 
-These connections rarely appear in a vendor demo, because demos are built in a corner. They appear in the first month of rollout, and they decide whether a good pilot becomes a good deployment.
+[These connections rarely appear in a vendor demo](/blog/ai-helped-but-the-joins-cost-hours/), because demos are built in a corner. They appear in the first month of rollout, and they decide whether a good pilot becomes a good deployment.
 
 ## Why the second team is the better test
 
@@ -69,7 +69,7 @@ Three steps, none of which needs a technical background.
 
 1. **List what the pilot held still.** Ask the person who ran it. They know, and they will usually say it without being pressed.
 2. **Pick a second corner that differs on purpose.** Choose a different team, messier inputs or a busier week. Run the tool there before declaring success.
-3. **Name an owner for every connection.** For each person or system the tool must hand work to, write down who owns it and what happens when it fails.
+3. **[Name an owner for every connection](/blog/instruction-across-departments/).** For each person or system the tool must hand work to, write down who owns it and what happens when it fails.
 
 If the pilot cannot survive step two, you have learned that cheaply. A failed second corner in week six costs far less than a stalled rollout in month six.
 
@@ -79,4 +79,4 @@ This is an argument drawn from one interview, not a study. It does not say how m
 
 What it gives you is a question to put to any pilot in any department: what was held still. The question costs nothing, and it is the one a demo will never raise.
 
-*Source: Rahul Nambiar (Botsync), Q&A with TNGlobal, 1 September 2026. Botsync sells software for connecting robot fleets and is the only source for its own account. The finance team example is invented.*
+*Source: Rahul Nambiar (Botsync), [Q&A with TNGlobal](https://technode.global/2026/09/01/botsync-rahul-nambiar-scaling-autonomous-mobile-robots-beyond-pilots-qa/), 1 September 2026. Botsync sells software for connecting robot fleets and is the only source for its own account. The finance team example is invented.*

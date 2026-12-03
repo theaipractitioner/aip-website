@@ -55,7 +55,7 @@ An internal helper that finds those answers is a lower-risk first move than anyt
 
 When a vendor and its customer report the same result together, it is tempting to count that as two sources. It is closer to one. The customer is describing a tool it chose and paid for, and the vendor is describing a sale it made.
 
-Neither is lying, and the figures may be perfectly good. The point is that nobody with no stake in the outcome has checked the method. A fair reading holds the number loosely and asks what you would need to see to trust it.
+Neither is lying, and [the figures may be perfectly good](/blog/ai-case-study-three-questions/). The point is that nobody with no stake in the outcome has checked the method. A fair reading holds the number loosely and asks what you would need to see to trust it.
 
 For a claim like "four weeks to two", the first thing to ask is how the start and end were defined. Did onboarding end when the new person finished a course, or when they handled a normal case alone? A change in the definition can move the figure as much as a change in the tool.
 
@@ -67,7 +67,7 @@ For a claim like "four weeks to two", the first thing to ask is how the start an
 
 **Time a new starter.** Write down how long it takes before someone can handle a normal task alone. You need a baseline before a claim like "four weeks to two" means anything.
 
-**Start internal.** If you try an AI helper, give it to staff first, with a named person who checks its answers.
+**Start internal.** If you try an AI helper, give it to staff first, with [a named person who checks its answers](/blog/budget-for-the-checking/).
 
 ## What the article leaves out
 
@@ -83,4 +83,4 @@ If you are choosing where to start with AI, look at the internal helper before t
 
 Measure how long a new person takes to become useful, before and after. That figure is harder to inflate than a percentage of handling time.
 
-*Source: TNGlobal, 18 September 2026, reporting Singlife's use of two Salesforce AI agents. Salesforce and Singlife supplied all figures, which TNGlobal states have not been independently audited. Salesforce sells the agents.*
+*Source: TNGlobal, 18 September 2026, [reporting Singlife's use of two Salesforce AI agents](https://technode.global/2026/09/18/singlife-salesforce-ai-agents-handling-time-training-results/). Salesforce and Singlife supplied all figures, which TNGlobal states have not been independently audited. Salesforce sells the agents.*

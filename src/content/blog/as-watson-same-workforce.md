@@ -63,7 +63,7 @@ The following checklist is ours. Use it on a case study from a supplier, a compe
 
 1. **Where exactly?** One site, one team or the whole business.
 2. **Which tool did it?** AI, ordinary automation, a process change or all three.
-3. **Compared with what?** Ask for the starting figure and the period.
+3. **Compared with what?** [Ask for the starting figure and the period](/blog/ai-case-study-three-questions/).
 4. **Who measured it?** The company, the seller or someone independent.
 5. **What did it cost?** Include equipment, time, training and disruption.
 6. **What happened to the people?** Look for changes in roles, workload and who can do the work.
@@ -76,7 +76,7 @@ Take a logistics manager whose director forwards the story with one line: "Why a
 
 A useful reply is short. The doubling was reported for one Dutch site and credited to automation, with no cost or timeframe. The faster AI-supported task is closer to something the team could test, because stock transfer compilation is a desk process.
 
-The manager proposes timing one similar task for two weeks. Then the team can try a tool on it and compare the results, including the corrections needed. That is a small, checkable step, and it answers the director with evidence from their own building.
+The manager proposes timing one similar task for two weeks. Then the team can try a tool on it and compare the results, [including the corrections needed](/blog/budget-for-the-checking/). That is a small, checkable step, and it answers the director with evidence from their own building.
 
 ## What you can take from it
 
@@ -88,4 +88,4 @@ Measure the whole job, including checking and rework. A task that is finished so
 
 Keep the claim, keep its owner's name attached, and keep your six questions beside it.
 
-*Source: TNGlobal, "AS Watson expands AI and robotics across retail supply chain", 23 November 2026. All operational figures are company-supplied and, as TNGlobal notes, not independently audited.*
+*Source: TNGlobal, ["AS Watson expands AI and robotics across retail supply chain"](https://technode.global/2026/11/23/as-watson-ai-robotics-retail-supply-chain/), 23 November 2026. All operational figures are company-supplied and, as TNGlobal notes, not independently audited.*

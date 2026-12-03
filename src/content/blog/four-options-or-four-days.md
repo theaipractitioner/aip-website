@@ -55,7 +55,7 @@ The steps below are our suggestion, built on his idea. They are not taken from t
 
 1. **Count your options.** Before the next planning meeting, write down how many genuinely different options you expect to discuss.
 2. **Ask what capped the number.** Was it the evidence, or was it time, energy and the habits of the people in the room?
-3. **Widen the field first.** Ask any general AI assistant for twenty different ways to approach the decision, including some you would normally dismiss. Treat the list as raw material.
+3. **Widen the field first.** Ask any general AI assistant for twenty different ways to approach the decision, including some you would normally dismiss. [Treat the list as raw material](/blog/experts-got-five-different-ideas/).
 4. **Narrow it yourselves.** Your team cuts the list down using what it knows about customers, costs and people. This is where judgement sits, and it stays with you.
 5. **Ask for the case against.** Give the assistant your preferred option and ask for the strongest argument against it. Read it before you decide.
 
@@ -65,8 +65,8 @@ Keep the people in charge of the decision. The assistant supplies breadth, and t
 
 There is a real risk of confusing volume with quality. Twenty options can include nineteen weak ones, and a tool that has never met your customers will not know which are naive. A longer list takes longer to sort, and the meeting still ends on a human decision.
 
-So run it as a small experiment. Try it on one decision, keep a note of whether the wider list changed anything, and judge by that.
+So [run it as a small experiment](/blog/learn-faster-than-you-commit/). Try it on one decision, keep a note of whether the wider list changed anything, and judge by that.
 
 The question costs nothing to ask. At your next planning meeting, find out whether the number of options was the answer or the budget.
 
-*Source: Felipe A. Csaszar, "AI Is Revolutionizing Strategic Decision-Making", Harvard Business Review, September–October 2026 issue, online 1 September 2026. Standfirst, summary and opening read; the body is paywalled. The five-step test is our own suggestion.*
+*Source: Felipe A. Csaszar, ["AI Is Revolutionizing Strategic Decision-Making"](https://hbr.org/2026/09/ai-is-revolutionizing-strategic-decision-making), Harvard Business Review, September–October 2026 issue, online 1 September 2026. Standfirst, summary and opening read; the body is paywalled. The five-step test is our own suggestion.*

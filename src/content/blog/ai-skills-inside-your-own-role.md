@@ -41,7 +41,7 @@ That is encouraging for experienced people. The ability to explain a tool's limi
 
 ## Learning that stays on the course
 
-Training can be real and still change nothing. Someone finishes a module, returns to a full week and carries on as before.
+[Training can be real and still change nothing](/blog/ai-fluency-signed-up-finished/). Someone finishes a module, returns to a full week and carries on as before.
 
 The gap is usually between knowing what a tool does and choosing a task to use it on. A manager can close much of that gap without a training budget.
 
@@ -49,7 +49,7 @@ The gap is usually between knowing what a tool does and choosing a task to use i
 
 Consider two people using the same tool on a supplier contract summary. One has managed that supplier for six years. The other joined last month.
 
-Both may receive a fluent answer. The experienced colleague is far more likely to notice a missing renewal clause or a payment term that reads oddly. Fluency makes errors harder to spot, so the person checking needs to know the subject.
+Both may receive a fluent answer. The experienced colleague is far more likely to notice a missing renewal clause or a payment term that reads oddly. [Fluency makes errors harder to spot](/blog/polished-work-hides-who-can-do-it/), so the person checking needs to know the subject.
 
 This also creates a duty towards newer staff. Pair them with someone who knows the work, and ask both to compare notes on what the tool missed.
 
@@ -58,7 +58,7 @@ This also creates a duty towards newer staff. Pair them with someone who knows t
 The following is our suggestion, not part of the survey.
 
 1. **Week one: list the work.** Ask each person for three tasks they do often that are text-heavy, repetitive or slow.
-2. **Week two: pick one task each.** Choose work the person knows well enough to check. Agree which information must stay out of the tool.
+2. **Week two: pick one task each.** Choose work the person knows well enough to check. Agree [which information must stay out of the tool](/blog/who-can-read-what-your-team-pasted/).
 3. **Week three: try it on real work.** Record the time taken and the corrections needed, next to the usual way of doing it.
 4. **Week four: show one another.** Each person explains one thing that worked and one that failed.
 
@@ -90,4 +90,4 @@ Ask what the person has tried on their own work, rather than which course they h
 
 More than half of those surveyed say they are learning. Your part is to give that learning somewhere to go.
 
-*Source: TNGlobal, "AI reshapes Singapore job market as employers prioritize skills, productivity in 2027: survey", 23 November 2026, reporting Robert Walters' 2027 Salary Survey (original not read).*
+*Source: TNGlobal, ["AI reshapes Singapore job market as employers prioritize skills, productivity in 2027: survey"](https://technode.global/2026/11/23/ai-reshapes-singapore-job-market-as-employers-prioritize-skills-productivity-in-2027-survey/), 23 November 2026, reporting Robert Walters' 2027 Salary Survey (original not read).*

@@ -11,7 +11,7 @@ readingTime: 4
 featured: true
 ---
 
-Giving your team an AI tool is the quick part. Telling them what it is for, and what happens to the time it saves, appears to matter far more.
+[Giving your team an AI tool is the quick part](/blog/change-programme-not-software-rollout/). Telling them what it is for, and what happens to the time it saves, appears to matter far more.
 
 That is the main message of a Boston Consulting Group survey released on 24 November 2026. BCG sells AI consulting, so every figure below is BCG's and should be read with that interest in mind.
 
@@ -45,7 +45,7 @@ Employees who use AI regularly, for at least half their daily tasks, report savi
 
 Notice what the definition of clarity includes. Knowing what to do with saved time is part of it. A department that never says what the time is for leaves each person to guess.
 
-Some will guess more output. Others will guess that fewer people are needed, and say nothing about the time at all.
+Some will guess more output. Others will guess [that fewer people are needed](/blog/cutting-jobs-is-not-an-ai-strategy/), and say nothing about the time at all.
 
 ## Check your own clarity first
 
@@ -74,7 +74,7 @@ Then ask three people to explain the plan back to you, separately. Where their a
 
 Take a client services team of eight whose manager has bought AI licences for everyone. Two people use the tool daily, three use it now and then, and three avoid it. Nobody has said what a good result looks like.
 
-The manager writes the page. The first target is the weekly client summary, which takes most of Friday. A named person checks every summary before it leaves. Time saved goes to calls with the five accounts that have gone quiet.
+The manager writes the page. The first target is the weekly client summary, which takes most of Friday. [A named person checks every summary](/blog/budget-for-the-checking/) before it leaves. Time saved goes to calls with the five accounts that have gone quiet.
 
 Nothing about the software has changed. Each person can now see why the work matters, what is expected of them and where the saved hours will go.
 
@@ -88,4 +88,4 @@ Review the page after a month. Cross out anything that turned out to be wrong, a
 
 Start with the page. It costs an hour, needs no budget, and shows you quickly whether your team shares one picture of the plan.
 
-*Sources: Boston Consulting Group, "For Asia-Pacific, Strategic Clarity Is the Key to Value", press release, 24 November 2026 (full report not read). TNGlobal coverage, 25 November 2026.*
+*Sources: Boston Consulting Group, ["For Asia-Pacific, Strategic Clarity Is the Key to Value"](https://www.bcg.com/press/24november2026-asia-pacific-strategic-clarity-key-value-ai), press release, 24 November 2026 (full report not read). [TNGlobal coverage](https://technode.global/2026/11/25/only-20-pct-of-apac-employees-have-strong-strategic-clarity-on-ai-survey/), 25 November 2026.*

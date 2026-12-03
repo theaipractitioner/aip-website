@@ -41,7 +41,7 @@ That makes the list cheap to produce and hard to argue with. A manager can colle
 
 Lanza gives a second idea, from the other end. She says that if employees have more technology but their work has not become meaningfully better, that is not transformation.
 
-It is a test a non-technical manager can use. Counting how many people have logged in or how many tools you own measures adoption. Asking whether the work got better measures the thing you wanted.
+It is a test a non-technical manager can use. Counting how many people have logged in or how many tools you own measures adoption. Asking [whether the work got better measures](/blog/ai-tools-used-factory-unchanged/) the thing you wanted.
 
 Most organisations count the first. Few ask the second.
 
@@ -51,13 +51,13 @@ Maya also runs AI learning as part of its talent development path, across produc
 
 This matters because it removes the idea that AI is a technical subject. If the compliance team and the legal team are on the same path, the questions come from the work, not from the technology.
 
-She also says AI can support a decision but should not own it. That line is short, and it matches what many managers already believe.
+She also says [AI can support a decision but should not own it](/blog/qualified-person-change-ai-recommendation/). That line is short, and it matches what many managers already believe.
 
 ## What the interview leaves out
 
 There are no numbers anywhere in the piece. It gives no hours saved, no volumes, no error rates and no headcount. Nothing in it is evidence that the approach worked. It describes what Maya did and not what happened.
 
-The interview does not address staff fear or resistance, so do not look to it for that. It covers one company, in one country, in one function.
+The interview does not address [staff fear or resistance](/blog/nearly-half-your-team-would-rather-not-tell-you/), so do not look to it for that. It covers one company, in one country, in one function.
 
 ## How to run a complaint list
 
@@ -89,4 +89,4 @@ Watch for items that look easy and are not. A task that depends on judgement or 
 
 Skip the question of where to put the tool. Ask your team what they already complain about, and start there. Then judge the result by whether the work got better.
 
-*Source: TNGlobal, 25 August 2026, a Q&A with Charee Lanza, Chief People Officer at Maya. The interview is Lanza's own account of her own company's programme and gives no figures.*
+*Source: TNGlobal, 25 August 2026, [a Q&A with Charee Lanza](https://technode.global/2026/08/25/mayas-charee-lanza-on-building-an-ai-first-workforce-without-losing-human-judgment-qa/), Chief People Officer at Maya. The interview is Lanza's own account of her own company's programme and gives no figures.*

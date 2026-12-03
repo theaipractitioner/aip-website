@@ -27,7 +27,7 @@ It was a field experiment. One group of firms was shown examples of how others h
 
 That design matters. It means the difference between the groups points to the examples themselves, and not only to the firms that chose to look. The summary does not describe how the firms were assigned or how long the study ran.
 
-The authors also tell leaders to map their workflows from beginning to end. They add that bottlenecks tend to move as each one is solved, so the work is never finished after the first fix.
+The authors also tell leaders to [map their workflows from beginning to end](/blog/redesign-the-workflow-first/). They add that bottlenecks tend to move as each one is solved, so the work is never finished after the first fix.
 
 ## The caveat
 
@@ -73,10 +73,10 @@ Not every example will suit your team. A redesign that works in a firm of twelve
 
 Treat each example as a prompt, not a recipe. Ask which part of it depends on the peer's size, rules or customers, and which part would hold anywhere. Keep the second kind and drop the first.
 
-Test the idea on a small piece of work before you change anything large. One process, one team and a few weeks is enough to learn whether the idea survives contact with your own situation. The aim is to find out cheaply, so a poor fit costs you a few weeks and not a quarter.
+[Test the idea on a small piece of work](/blog/learn-faster-than-you-commit/) before you change anything large. One process, one team and a few weeks is enough to learn whether the idea survives contact with your own situation. The aim is to find out cheaply, so a poor fit costs you a few weeks and not a quarter.
 
 ## The takeaway
 
 Do not start by asking what AI could do for your team. Ask who has already redesigned work like yours, and what they changed. In this study, the firms that looked at examples found more to do.
 
-*Source: Harvard Business Review, "For Real Performance Gains with AI, Start by Mapping Your Workflows", 1 November 2026. This post draws on the article's published summary; the full text is behind HBR's paywall. The 515 firms in the study were early-stage companies.*
+*Source: Harvard Business Review, ["For Real Performance Gains with AI, Start by Mapping Your Workflows"](https://hbr.org/2026/11/for-real-performance-gains-with-ai-start-by-mapping-your-workflows), 1 November 2026. This post draws on the article's published summary; the full text is behind HBR's paywall. The 515 firms in the study were early-stage companies.*

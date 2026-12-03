@@ -33,7 +33,7 @@ It is tempting to say three vendors must share a hidden dependency. Nobody has s
 
 ## Why it still matters to a manager
 
-Infotech makes one point worth keeping: two AI tools are not a backup plan unless they fail independently. Different vendors can still depend on common clouds, networks and software. If you keep a second tool "just in case", you have not tested whether it would be available at the same moment as the first.
+Infotech makes one point worth keeping: two AI tools are not a backup plan unless they fail independently. Different vendors can still depend on [common clouds, networks and software](/blog/mas-ai-inside-suppliers-software/). If you keep a second tool "just in case", you have not tested whether it would be available at the same moment as the first.
 
 The second point is practical. A failed request in a long, multi-step task can mean minutes of lost work, not one lost chat reply. Teams that ask AI to do anything lengthy carry that risk without noticing.
 
@@ -47,7 +47,7 @@ You do not need a technical team for any of this. You need an afternoon and a li
 2. **Sort each task by what happens if it stops.** Some work can wait until the service returns. Some can use a smaller tool or a template. Some must go back to the manual process, and you should name it.
 3. **Keep copies outside the tool.** Save drafts, prompts and half-finished results somewhere your team controls, so work can resume elsewhere.
 4. **Name the person who calls it.** Decide who says "we are switching to the manual route", and after how long. Without a name, everyone waits and nobody decides.
-5. **Try it once.** Pick a quiet hour, switch the tool off and run one task by hand. You will find the gaps in twenty minutes, not during a client deadline.
+5. **Try it once.** Pick a quiet hour, [switch the tool off](/blog/switch-the-ai-off-test/) and run one task by hand. You will find the gaps in twenty minutes, not during a client deadline.
 
 Here is an invented example of what the list might look like for a small marketing team. Drafting social posts can wait three hours, so the rule is to wait. Summarising a client call can be done from the recording, so the rule is to listen and take notes by hand. Checking a contract for a deadline falls back to a named colleague, who is told in advance. The whole plan fits on one page and takes an afternoon to write.
 
@@ -59,4 +59,4 @@ This is one incident, with an unknown cause, reported by two secondary sources. 
 
 If your team does not use AI tools yet, the question is easier to answer, not less relevant. Before you depend on one, decide what happens on the morning it is not there.
 
-*Sources: Infotech, "Overlapping AI Outages Expose an Enterprise Resilience Gap", 4 September 2026. AI Governance Institute, "Simultaneous ChatGPT, Grok, and Claude Outage Exposes AI Concentration Risk", 3 September 2026. Infotech is an IT research and advisory firm that sells its own services.*
+*Sources: Infotech, ["Overlapping AI Outages Expose an Enterprise Resilience Gap"](https://www.infotech.com/software-reviews/vendor-technology-notes/overlapping-ai-outages-expose-an-enterprise-resilience-gap), 4 September 2026. AI Governance Institute, ["Simultaneous ChatGPT, Grok, and Claude Outage Exposes AI Concentration Risk"](https://aigovernance.com/news/simultaneous-chatgpt-grok-and-claude-outage-exposes-ai-concentration-risk), 3 September 2026. Infotech is an IT research and advisory firm that sells its own services.*

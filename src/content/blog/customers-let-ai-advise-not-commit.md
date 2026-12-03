@@ -58,7 +58,7 @@ Take any customer journey in your business and mark each step as one of two kind
 - **Advising:** the tool suggests, summarises or drafts, and the customer decides.
 - **Committing:** the tool does something that costs money, changes a record or binds someone to a term.
 
-Every committing step is where you should expect hesitation, and where a visible human check earns its place. The reason is not that the AI is likely to be wrong. The reason is that a large share of customers say they will not accept it without a say.
+Every committing step is where you should expect hesitation, and where [a visible human check](/blog/qualified-person-change-ai-recommendation/) earns its place. The reason is not that the AI is likely to be wrong. The reason is that a large share of customers say they will not accept it without a say.
 
 ## An invented example
 
@@ -70,7 +70,7 @@ Then the broker adds a button that lets the tool renew the chosen policy automat
 
 1. **Map one journey.** Pick a customer process that now involves AI and list its steps in order.
 2. **Mark each step advising or committing.** Be strict. If the customer cannot easily reverse it, it commits.
-3. **Add a visible check to each committing step.** That might be a confirmation screen, an approval above a set amount, or a named person who reviews it.
+3. **Add a visible check to each committing step.** That might be a confirmation screen, an approval above a set amount, or [a named person who reviews it](/blog/cases-that-must-go-to-a-person/).
 4. **Offer controls before you are asked.** The Checkout.com list is a ready checklist: a cap, an instant way to revoke, a reversal window and a threshold for approval.
 5. **Watch where customers drop out.** If people abandon the journey at the committing step, you have found the trust gap in your own data.
 
@@ -80,4 +80,4 @@ The finding comes from consumer surveys paid for by payments companies. It tells
 
 What it does give you is a sorting rule. Before you automate the last step of a process, find out whether it advises or commits, and who agreed to that.
 
-*Sources: Alipay+ and S&P Global report, published 1 to 2 September 2026, as reported by The Paypers (4 September) and Business Wire distribution. Checkout.com, "Agentic Commerce 2026", June 2026, as reported by Fintech News Singapore. Both Alipay+ and Checkout.com sell payment technology.*
+*Sources: Alipay+ and S&P Global report, published 1 to 2 September 2026, as reported by [The Paypers](https://thepaypers.com/fraud-and-fincrime/news/alipay-and-sp-global-report-finds-trust-gap-in-ai-commerce) (4 September) and Business Wire distribution. Checkout.com, "Agentic Commerce 2026", June 2026, as reported by Fintech News Singapore. Both Alipay+ and Checkout.com sell payment technology.*
