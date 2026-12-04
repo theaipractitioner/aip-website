@@ -70,7 +70,7 @@ minutes.
 Those figures are from July and they are Uber describing its own programme, so treat them as the
 company's account rather than an independent finding. But the method underneath them is the part
 that transfers, and Naga states it plainly: "You can't automate them effectively by looking at
-process diagrams or documentation. You have to understand how the work actually gets done."
+process diagrams or documentation. You have to understand [how the work actually gets done](/blog/change-programme-not-software-rollout/)."
 
 ## Why that sentence is the whole thing
 
@@ -91,7 +91,7 @@ it is legible and cheap for as long as there have been tools to distribute.
 
 ## The loop back to Monday
 
-On Monday I wrote about OpenAI's finding that AI use has grown 108 times in legal since February,
+On Monday I wrote about OpenAI's finding that [AI use has grown 108 times in legal](/blog/legal-grew-108-times-engineering-grew-five/) since February,
 41 times in sales and recruiting, and only five times in engineering. The functions everyone assumed
 would lead are not leading.
 

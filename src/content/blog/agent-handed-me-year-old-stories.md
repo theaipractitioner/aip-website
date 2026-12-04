@@ -48,7 +48,7 @@ looking exactly like every useful digest that came before it, with the same tone
 confident structure, and the difference was entirely in whether the dates meant what I assumed
 they meant.
 
-Yesterday's post was about an agent that never finishes. This is the opposite failure and it is
+Yesterday's post was about [an agent that never finishes](/blog/the-agent-never-finished/). This is the opposite failure and it is
 worse, because at least the first one is visible. This one hands you something finished and wrong,
 and looks pleased with itself.
 
@@ -82,7 +82,7 @@ No drama. A morning to notice, an afternoon to fix, and a version number.
 
 ## What this has to do with Monday
 
-On Monday I wrote about a German tax network that got 84% of its people using AI every week, and
+On Monday I wrote about [a German tax network](/blog/change-programme-not-software-rollout/) that got 84% of its people using AI every week, and
 the argument was that adoption is a management problem rather than a software problem.
 
 This is what managing it looks like on an ordinary Wednesday. Not a crisis, not a governance

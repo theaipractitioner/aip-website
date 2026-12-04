@@ -23,7 +23,7 @@ The distinction sounds like hair-splitting until you look at what it covers. A c
 answer and you decide what to do with it. An agent does the thing itself. It approves an invoice,
 updates a customer record, moves funds between accounts.
 
-That changes who carries the consequences. When a chatbot is wrong, someone reads the answer and
+[That changes who carries the consequences](/blog/the-agent-never-finished/). When a chatbot is wrong, someone reads the answer and
 catches it, or does not. When an agent is wrong, the invoice is already paid.
 
 Accountability for that stays exactly where it was. It sits with the manager who deployed the agent,
@@ -35,7 +35,7 @@ visibility.
 
 Three things are worth taking seriously here, and all three are checkable rather than promised.
 
-IMDA, Singapore's Infocomm Media Development Authority, has published a Model AI Governance
+IMDA, Singapore's Infocomm Media Development Authority, [has published a Model AI Governance](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2026/updated-model-ai-governance-framework-for-agentic-ai)
 Framework for Agentic AI. Keeping humans meaningfully accountable is one of its four pillars, which
 is a stronger position than most governance documents take. It does not say a human should be
 consulted. It says a named human remains answerable.
@@ -86,7 +86,7 @@ software that takes an action rather than producing a suggestion. Then name the 
 for each one.
 
 Most managers cannot complete that list. More to the point, most have never been asked to, which is
-why the gap has not surfaced. It is not a competence failure. Nobody has requested the inventory, so
+why the gap has not surfaced. It is not a competence failure. Nobody has [requested the inventory](/blog/nearly-half-your-team-would-rather-not-tell-you/), so
 nobody has kept it.
 
 If your answer is that you do not have any agents yet, that is the best possible time to write the
@@ -107,7 +107,7 @@ agent nobody monitors is not governed by having been written down.
 
 ## Who is telling you this, and what they sell
 
-The article that carried the Singapore material is a contributed column by Karl Crowther, Area Vice
+The article that carried the Singapore material is a contributed column by [Karl Crowther](https://technode.global/2026/08/28/your-newest-employee-is-an-agent-who-is-accountable/), Area Vice
 President for Middle East and Africa and South Asia at UiPath. UiPath sells agent orchestration
 software.
 

@@ -45,10 +45,10 @@ looks like, working with decades of proprietary material.
 
 Most organisations pricing an AI project price the wrong item. They ask what the platform costs,
 what the seats cost, what the integration partner charges. Those are real costs and they are not the
-big one. The big one is expert attention, and it is expensive precisely because the experts are
+big one. The big one is [expert attention](/blog/experts-got-five-different-ideas/), and it is expensive precisely because the experts are
 already busy doing the job the project is meant to improve.
 
-If Monday's post was about how little the median company spends, this is the other half of it. The
+If Monday's post was about [how little the median company spends](/blog/median-company-spends-11-95-a-year-per-person/), this is the other half of it. The
 median company spends $11.95 a head because it is buying licences. The number gets serious when you
 start spending people.
 
@@ -128,7 +128,7 @@ perfectly good outcome to reach in an afternoon rather than eighteen months in.
 
 ---
 
-*Sources: Thomson Reuters press release, 24 August 2026, and
+*Sources: [Thomson Reuters press release](https://www.thomsonreuters.com/en/press-releases/2026/august/thomson-reuters-leverages-its-world-class-data-assets-to-launch-its-own-frontier-model), 24 August 2026, and
 [SiliconANGLE's coverage of the launch](https://siliconangle.com/2026/08/24/thomson-reuters-launches-proprietary-ai-model-for-legal-work/),
 same date. All figures are the company's own, published by the company, and describe its own
 product.*

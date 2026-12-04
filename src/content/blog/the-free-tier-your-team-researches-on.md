@@ -55,7 +55,7 @@ Here is the shape of it in most places I talk to.
 The organisation has not bought AI licences, or has bought a handful for a pilot. Meanwhile a good
 proportion of staff have signed up for a free account themselves, and they use it for real work.
 They summarise documents with it. They ask it to explain an unfamiliar regulation. They use it to
-research suppliers, competitors and markets before a meeting.
+[research suppliers, competitors and markets](/blog/agent-handed-me-year-old-stories/) before a meeting.
 
 None of this appears in any procurement record. It is not shadow IT in the old sense of somebody
 installing software they should not have. It is people using a free tool because it helps and nobody
@@ -110,7 +110,7 @@ comparison or a market view, the answer deserves more attention than it has been
 Find out which tier your team is actually using. Most people do not know.
 
 That is the whole task, and it takes one conversation. Everything else follows from the answer, and
-you will probably learn something about how much AI is already inside your organisation while you
+you will probably learn something about [how much AI is already inside](/blog/legal-grew-108-times-engineering-grew-five/) your organisation while you
 are asking.
 
 ---

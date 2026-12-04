@@ -113,9 +113,9 @@ subscription. If the framing is useful to you, the full article is worth the acc
 
 ## Where this leaves the week
 
-This week I have written about a median company spending $11.95 per person a year, a business
-launching a website with two pages deliberately switched off, half a workforce not admitting what
-they use, and a company spending $40 million to discover the money was in its people and its own
+This week I have written about [a median company spending](/blog/median-company-spends-11-95-a-year-per-person/) $11.95 per person a year, a business
+launching a website with [two pages deliberately switched off](/blog/we-launched-a-website-with-two-pages-switched-off/), [half a workforce not admitting](/blog/nearly-half-your-team-would-rather-not-tell-you/) what
+they use, and a company [spending $40 million](/blog/they-spent-40-million-the-computer-time-cost-450000/) to discover the money was in its people and its own
 material.
 
 There is one thread through all four. Almost everything that matters in this is not the technology.

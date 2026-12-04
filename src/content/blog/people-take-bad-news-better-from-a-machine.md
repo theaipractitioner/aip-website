@@ -23,7 +23,7 @@ points at a decision almost every organisation is currently getting backwards.
 
 ## Where the numbers come from
 
-MIT Sloan Management Review has summarised a meta-analysis covering 163 studies and more than 82,000
+MIT Sloan Management Review [has summarised a meta-analysis](https://sloanreview.mit.edu/article/three-things-to-know-about-customer-resistance-to-ai/) covering 163 studies and more than 82,000
 participants, looking at when customers will and will not accept dealing with AI.
 
 A meta-analysis is not a single experiment. It pools results across many, which makes the direction
@@ -90,7 +90,7 @@ percentage points of acceptance.
 
 That is an argument for automating the message. It is not an argument for removing the person. The
 research says people accept the answer more readily from a system, not that they need nobody
-afterwards. The sensible shape is a clear automated decision with a named human route behind it for
+afterwards. The sensible shape is a clear automated decision with [a named human route](/blog/singapore-wrote-down-who-owns-every-ai-agent/) behind it for
 the cases that warrant one, which is close to the opposite of a chatbot that will not let you
 through.
 
@@ -105,7 +105,7 @@ taken after the build. It is part of the design, and it has a measurable price a
 
 It also means the honest version of the question is harder than it looks. You cannot dodge the
 penalty by not mentioning it, at least not for long, and organisations that have tried to be quiet
-about automation have generally found the disclosure happens anyway and costs more when it does.
+about automation have generally found [the disclosure happens anyway](/blog/nearly-half-your-team-would-rather-not-tell-you/) and costs more when it does.
 
 ## What to do with this on Monday
 

@@ -82,7 +82,7 @@ career has none of that, and every incentive to find an edge.
 
 The problem is what it implies about where the knowledge now sits. The people with the least
 authority to change how work gets done are the ones who best understand the tool that could change
-it. That is a management problem rather than a training problem, and another round of licences will
+it. [That is a management problem](/blog/change-programme-not-software-rollout/) rather than a training problem, and another round of licences will
 not touch it.
 
 ## What this is not
@@ -114,7 +114,7 @@ quietly doing something nobody has written down.
 
 Tomorrow I want to look at the other half of this: what separates the people getting real value from
 these tools from the people getting very little. It is not the licence, and it is not the budget. It
-turns out to be the expertise the person already had.
+turns out to be [the expertise the person already had](/blog/ai-skills-above-an-mba/).
 
 ---
 

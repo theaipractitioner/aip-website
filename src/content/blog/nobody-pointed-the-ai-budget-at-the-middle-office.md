@@ -37,7 +37,7 @@ technical team, or to marketing because marketing volunteered, or to customer se
 volumes made the arithmetic easy. Compliance got a memo about acceptable use.
 
 That pattern is exactly what yesterday's and Monday's evidence has been circling. On Monday the
-figures showed legal, sales and recruiting growing far faster than engineering. This piece explains
+figures showed [legal, sales and recruiting growing](/blog/legal-grew-108-times-engineering-grew-five/) far faster than engineering. This piece explains
 where a lot of that growth has room to go, and why the budget has not followed it yet.
 
 ## What "exception-heavy" is describing
@@ -47,7 +47,7 @@ This is the phrase worth taking away, and it repays a minute of thought.
 Exception-heavy work is work where every case is slightly different. Not different in kind:
 different in detail. A hundred contracts that are ninety per cent the same document, and the ten
 per cent that varies is the whole job. A risk assessment where the framework is fixed and the
-judgement about this particular supplier is not. A compliance check where you know precisely what
+[judgement about this](/blog/experts-got-five-different-ideas/) particular supplier is not. A compliance check where you know precisely what
 you are looking for and cannot write down in advance what it will look like when you find it.
 
 Here is why that matters historically. Exception-heavy work is precisely the work that survived the
