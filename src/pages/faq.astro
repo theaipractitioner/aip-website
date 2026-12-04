@@ -5,7 +5,7 @@ import SectionHeading from "../components/SectionHeading.astro";
 import { TRADING_NAME, booking } from "../config/site";
 
 /* ------------------------------------------------------------------ */
-/*  The ten questions the ICP actually asks (Marketing Plan §5.2).     */
+/*  The questions the ICP actually asks (Marketing Plan §5.2), plus tools.     */
 /*                                                                     */
 /*  Each answer is written to be quotable in isolation: 40–60 words,   */
 /*  answering the question completely without needing the rest of the  */
@@ -32,6 +32,10 @@ const faqs = [
   {
     q: "Is there AI training for non-technical staff?",
     a: "Yes. No coding and no prior AI experience are required. The skills that make someone good at their job (judgement, clear thinking, knowing what good looks like) are the same skills that make them good at using AI. Training for non-technical professionals is the core of this practice.",
+  },
+  {
+    q: "Which AI tools do you use, and are free versions enough?",
+    a: "Claude Code is our primary tool, but you do not need it to start. Claude's free plan includes chat and Projects, which is enough for someone new to AI. We also use ChatGPT, mainly for research, and Gemini for specialised tasks; Copilot only if a client asks. For real company data, use a paid business plan.",
   },
   {
     q: "How much does AI training for a team cost?",
