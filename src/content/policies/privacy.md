@@ -1,9 +1,9 @@
 ---
 title: "Privacy Policy"
 policyId: "AIP-PS-001"
-version: "1.0"
-effectiveDate: 1 September 2026
-nextReview: "1 September 2027, or sooner on material change"
+version: "1.1"
+effectiveDate: 4 December 2026
+nextReview: "8 December 2027, or sooner on material change"
 owner: "Tim Parkin, Director"
 appliesTo: "theaipractitioner.ai and all personal data processed in the course of AIP's business"
 summary: "What personal information we collect, why we hold it, who else processes it on our behalf, and the rights you have over it."
@@ -15,7 +15,7 @@ order: 1
 
 Groundframe Ltd (company number 09715227), registered office 49 Station Road, Polegate, East Sussex, BN26 6EA, United Kingdom, trading as The AI Practitioner (“AIP”, “we”, “us”, “our”), is the Data Controller responsible for your personal data under the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.
 
-Groundframe Ltd t/a The AI Practitioner is the Data Controller for all personal data described in this policy, without exception. Where AIP engages other organisations to process personal data on our behalf — for example the technology and professional-service providers listed in Section 12 — those organisations act only as Processors, under our instructions and subject to written processor terms; they do not become Controllers of that data.
+Groundframe Ltd t/a The AI Practitioner is the Data Controller for all personal data described in this policy, without exception. Some organisations listed in Section 12 process personal data on our behalf, as processors, under written processor terms. Others, such as banks, professional advisers, regulators and some technology providers, act under their own terms and privacy policies and may be controllers in their own right for the data they hold.
 
 Tim Parkin, Director, is AIP's policy owner and designated privacy contact, and the operational lead for data protection matters. He acts on behalf of Groundframe Ltd as Data Controller; he is not personally the Data Controller and is not personally the contracting party for AIP's services.
 
@@ -44,7 +44,7 @@ This policy explains what personal data we collect, why we collect it, how we us
 | ICO | The Information Commissioner's Office, the United Kingdom's independent regulator for data protection. |
 | Restricted transfer | Making personal data accessible to a separate organisation located outside the United Kingdom, which UK GDPR requires to be protected by an appropriate safeguard. See Sections 4 and 12. |
 | Legitimate Interests Assessment (LIA) | AIP's internal record of the three-part test — purpose, necessity, balancing — used to justify relying on legitimate interests as a lawful basis for a particular purpose. See Section 7. |
-| Vendor register | AIP's internal record of each supplier we use: its contracting entity, the personal data involved, where that data is processed, the transfer mechanism relied on, and the processor terms in place. Maintained under our Data Protection Policy (AIP-PS-003). |
+| Vendor register | AIP’s internal record of each supplier we use: its contracting entity, the personal data involved, where that data is processed, the transfer mechanism relied on, and any processor terms in place. Maintained under our Data Protection Policy (AIP-PS-003). |
 
 ## 4. Our International Operating Context
 
@@ -158,7 +158,7 @@ Because of that restriction, AI providers do not receive identifiable client per
 
 **Analytics.** theaipractitioner.ai uses Cloudflare Web Analytics, and nothing else, to measure site traffic and performance. It is cookieless: it does not set cookies, does not read or write browser storage on your device, and does not build a cross-site identifier or a profile of you. Measurement is aggregated.
 
-**Fonts.** The site uses two typefaces, Fraunces and Plus Jakarta Sans, served externally by Google Fonts. Loading a page therefore causes your browser to make a request to Google's font infrastructure, which involves your IP address in the ordinary way that any external web request does. We disclose this because it is an external request, not because it is used to track you.
+**Fonts.** The site uses two typefaces, Fraunces and Plus Jakarta Sans, served from our own site. Loading a page sends no request to a third-party font service.
 
 **Booking.** Our booking page is provided by Cal.com and is hosted on Cal.com's own domain. It is linked from our website, not embedded within it. When you follow that link you are on Cal.com's site, and Cal.com's own privacy and cookie practices apply there.
 
@@ -166,16 +166,17 @@ Because of that restriction, AI providers do not receive identifiable client per
 
 ## 12. Who We Share Your Data With, and International Transfers
 
-We share personal data only with the recipients below, and only to the extent necessary. Each is engaged under that provider's processor terms, and the definitive record for every supplier — its contracting entity, the personal data involved, where that data is processed, the transfer mechanism relied on and the processor terms in place — is our internal vendor register, maintained under our Data Protection Policy (AIP-PS-003) and reviewed at each policy review.
+We share personal data only with the recipients below, and only to the extent necessary. Where a provider processes personal data for us under processor terms, we rely on those terms. Some recipients act under their own terms and privacy policy instead. Our internal vendor register records, for each supplier, its contracting entity, the personal data involved, where that data is processed, the transfer mechanism relied on and any processor terms in place. It is maintained under our Data Protection Policy (AIP-PS-003) and reviewed at each policy review.
 
 | Recipient | What they do for us | Where processed and transfer basis |
 | --- | --- | --- |
 | Cloudflare, Inc. | Website hosting, content delivery, DNS and security; the /api/contact endpoint that receives enquiry submissions; Cloudflare Web Analytics | United States, over a global network with UK and EU points of presence. Transfers outside the UK are covered by the UK International Data Transfer Addendum to the EU Standard Contractual Clauses. |
 | Notion Labs, Inc. | Our CRM and knowledge system, and the destination record created for each contact-form submission and client engagement | United States. Covered by the UK Addendum to the EU Standard Contractual Clauses. |
-| Google (Google Workspace) | Email, file storage and calendar — including the notification generated when an enquiry arrives | European Union and United States. Covered by UK adequacy regulations for EU processing, and by the UK Addendum to the EU Standard Contractual Clauses for transfers to the United States. |
-| Google (Google Fonts) | External web-font delivery to your browser, as described in Section 11 | United States. Covered by the UK Addendum to the EU Standard Contractual Clauses. |
+| Namecheap, Inc. (Private Email) | Business email, including receiving the notification of a new enquiry. Namecheap also administers our domain | United States. Namecheap states that international transfers are made subject to appropriate standard contractual clauses. |
+| Resend (Plus Five Five, Inc.) | Sends us the email notification of a new enquiry | United States. Covered by the UK Addendum to the EU Standard Contractual Clauses. |
+| Apple (iCloud) | Storage of business documents, and our calendar | Controlled for UK individuals by Apple Distribution International Limited in Ireland; generally stored in the United States. Apple states that international transfers are governed by Standard Contractual Clauses. |
 | Xero | Accounting and invoicing | Xero is a New Zealand company, and New Zealand is covered by UK adequacy regulations. Where processing occurs outside an adequate country, the UK Addendum to the EU Standard Contractual Clauses applies. |
-| Cal.com, Inc. | External scheduling and booking, and the Cal Video meeting option where that is used | United States. We currently use Cal.com's European deployment (Cal.eu), but Cal.com states that its data is processed in the United States, so we treat this as a transfer covered by the UK Addendum to the EU Standard Contractual Clauses rather than relying on adequacy. |
+| Cal.com, Inc. | External scheduling and booking, and the Cal Video meeting option where that is used | United States. Covered by the UK Addendum to the EU Standard Contractual Clauses. |
 | Stripe | Payment processing where an invoice is settled by card | Ireland and the United States. Covered by UK adequacy regulations for EU processing and by the UK Addendum to the EU Standard Contractual Clauses for transfers to the United States. |
 | Zoom Communications, Inc. | Our default remote meeting platform | United States. Covered by the UK Addendum to the EU Standard Contractual Clauses. |
 | Microsoft | Microsoft Teams, as an alternative meeting platform where a client requires it | European Union and United States. Covered by UK adequacy regulations for EU processing and by the UK Addendum to the EU Standard Contractual Clauses for transfers to the United States. |
@@ -184,11 +185,7 @@ We share personal data only with the recipients below, and only to the extent ne
 | Our accountant, legal advisers and insurers | Professional advice and statutory support, where necessary | United Kingdom. |
 | Regulators and authorities | HMRC, Companies House and the ICO, where required by law | United Kingdom. |
 
-Our domain registrar administers the theaipractitioner.ai domain. It does not process personal data beyond ordinary domain administration, so it is recorded in our internal asset and vendor register rather than listed above as a recipient of your personal data.
-
 Where a recipient above is a separate organisation located outside the United Kingdom, sharing personal data with it is a restricted transfer under UK GDPR, and we rely on the safeguard stated in that recipient's row so that your data receives a level of protection essentially equivalent to that under UK GDPR. This is separate from AIP's own personnel accessing UK-controlled data from Cambodia, which is described in Section 4 and is not a restricted transfer to a separate organisation.
-
-Our booking provider currently operates the European Cal.eu environment. We are migrating that account to Cal.com, and the migration is tracked as a supplier-continuity action in our internal vendor register. This does not change what data is processed or the safeguards that apply to it.
 
 ## 13. Just-in-Time Privacy Notices
 
@@ -227,9 +224,9 @@ As a director-led business, we keep our security measures proportionate to the d
 - A password manager (NordPass) generating and storing a unique password for every account, with no shared logins
 - Least-privilege access, recorded in an internal access register that covers human users, service accounts, API identities, automations and external advisers
 - Minimising the data we collect, and not collecting special-category data or data we do not need
-- Working only with established providers, under their processor terms, as described in Section 12
+- Working only with established providers, as described in Section 12
 
-**Multi-factor authentication (MFA).** We want to be accurate rather than reassuring here. MFA is enabled on Stripe, Xero, NordPass, our Apple account and our business banking. It is **not yet enabled** on every other system we use. Completing that rollout is an active, prioritised security improvement, starting with Google Workspace, Cloudflare, our domain registrar and Notion. In the meantime every account uses a unique, strong password held in the password manager, and MFA is required for any new system we onboard where the provider supports it.
+**Multi-factor authentication (MFA).** Multi-factor authentication is enabled on the business systems we use that support it. Every account has a unique, strong password held in our password manager, and multi-factor authentication is required for any new system we adopt where the provider supports it.
 
 We do not operate a formal Information Security Management System (ISMS) and we do not hold a security certification such as ISO 27001 or Cyber Essentials. These are not proportionate for a business of our size, and we do not claim controls we do not have. As AIP grows beyond a director-led operation, we intend to formalise these measures under a dedicated Information Security Policy.
 
@@ -294,19 +291,15 @@ We distinguish between material and minor changes. A material change is one that
 
 Tim Parkin, Director, also owns AIP's internal Policy Evidence and Source Register, which records the supporting evidence, dates and references — for example ICO registration and processor terms — behind the commitments made in this policy and our other Tier 1 policies.
 
-**22.1 What Changed at Version 1.0**
+**22.1 What Changed at Version 1.1**
 
-Version 1.0 is the outcome of the fifth and final review in this cycle, applying the v0.4 to v1.0 Update Notes of 31 August 2026. The substantive changes were:
+Version 1.1 updates this document to match the systems now in use. The changes were:
 
-- **ICO registration** recorded as completed under reference C2019678, and the publication-readiness gates removed as satisfied.
-- **Company number corrected** to 09715227, and all pre-launch, dormancy and working-draft wording removed.
-- **Contact-form flow corrected** to the live implementation: submissions reach a Cloudflare endpoint, create a Notion record and generate a Google Workspace notification.
-- **AI position rewritten** — Claude, ChatGPT and Gemini named as the approved services, under an absolute restriction on identifiable, confidential or unpublished client information.
-- **Analytics and cookies** confirmed as Cloudflare Web Analytics only, with Google Fonts disclosed and the absence of a cookie banner explained.
-- **Recipient table rebuilt** from the confirmed supplier register: Acuity and Mailchimp removed; Cal.com, Stripe, Zoom, Microsoft Teams and Google Fonts added.
-- **Recordings and transcripts removed** as a data category and retention row, because none are created; retention aligned to a single master schedule.
-- **Special-category wording narrowed**, so the legal-claims condition is no longer relied on as a general justification.
-- **Security stated exactly** — the precise multi-factor authentication position replaces the previous blanket claim.
+- Booking updated: the account has moved from the Cal.eu environment to Cal.com.
+- Email and enquiry notifications updated: Namecheap Private Email, Resend and Apple iCloud replace Google Workspace.
+- Typefaces are now served from our own site, so Google Fonts is no longer a recipient.
+- Multi-factor authentication statement updated.
+- Wording on processor terms made more precise.
 
 This version is approved by Director approval. No external legal review has been carried out.
 
@@ -318,7 +311,8 @@ This version is approved by Director approval. No external legal review has been
 | 0.2 | 15/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Corrected Data Controller identification and Cambodia access wording. Added Definitions, AI tools, breaches, automated decision-making, indirect data, data lifecycle and rights procedure. Added the no-sale commitment. |
 | 0.3 | 17/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Added pre-launch ICO gating, confirmed processors in place of placeholders, AI providers as a recipient category, an expanded retention schedule, and new sections on required data and just-in-time notices. |
 | 0.4 | 18/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Reviewed with no structural or content changes required; confirmed ready to progress to Version 1.0 once the publication gates were satisfied. |
-| 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Fifth and final review. Published as Version 1.0, effective 1 September 2026. Changes are set out in full at Section 22.1. |
+| 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Published as Version 1.0, effective 1 September 2026. |
+| 1.1 | 4/Dec/2026 | Tim Parkin, Director | Approved | Booking, email, font, security and processor-terms statements updated. See Section 22.1. |
 
 **22.3 Privacy Governance Metrics**
 

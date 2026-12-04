@@ -1,9 +1,9 @@
 ---
 title: "Cookie Policy"
 policyId: "AIP-PS-002"
-version: "1.0"
-effectiveDate: 1 September 2026
-nextReview: "1 September 2027, or sooner on material change, and after any material website or supplier change"
+version: "1.1"
+effectiveDate: 4 December 2026
+nextReview: "8 December 2027, or sooner on material change"
 owner: "Tim Parkin, Director"
 appliesTo: "theaipractitioner.ai and any cookies or similar technologies it uses"
 summary: "What this site stores on your device. It sets no cookies and uses cookieless Cloudflare Web Analytics."
@@ -63,7 +63,7 @@ The table below reflects the technologies confirmed on the live site by the prod
 | --- | --- | --- | --- | --- |
 | Cloudflare Web Analytics | Cloudflare, Inc. | Aggregated measurement of site traffic and performance | No — cookieless; nothing is stored on or read from your device | No |
 | Hosting, CDN and security | Cloudflare, Inc. | Serves the site and protects it from attack and abuse | No cookie is set in the current configuration | No — strictly necessary in any event |
-| Web fonts (Fraunces, Plus Jakarta Sans) | Google Fonts | Serves the site's typefaces to your browser from Google's font infrastructure | No | No — but the external request is disclosed in Section 7.2 |
+| Web fonts (Fraunces, Plus Jakarta Sans) | AIP (self-hosted) | Serves the site’s typefaces from our own site | No | No |
 | Contact form | AIP, via the Cloudflare /api/contact endpoint | Receives your enquiry and passes it to our systems | No cookie is set | No |
 
 Because no technology in the table stores or reads anything on your device that requires consent, there is nothing here for you to accept or reject. Section 8 explains why there is no cookie banner, and Section 10 explains why “cookieless” does not mean “no data is processed”.
@@ -90,18 +90,17 @@ Where we link out to a third party's own website, no AIP cookie is involved — 
 
 **7.1 Cal.com (Booking)**
 
-We use Cal.com to manage consultation bookings, currently through its European environment at Cal.eu. Our booking link takes you to Cal.com's own hosted booking page; the booking interface is **not** embedded within theaipractitioner.ai. No AIP-side cookie is set by Cal.com. Once you are on Cal.com's page, Cal.com's own privacy policy and cookie practices govern that page, not this policy. If we ever embed the booking widget directly in our site — for example via an iframe — this policy will be updated to list any cookies it sets, and consent will be obtained where required before that change goes live.
+We use Cal.com to manage consultation bookings. Our booking link takes you to Cal.com’s own hosted booking page; the booking interface is not embedded within theaipractitioner.ai. No AIP-side cookie is set by Cal.com. Once you are on Cal.com’s page, Cal.com’s own privacy policy and cookie practices govern that page, not this policy. If we ever embed the booking widget directly in our site — for example via an iframe — this policy will be updated to list any cookies it sets, and consent will be obtained where required before that change goes live.
 
-**7.2 Google Fonts**
+**7.2 Typefaces**
 
-Our typefaces are served externally by Google Fonts rather than from our own server. When a page loads, your browser makes a request to Google's font infrastructure, which involves your IP address in the same way as any external web request. This sets no cookie and stores nothing on your device, so it does not require consent under PECR. We disclose it because it is an external request that you would not otherwise know about, not because it is used to track you.
+Our typefaces are served from our own site. Loading a page sends no request to a third-party font service, and nothing is stored on your device.
 
 **7.3 Provider Policies**
 
 For full detail, the relevant providers' own policies are:
 
 - Cloudflare — [cloudflare.com/privacypolicy](https://www.cloudflare.com/privacypolicy/)
-- Google (including Google Fonts) — [policies.google.com/privacy](https://policies.google.com/privacy)
 - Cal.com — [cal.com/privacy](https://cal.com/privacy)
 
 ## 8. Why There Is No Cookie Banner
@@ -133,7 +132,7 @@ It is worth being clear about a distinction that is easy to blur, and that we wo
 
 **PECR** governs storing or reading information on your device. That is the cookie question, and on theaipractitioner.ai the answer is that we do not do it beyond what is strictly necessary — which is why there is no banner.
 
-**UK GDPR** governs the processing of personal data, wherever it comes from. That is a separate question with a different answer. Serving you a web page necessarily involves processing some data about the request — your IP address reaches our hosting provider, and reaches Google's font infrastructure when your browser requests our typefaces. Cloudflare Web Analytics processes request data to produce aggregated statistics. None of that requires a cookie, and none of it identifies you to us as an individual, but it is still processing.
+**UK GDPR** governs the processing of personal data, wherever it comes from. That is a separate question with a different answer. Serving you a web page necessarily involves processing some data about the request — your IP address reaches our hosting provider. Cloudflare Web Analytics processes request data to produce aggregated statistics. None of that requires a cookie, and none of it identifies you to us as an individual, but it is still processing.
 
 So “cookieless” means “nothing stored on your device”. It does not mean “no data is processed”. What is processed, why, on what lawful basis and for how long is set out in our Privacy Policy (AIP-PS-001).
 
@@ -175,18 +174,12 @@ We may update this policy as our tools, services, or the law change. We distingu
 
 The version number and status shown in the document control table above reflect the current version. All changes, minor and material, are logged in the version history below.
 
-**14.1 What Changed at Version 1.0**
+**14.1 What Changed at Version 1.1**
 
-Version 1.0 is the outcome of the fifth and final review in this cycle, applying the v0.4 to v1.0 Update Notes of 31 August 2026. This policy was substantially rewritten around the verified production configuration. The changes were:
+Version 1.1 updates this document to match the systems now in use. The changes were:
 
-- **Placeholders replaced with confirmed technologies** — Cloudflare hosting and Web Analytics, Google Fonts, and the site's own contact-form endpoint.
-- **Acuity Scheduling replaced throughout** by Cal.com/Cal.eu, described accurately as an external linked booking page rather than an embedded component.
-- **Newsletter references removed**, because no newsletter service or sign-up form exists.
-- **Consent sections rewritten as a procedure.** The banner, withdrawal link and consent log are no longer described as deployed; Section 9 sets out what happens if a consent-requiring technology is ever introduced, and Section 8 explains why no banner exists today.
-- **A new section distinguishing PECR from UK GDPR** (Section 10), so that “cookieless” is not misread as “no data is processed”.
-- **Browser menu paths replaced** with links to each browser's own current support page, which do not go stale.
-- **Pre-launch verification gate removed** and replaced with a completed production verification and a requirement to re-scan after material change.
-- **Company number corrected** to 09715227, and all working-draft wording removed.
+- Booking updated: the account has moved from the Cal.eu environment to Cal.com.
+- Typefaces are now served from our own site; the Google Fonts entries are removed.
 
 This version is approved by Director approval. No external legal review has been carried out.
 
@@ -198,7 +191,8 @@ This version is approved by Director approval. No external legal review has been
 | 0.2 | 15/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Added Definitions, the no-advertising commitment, the consent standard, technology-change governance, periodic review, duration disclosure and version history. |
 | 0.3 | 17/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Removed speculative analytics references; named the booking provider and clarified its linked-out status; broadened scope to local and session storage and web beacons; added a classification process and a publication-readiness gate. |
 | 0.4 | 18/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Reverted the technology table to placeholder wording pending final hosting and analytics selection; made consent logging conditional; strengthened the publication-readiness gate. |
-| 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Fifth and final review. Published as Version 1.0, effective 1 September 2026. Changes are set out in full at Section 14.1. |
+| 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Published as Version 1.0, effective 1 September 2026. |
+| 1.1 | 4/Dec/2026 | Tim Parkin, Director | Approved | Booking and typeface statements updated. See Section 14.1. |
 
 ## 15. Cookie-Related Complaints
 

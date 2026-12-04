@@ -7,6 +7,7 @@ the internal approval note is dropped (it is addressed to AIP, not readers).
 
 Re-runnable. Point it at a new version and it overwrites.
 """
+import re
 from pathlib import Path
 
 from docx_to_markdown import convert, header_table
@@ -15,10 +16,7 @@ POLICIES = Path(
     "/Users/timparkin/Library/Mobile Documents/com~apple~CloudDocs/"
     "Cowork OS/Business Development/09 Policies"
 )
-OUT = Path(
-    "/Users/timparkin/Documents/Claude Code/aip-website-development/"
-    "aip-website/src/content/policies"
-)
+OUT = Path(__file__).resolve().parent.parent / "src/content/policies"
 
 T1 = "Tier 1 - Launch Critical"
 T2 = "Tier 2 - Strategic Differentiators"
@@ -33,7 +31,7 @@ DOCS = [
     # this can be run repeatedly and will pick each one up as it lands.
     dict(
         slug="privacy",
-        path=f"{T1}/AIP-PS-001-Privacy-Policy-v1.0.docx",
+        path=f"{T1}/AIP-PS-001-Privacy-Policy-v1.1.docx",
         group="legal",
         order=1,
         summary="What personal information we collect, why we hold it, who else "
@@ -41,7 +39,7 @@ DOCS = [
     ),
     dict(
         slug="cookies",
-        path=f"{T1}/AIP-PS-002-Cookie-Policy-v1.0.docx",
+        path=f"{T1}/AIP-PS-002-Cookie-Policy-v1.1.docx",
         group="legal",
         order=2,
         summary="What this site stores on your device. It sets no cookies and "
@@ -49,7 +47,7 @@ DOCS = [
     ),
     dict(
         slug="data-protection",
-        path=f"{T1}/AIP-PS-003-Data-Protection-Policy-v1.0.docx",
+        path=f"{T1}/AIP-PS-003-Data-Protection-Policy-v1.1.docx",
         group="legal",
         order=3,
         summary="How we handle personal data as a business: the standards we work "
@@ -57,14 +55,14 @@ DOCS = [
     ),
     dict(
         slug="website-terms",
-        path=f"{T1}/AIP-PS-004-Terms-of-Website-Use-v1.0.docx",
+        path=f"{T1}/AIP-PS-004-Terms-of-Website-Use-v1.1.docx",
         group="legal",
         order=4,
         summary="The terms you accept by using this website.",
     ),
     dict(
         slug="terms-of-business",
-        path=f"{T1}/AIP-PS-005-Terms-of-Business-v1.0.docx",
+        path=f"{T1}/AIP-PS-005-Terms-of-Business-v1.1.docx",
         group="legal",
         order=5,
         summary="The terms on which we take on and deliver client work.",
@@ -113,6 +111,11 @@ def applies_to(header, name):
     )
 
 
+def plain_date(s):
+    """"4th December, 2026" -> "4 December 2026", which the site can parse."""
+    return re.sub(r"(\d)(st|nd|rd|th)\b", r"\1", s).replace(",", "")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for d in DOCS:
@@ -124,7 +127,7 @@ def main():
 
         version = header.get("Version", "").split("—")[0].strip()
         status = header.get("Status", "")
-        if "Approved" not in status:
+        if "approved" not in status.lower():
             print(f"  REFUSING {d['slug']}: status is {status!r}, not Approved")
             continue
 
@@ -133,7 +136,7 @@ def main():
             f'title: "{esc(header["Title"])}"\n'
             f'policyId: "{header["Policy ID"]}"\n'
             f'version: "{version}"\n'
-            f'effectiveDate: {header["Effective date"]}\n'
+            f'effectiveDate: {plain_date(header["Effective date"])}\n'
             f'nextReview: "{esc(header["Next review"])}"\n'
             f'owner: "{esc(header["Owner"])}"\n'
             f'appliesTo: "{esc(applies_to(header, src.name))}"\n'

@@ -1,9 +1,9 @@
 ---
 title: "Data Protection Policy"
 policyId: "AIP-PS-003"
-version: "1.0"
-effectiveDate: 1 September 2026
-nextReview: "1 September 2027, or sooner on material change"
+version: "1.1"
+effectiveDate: 4 December 2026
+nextReview: "8 December 2027, or sooner on material change"
 owner: "Tim Parkin, Director"
 appliesTo: "Internal — Tim Parkin, and any future employees, contractors or associates with data access"
 summary: "How we handle personal data as a business: the standards we work to, and what happens if something goes wrong."
@@ -116,10 +116,10 @@ Classification determines the access, storage, transmission and disposal control
 
 | Category | Typical fields | Primary systems |
 | --- | --- | --- |
-| Prospect / enquiry data | Name, organisation, email, message content | Website contact API, Notion, Google Workspace |
-| Booking data | Name, email, meeting details | Cal.com/Cal.eu, Google Workspace |
-| Client engagement data | Contact details, role, organisation, engagement content and outputs | Notion, Google Workspace |
-| Business contact data | Name, email, company — partners, suppliers, advisers | Google Workspace, Notion |
+| Prospect / enquiry data | Name, organisation, email, message content | Website contact API, Resend, Namecheap Private Email, Notion |
+| Booking data | Name, email, meeting details | Cal.com, Namecheap Private Email, Apple iCloud |
+| Client engagement data | Contact details, role, organisation, engagement content and outputs | Notion, Namecheap Private Email, Apple iCloud |
+| Business contact data | Name, email, company — partners, suppliers, advisers | Namecheap Private Email, Notion |
 | Financial and contractual data | Billing details, invoices, payment records | Xero, Stripe, business banking |
 | Future employee / contractor data | Not yet applicable — will be added under our Tier 3 people policies once AIP engages staff | Not applicable |
 
@@ -141,15 +141,17 @@ The register below is the confirmed production position as at the effective date
 
 | System | Purpose | Personal data typically held |
 | --- | --- | --- |
-| Google Workspace (Gmail, Drive, Calendar) | Correspondence, document storage, scheduling and enquiry notifications | Client and business contact data, correspondence, engagement documents |
+| Namecheap Private Email | Business correspondence and receipt of enquiry notifications | Client and business contact data, correspondence |
+| Resend | Sends the email notification of a new enquiry | Name, organisation, email and message content |
+| Apple iCloud | Business document storage and calendar | Engagement documents and calendar details |
 | Notion | CRM, knowledge and project records, engagement records and the destination for contact-form submissions | Client and prospect contact and engagement data |
 | Cloudflare | Website hosting, CDN, DNS and security; the /api/contact Worker endpoint; Cloudflare Web Analytics | Enquiry submissions in transit; aggregated, cookieless website usage data |
-| Website contact API (/api/contact) | Receives enquiry submissions, creates a Notion record and triggers a Google Workspace notification | Name, organisation, email, message content |
+| Website contact API (/api/contact) | Receives enquiry submissions, creates a Notion record and sends an email notification through Resend | Name, organisation, email, message content |
 | Namecheap | Domain registrar for theaipractitioner.ai | Registrant administrative contact data only; no client data |
 | Xero | Accounting and invoicing | Client billing data, financial records |
 | Stripe | Card payment processing | Payer name, email and transaction data; card details are held by Stripe, not by AIP |
 | Business banking | Receipt and reconciliation of payments | Payer identification and transaction data |
-| Cal.com / Cal.eu | External scheduling and booking, including the Cal Video meeting option | Booker name, email and meeting details |
+| Cal.com | External scheduling and booking, including the Cal Video meeting option | Booker name, email and meeting details |
 | Zoom | Default remote meeting platform. Recording and transcription disabled | Participant name and email; meeting metadata |
 | Microsoft Teams | Alternative remote meeting platform where a client requires it. Recording and transcription disabled | Participant name and email; meeting metadata |
 | NordPass | Password and secret management — the target vault for all credentials and API-key values | Credentials for AIP systems; no client personal data |
@@ -251,7 +253,7 @@ Perplexity and Grok are **not** approved AI services. Accounts may exist, but ne
 
 **11.2 Vendor Continuity Actions**
 
-Open vendor-continuity actions are tracked in the governance database. The current action is the migration of AIP's booking account from the Cal.eu environment to Cal.com, which must be completed **before 1 November 2026**, when the Cal.eu environment closes. This includes updating the booking links published on theaipractitioner.ai and confirming that account data has transferred correctly.
+There are no open vendor-continuity actions. Any that arise are tracked in the governance database.
 
 ## 12. Access Control and Least Privilege
 
@@ -261,7 +263,7 @@ Access to AIP systems holding personal data is granted on a least-privilege basi
 - **Minimum permissions** — access is scoped to the minimum needed for the role or task
 - **Restricted administrative privileges** — administrative access is limited to those who genuinely need it
 - **Unique accounts** — there are no shared human logins; each person has their own credentials
-- **MFA** — required on all new systems that support it, and being rolled out across existing systems as described in Section 14.1
+- **MFA** — required on all systems that support it, as described in Section 14.1
 - **Periodic review** — access rights are reviewed on the cycle in Section 21
 - **Time-limited temporary access** — any temporary access, for example for a contractor or adviser, is time-boxed and reviewed
 - **Prompt revocation** — access is removed promptly when no longer needed
@@ -300,14 +302,7 @@ This section states AIP's actual security posture. It is written to be accurate 
 - Data minimisation is applied per Sections 4 and 8.
 - An Access Register is maintained per Section 12, covering human users, service accounts, API identities, automations and external advisers.
 
-**Multi-factor authentication.** MFA is *not* enabled on every core system. The exact position is:
-
-| MFA status | Systems |
-| --- | --- |
-| Enabled | Stripe; Xero; NordPass; Apple ID / iCloud; business banking |
-| Not currently enabled | Google Workspace; Notion; Cloudflare; Cal.com/Cal.eu; Namecheap; Claude; ChatGPT; Gemini; Zoom; Microsoft Teams; LinkedIn; With Jack where applicable; any source-code repository or separate deployment account |
-
-Completing the MFA rollout is a tracked security-improvement action, not a control AIP already holds. It is prioritised in this order: **Google Workspace, Cloudflare, Namecheap, Notion** — the systems holding or protecting the most, and the ones whose compromise would matter most. Until the rollout is complete, every account relies on a unique, strong password stored in NordPass. MFA is required for any newly onboarded system that supports it, and for any higher-risk system, and this requirement stands whether or not the wider rollout is finished.
+**Multi-factor authentication.** Multi-factor authentication is enabled on the business systems we use that support it. Every account has a unique, strong password held in our password manager, and multi-factor authentication is required for any new system we adopt where the provider supports it.
 
 **Not in place, and not claimed:**
 
@@ -388,7 +383,7 @@ Section 11 sets out the approval process for new vendors and AI services. Sectio
 
 ## 21. Data Protection Governance Review
 
-At least annually, we review: this policy and its registers (Section 10); our approved vendors and AI services; outstanding DPIAs; any incidents, complaints or data subject requests logged since the last review; access records under Sections 12 and 13; retention practice against the master schedule (Section 16); MFA rollout progress (Section 14.1); and relevant legal or operational change.
+At least annually, we review: this policy and its registers (Section 10); our approved vendors and AI services; outstanding DPIAs; any incidents, complaints or data subject requests logged since the last review; access records under Sections 12 and 13; retention practice against the master schedule (Section 16); multi-factor authentication coverage (Section 14.1); and relevant legal or operational change.
 
 We trigger an additional review outside the normal cycle after: a material change in data protection law or regulatory guidance; adoption of a significant new technology; a significant incident; the introduction of a new digital worker or AI agent with access to personal data; or a material organisational change.
 
@@ -404,21 +399,13 @@ This policy should be read alongside our Privacy Policy (AIP-PS-001) and Cookie 
 
 We review and, where necessary, update this policy on the cycle set out in Section 21. The version number and status shown in the document control table above reflect the current version.
 
-**24.1 What Changed at Version 1.0**
+**24.1 What Changed at Version 1.1**
 
-Version 1.0 is the outcome of the fifth and final review in this cycle, applying the v0.4 to v1.0 Update Notes of 31 August 2026. The substantive changes were:
+Version 1.1 updates this document to match the systems now in use. The changes were:
 
-- **ICO registration** recorded as completed under reference C2019678, and all pre-launch, mid-August and dormancy wording removed.
-- **Continuity rewritten** (Section 5.1) to remove the implied adviser delegation and state the documented-access position honestly, including that no retainer or formal continuity arrangement exists.
-- **Information Asset Register replaced** with the confirmed production register (Section 9.1). Slack removed as a current asset and classified as future only; Perplexity and Grok recorded as unapproved.
-- **AI Tool Register and Digital Workers Register** added as linked governance records, with Hermes noted as operational.
-- **Registers consolidated** into one Notion governance database with defined minimum fields, plus an absolute secrets rule: the register may record that a key exists, never its value.
-- **Approved AI services named** — Claude, ChatGPT and Gemini — under an absolute restriction on identifiable, confidential or unpublished client information.
-- **The MFA claim corrected.** The previous statement that MFA was enabled on Google Workspace and Notion was inaccurate. It is replaced by the exact status table in Section 14.1 and a prioritised rollout action.
-- **Section 16 established as the single master retention schedule**, covering every category published in the Privacy Policy, with recordings removed.
-- **Cal.eu migration** recorded as a vendor-continuity action due before 1 November 2026.
-- **Cross-references corrected** — Privacy Policy security and rights references now point to Sections 16 and 18, and periodic-review references to Section 21 rather than Section 3.
-- **Company number corrected** to 09715227.
+- Systems register updated: Namecheap Private Email, Resend and Apple iCloud replace Google Workspace.
+- Booking updated: the move from the Cal.eu environment to Cal.com is complete.
+- Multi-factor authentication statement updated.
 
 This version is approved by Director approval. No external legal review has been carried out.
 
@@ -430,7 +417,8 @@ This version is approved by Director approval. No external legal review has been
 | 0.2 | 15/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Corrected the Cambodia access wording. Added Definitions, Data Classification, vendor and AI approval, access control, access lifecycle and governance review. Qualified archive-not-delete against storage limitation. |
 | 0.3 | 17/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Added a single-authoritative-policy statement, data protection by design, an honest continuity statement, ICO registration status, a split IAR and RoPA, a register framework, and a security section audited against actual controls. |
 | 0.4 | 18/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Introduced a staged website-launch versus trading-commencement distinction; removed the assumed hosting provider pending final selection; made consent evidence conditional; corrected a Terms of Business cross-reference. |
-| 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Fifth and final review. Adopted as Version 1.0, effective 1 September 2026. Changes are set out in full at Section 24.1. |
+| 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Published as Version 1.0, effective 1 September 2026. |
+| 1.1 | 4/Dec/2026 | Tim Parkin, Director | Approved | Systems register, booking and security statements updated. See Section 24.1. |
 
 ## 25. Policy Owner
 

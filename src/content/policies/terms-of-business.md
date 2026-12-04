@@ -1,9 +1,9 @@
 ---
 title: "Terms of Business"
 policyId: "AIP-PS-005"
-version: "1.0"
-effectiveDate: 1 September 2026
-nextReview: "1 September 2027, or sooner on material change"
+version: "1.1"
+effectiveDate: 4 December 2026
+nextReview: "8 December 2027, or sooner on material change"
 owner: "Tim Parkin, Director"
 appliesTo: "All paid client engagements — remote or in person, anywhere in the world — one-to-one sessions, workshops, corporate training and consulting"
 summary: "The terms on which we take on and deliver client work."
@@ -321,22 +321,11 @@ If you are a Consumer habitually resident in a country other than England and Wa
 
 We may update these Terms from time to time. The version that applies to your engagement is the version current at the time your engagement is accepted under Section 3.1, unless we agree otherwise in writing. A later change to these Terms does not alter the terms of an engagement already accepted. The version number and status shown in the document control table above reflect the current version.
 
-**22.1 What Changed at Version 1.0**
+**22.1 What Changed at Version 1.1**
 
-Version 1.0 is the outcome of the fifth and final review in this cycle, applying the v0.4 to v1.0 Update Notes of 31 August 2026. All three open commercial decisions carried since v0.2 are now closed, and every placeholder has been removed. The substantive changes were:
+Version 1.1 changes:
 
-- **Commercial terms fixed** (Section 6) — a 25% deposit as the mobilisation trigger, seven-day invoice terms, bank transfer and Stripe, and US dollar pricing.
-- **Cancellation notice periods fixed** (Section 10) — 48 hours for individual sessions, seven days for remote corporate work, and 14 days for international or on-site assignments.
-- **Liability cap settled** (Section 16) as a single aggregate cap for the engagement rather than a separate cap per claim. The previous unsupported assumption about insurance cover has been removed.
-- **Contracting party clarified** — Groundframe Ltd contracts; Tim Parkin signs as Director and does not contract personally. Company number corrected to 09715227.
-- **Acceptance rewritten** (Section 3.1) around supplied Terms plus written acceptance or deposit payment. No electronic-signature platform is required or implied.
-- **Consumers recognised properly.** Business Customer and Consumer are defined separately (Section 3.2), and a full statutory 14-day distance-cancellation section has been added (Section 8), with express-request and acknowledgement conditions and proportionate payment. The commercial cancellation schedule is expressly subject to non-excludable consumer rights, and the Late Payment of Commercial Debts regime is confined to qualifying business debts.
-- **A tax section added** (Section 6.1) covering the jurisdictional matrix, US dollar pricing, and tax shown in the final quotation or invoice before payment is requested.
-- **Delivery and recording corrected** (Section 11) — Zoom confirmed as the default platform, with Microsoft Teams and Cal Video as alternatives. Recording and transcription are disabled, and neither party is granted a routine right to record.
-- **Force majeure expanded** (Section 18) to cover notice, mitigation, rescheduling, termination after prolonged disruption, refunds, and the treatment of unavoidable third-party costs.
-- **Refund position corrected** (Section 10). Where AIP cancels, the client receives a full refund including amounts collected towards third-party costs AIP had committed. That risk is ours, not the client's.
-- **Termination consequences clarified** (Section 19), including accrued fees, return or deletion of information, and the clauses that survive.
-- **The do-not-send banner removed**, along with every remaining bracketed placeholder.
+- Change notes shortened. The Terms themselves are unchanged from Version 1.0.
 
 This version is approved by Director approval. No external legal review has been carried out.
 
@@ -348,7 +337,8 @@ This version is approved by Director approval. No external legal review has been
 | 0.2 | 15/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Added Definitions, contract hierarchy, change control, the global payment and expense structure, expanded client responsibilities, cancellation terms by engagement type, remote delivery, mutual confidentiality and AI in service delivery. |
 | 0.3 | 17/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Added acceptance mechanics; distinguished rescheduling from scope change and set approval authority; expanded client responsibilities; clarified intellectual property for client-specific outputs. |
 | 0.4 | 18/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Added a companion-policies clause, a right to revise future pricing, committed-cost treatment on cancellation, expanded confidentiality exceptions, stronger termination rights and dispute resolution. Payment, cancellation and liability remained open. |
-| 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Fifth and final review. Adopted as Version 1.0, effective 1 September 2026. Changes are set out in full at Section 22.1. |
+| 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Published as Version 1.0, effective 1 September 2026. |
+| 1.1 | 4/Dec/2026 | Tim Parkin, Director | Approved | Change notes shortened; Terms unchanged. |
 
 ## 23. Contact Us
 

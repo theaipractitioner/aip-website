@@ -1,9 +1,9 @@
 ---
 title: "Terms of Website Use"
 policyId: "AIP-PS-004"
-version: "1.0"
-effectiveDate: 1 September 2026
-nextReview: "1 September 2027, or sooner on material change"
+version: "1.1"
+effectiveDate: 4 December 2026
+nextReview: "8 December 2027, or sooner on material change"
 owner: "Tim Parkin, Director"
 appliesTo: "Use of theaipractitioner.ai by any visitor"
 summary: "The terms you accept by using this website."
@@ -133,10 +133,10 @@ Where you are a consumer, nothing in these Terms excludes or limits our liabilit
 
 The website links out to a small number of third-party services:
 
-- **Cal.com** — our booking page, which is hosted on Cal.com's own domain (currently its European environment, Cal.eu) and is linked from our site rather than embedded within it. Once you follow that link you are on Cal.com's site, under Cal.com's terms and privacy practices.
+- **Cal.com** — our booking page, which is hosted on Cal.com’s own domain and is linked from our site rather than embedded within it. Once you follow that link you are on Cal.com’s site, under Cal.com’s terms and privacy practices.
 - **LinkedIn** — our professional profile, linked from the contact page.
 
-Cloudflare, which hosts and protects the website, and Google Fonts, which serves the site's typefaces, are website infrastructure rather than links you choose to follow. They are described in our Privacy Policy (AIP-PS-001) and Cookie Policy (AIP-PS-002).
+Cloudflare, which hosts and protects the website, is website infrastructure rather than a link you choose to follow. It is described in our Privacy Policy (AIP-PS-001) and Cookie Policy (AIP-PS-002).
 
 We may also refer to third-party AI tools or services from time to time, for context. Links and references are informational and do not amount to an endorsement, and they may change over time. We are not responsible for the availability, security, content, or privacy practices of any linked or referenced third party. A reference to a tool does not guarantee it is suitable for your circumstances — carry out your own assessment before adopting any third-party tool. Visiting a linked site is at your own risk.
 
@@ -169,17 +169,12 @@ If you are a consumer habitually resident in a country other than England and Wa
 
 We may update these Terms from time to time to reflect changes to the website or applicable law. The version number and status shown in the document control table above reflect the current version. Continued use of the website after changes take effect constitutes acceptance of the updated Terms.
 
-**18.1 What Changed at Version 1.0**
+**18.1 What Changed at Version 1.1**
 
-Version 1.0 is the outcome of the fifth and final review in this cycle, applying the v0.4 to v1.0 Update Notes of 31 August 2026. The substantive changes were:
+Version 1.1 updates this document to match the systems now in use. The changes were:
 
-- **Groundframe Ltd identified throughout** as website operator and contracting entity, with Tim Parkin as Director and contact rather than as the personal operator or controller. Company number corrected to 09715227.
-- **The unbuilt acceptance control removed.** Section 3 is rewritten as proportionate acceptance wording, and the dependency between newsletter consent and these Terms is gone, since no newsletter exists.
-- **Third-party links stated accurately** — Cal.com and LinkedIn — with Cloudflare and Google Fonts identified as infrastructure rather than links you choose to follow.
-- **Section 15 rewritten** to link the Privacy and Cookie Policies directly, record the privacy link shown alongside the contact form, and confirm what the site does not do: no accounts, cart, saved preferences, embedded booking, marketing tracking or cookie banner.
-- **AI-crawler restrictions restated** as reserved contractual rights, with an explicit statement that no particular technical block should be inferred.
-- **Responsible disclosure limited to what can be delivered** — no bug bounty, no payment, no fixed response timescale, and no immunity binding third-party providers.
-- **Legal-review requirement removed** and Director approval recorded.
+- Booking link updated to Cal.com.
+- Typefaces are now served from our own site; the Google Fonts reference is removed.
 
 This version is approved by Director approval. No external legal review has been carried out.
 
@@ -191,7 +186,8 @@ This version is approved by Director approval. No external legal review has been
 | 0.2 | 15/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Added Definitions, acceptance distinctions, AI extraction prohibitions, intellectual property categories, a responsible-disclosure route, a downloadable resources licence, the changing-AI notice and version history. |
 | 0.3 | 17/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Strengthened the no-professional-advice disclaimer; added website availability provisions, a Feedback licence, access restriction powers and an order of precedence clause. |
 | 0.4 | 18/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Generalised the acceptance wording; replaced the legal-review placeholder with a document-wide gate; added non-excludable consumer rights; qualified the governing-law clause for consumers resident elsewhere. |
-| 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Fifth and final review. Published as Version 1.0, effective 1 September 2026. Changes are set out in full at Section 18.1. |
+| 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Published as Version 1.0, effective 1 September 2026. |
+| 1.1 | 4/Dec/2026 | Tim Parkin, Director | Approved | Booking and typeface references updated. See Section 18.1. |
 
 ## 19. Contact Us
 

@@ -93,7 +93,8 @@ def _runs_to_markdown(paragraph):
                 out.append(label)
             else:
                 out.append(f"[{label}]({target})")
-    return "".join(out).strip()
+    # Word often splits one bold phrase into several runs; rejoin them.
+    return "".join(out).replace("****", "").replace("** **", " ").strip()
 
 
 def _is_list(paragraph):
@@ -130,10 +131,14 @@ def _table_to_markdown(table):
 
     rows = []
     for row in table.rows:
-        cells = [" ".join(c.text.split()) for c in row.cells]
-        # Word merges are expressed as repeated cells; collapse runs of the
-        # same value so a merged header does not repeat across the row.
-        deduped = [c for i, c in enumerate(cells) if i == 0 or c != cells[i - 1]]
+        # Word merges are expressed as the same cell repeated; collapse those,
+        # but keep two separate cells that merely hold the same value.
+        found = row.cells
+        deduped = [
+            " ".join(c.text.split())
+            for i, c in enumerate(found)
+            if i == 0 or c._tc is not found[i - 1]._tc
+        ]
         rows.append([_escape(c) for c in deduped])
 
     if not rows:
