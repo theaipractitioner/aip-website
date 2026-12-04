@@ -17,9 +17,9 @@ In September, the Indian IT services company Wipro made a claim that sits betwee
 
 ## What Wipro said
 
-Wipro's chief technology officer, Sandhya Arun, told Reuters on 10 September that the company's AI work has added productivity equal to the output of 20,000 employees. Wipro had about 243,000 staff in June, so that is roughly one in twelve.
+Wipro's chief technology officer, Sandhya Arun, [told Reuters on 10 September](https://www.thestar.com.my/tech/tech-news/2026/09/10/wipro039s-ai-push-frees-capacity-equivalent-to-20000-workers-cto-says) that the company's AI work has added productivity equal to the output of 20,000 employees. Wipro had about 243,000 staff in June, so that is roughly one in twelve.
 
-The people whose work was freed, she said, were redeployed inside the company rather than let go. Alongside that, more than 100,000 Wipro employees are going through advanced AI training and certification, as the company moves to what Arun calls a "human-AI operating model".
+The people whose work was freed, she said, were redeployed inside the company rather than let go. Alongside that, more than 100,000 Wipro employees are going through [advanced AI training and certification](/blog/ai-skills-above-an-mba/), as the company moves to what Arun calls a "human-AI operating model".
 
 On what that means for individual jobs, she was specific. "It could be the same engineer managing a bunch of agents, deployed on other projects or being trained for some other role," she told Reuters. "It doesn't necessarily mean person-to-person replacement by an agent."
 
@@ -47,9 +47,9 @@ Strip out the scale and Wipro's claim describes a decision every manager using A
 
 There are three common answers, and only one of them is a decision.
 
-The first is that nothing happens. The time leaks away into slightly longer meetings and slightly faster replies, and six months later nobody can point to a difference. It is the easiest outcome to drift into, and one reason so many AI pilots report activity rather than results.
+The first is that nothing happens. The time leaks away into slightly longer meetings and slightly faster replies, and six months later nobody can point to a difference. It is the easiest outcome to drift into, and one reason so many [AI pilots report activity rather than results](/blog/dashboard-says-it-works/).
 
-The second is that someone else decides. A budget review notices the team seems to have capacity, and the headcount conversation starts without the manager in it.
+The second is that someone else decides. A budget review notices the team seems to have capacity, and the [headcount conversation](/blog/ford-hired-350-veteran-engineers-back/) starts without the manager in it.
 
 The third is that the manager decides first. They name the work that will get more attention, the person who will move to it, and what that person needs to learn. Arun's phrase for the test is useful here: "The shift has to be from productivity to outcomes."
 

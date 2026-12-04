@@ -31,7 +31,7 @@ This is Anthropic setting terms for its own product. It is a supplier telling it
 
 Other suppliers have their own policies, and they differ. It is also not law. No regulator is enforcing this section, and Anthropic's agreement with a customer is a commercial matter.
 
-It matters anyway, for two reasons. First, it is a major supplier writing down a floor for consequential decisions, and these floors tend to spread. Second, it names the thing that is easy to skip: a person with real authority to disagree.
+It matters anyway, for two reasons. First, it is a major supplier writing down a floor for consequential decisions, and these floors tend to spread. Second, it names the thing that is easy to skip: [a person with real authority to disagree](/blog/mas-ai-inside-suppliers-software/).
 
 ## What counts as a decision about someone's livelihood
 
@@ -47,7 +47,7 @@ The risk is not that the AI is wrong. Everyone expects that and plenty of people
 
 Consider a recruiter given a ranked list of forty candidates, a deadline of Friday, and a note that the tool has been approved. Overruling the ranking means explaining why to a manager, in writing, with no time. So the list is used as given.
 
-On paper, a person reviewed it. In practice, nobody could change it. The policy's phrase "authority to change" is aimed at exactly this gap between a review that exists and a review that works.
+On paper, a person reviewed it. In practice, nobody could change it. The policy's phrase "authority to change" is aimed at exactly this gap between a review that exists and [a review that works](/blog/budget-for-the-checking/).
 
 ## What to do before 12 November
 
@@ -73,4 +73,4 @@ If AI helps shape a decision about someone's job, money or access to something t
 
 Anthropic is not the only party that will ask for this, and it will not be the last. Having the person and the process in place is a small piece of work, and it is far easier to do before anyone asks than after.
 
-*Source: Anthropic, 2026 usage policy update, published 8 October 2026, effective 12 November 2026. Quoted passages are from that page.*
+*Source: Anthropic, [2026 usage policy update](https://www.anthropic.com/news/2026-usage-policy-update), published 8 October 2026, effective 12 November 2026. Quoted passages are from that page.*

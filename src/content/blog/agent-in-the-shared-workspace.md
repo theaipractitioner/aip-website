@@ -17,7 +17,7 @@ That second point is the story. It is also the part that falls to a manager rath
 
 ## What Microsoft announced
 
-On 25 September Microsoft announced a redesigned Copilot, the assistant built into the Office software most organisations already pay for. It has three parts.
+On 25 September [Microsoft announced a redesigned Copilot](https://news.microsoft.com/source/emea/2026/09/new-microsoft-copilot-brings-home-code-and-autopilot-together/), the assistant built into the Office software most organisations already pay for. It has three parts.
 
 Home brings together Chat and Cowork. Chat is the familiar assistant that answers questions. Cowork, in Microsoft's description, is where you delegate entire tasks rather than ask for help with them.
 
@@ -33,7 +33,7 @@ It also says nothing about admin controls, approval steps or oversight. Not a se
 
 At its DevDay event on 29 September, OpenAI showed Dots: AI agents that work alongside a team in a shared space called ChatGPT Space.
 
-OpenAI's own pages could not be read for this post, so these details come from others. Simon Willison, who live-blogged the event, recorded OpenAI's framing: "You also need a place for your team to collaborate with their Dots". The Rundown reports that Dots "come included with Pro and Business Premium plans".
+OpenAI's own pages could not be read for this post, so these details come from others. Simon Willison, [who live-blogged the event](https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/), recorded OpenAI's framing: "You also need a place for your team to collaborate with their Dots". [The Rundown reports](https://www.therundown.ai/articles/openai-connects-the-dots-on-always-on-agents) that Dots "come included with Pro and Business Premium plans".
 
 Treat both as reported rather than confirmed. Nothing read about the launch describes admin controls, an audit trail, or who inside a business account can assign work to a Dot.
 
@@ -41,7 +41,7 @@ Treat both as reported rather than confirmed. Nothing read about the launch desc
 
 A personal assistant has an obvious owner: the person typing. If it gets something wrong, they usually see it before anyone else does.
 
-An agent in a shared space is different. Several people can hand it work. It can keep going after the person who started it has gone home. What it produces lands where the whole team can see it and use it. The question of who checks it no longer answers itself.
+An agent in a shared space is different. Several people can hand it work. [It can keep going](/blog/the-agent-never-finished/) after the person who started it has gone home. What it produces lands where the whole team can see it and use it. The question of [who checks it](/blog/singapore-wrote-down-who-owns-every-ai-agent/) no longer answers itself.
 
 The word "Business" in a plan name matters too. It means these tools may arrive inside company accounts before the department using them has decided anything at all.
 

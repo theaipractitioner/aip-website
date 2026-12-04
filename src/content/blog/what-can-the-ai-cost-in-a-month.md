@@ -21,11 +21,11 @@ A seat licence is a fixed cost. If the team ignores the tool for a month, you pa
 
 Usage pricing is a variable cost. You are charged for each piece of work the AI does, often measured in units nobody outside IT has heard of. A quiet month costs little. A busy month costs more. And a month in which something keeps running when nobody is watching can cost a great deal.
 
-That last case used to be rare, because a person had to be at the keyboard for the meter to turn. It is becoming less rare, because AI tools increasingly do things on their own: start a task, call another service, set up something new to finish the job.
+That last case used to be rare, because a person had to be at the keyboard for the meter to turn. It is becoming less rare, because [AI tools increasingly do things on their own](/blog/the-agent-never-finished/): start a task, call another service, set up something new to finish the job.
 
 ## The argument for a hard cap
 
-Simon Willison, a developer whose blog on practical AI is widely followed, made the case plainly on 3 October. Services that charge by usage, he argued, should come with a hard monthly limit switched on by default. A limit that stops the service when it is reached, not one that sends a warning.
+Simon Willison, a developer whose blog on practical AI is widely followed, [made the case plainly on 3 October](https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/). Services that charge by usage, he argued, should come with a hard monthly limit switched on by default. A limit that stops the service when it is reached, not one that sends a warning.
 
 His reasoning is about timing. "Nobody wants to wake up to an email sent at midnight warning about a budget limit," he wrote, and find that while they slept, the service had kept running and run up "several hundred (or several thousand) more dollars".
 
@@ -47,7 +47,7 @@ Picture a team that starts paying for an AI service by usage to process incoming
 
 No one in that example did anything wrong. The tool did what it was set up to do. What was missing was a decision made in advance about the most the team was willing to spend, and what should happen when it got there.
 
-That decision belongs to whoever owns the budget, not to whoever set up the tool. In most teams those are different people, which is exactly why it gets missed.
+That decision belongs to [whoever owns the budget](/blog/uber-spent-its-whole-years-ai-budget-by-april/), not to whoever set up the tool. In most teams those are different people, which is exactly why it gets missed.
 
 The person who sets it up is thinking about whether it works. The person who owns the budget is thinking about next quarter. Neither is thinking about what the tool will do on a Saturday night when a connected inbox fills up.
 

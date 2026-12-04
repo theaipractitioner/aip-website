@@ -17,7 +17,7 @@ That sounds like a small change. It turned out to be a useful audit, because doi
 
 ## How a normal week works
 
-The routine has a fixed shape. An AI research agent reads eight sources of AI news every morning and writes a digest. Through the week, candidate stories go into a database with notes on the evidence and the angle. On Friday, five are chosen for the following Monday to Friday.
+The routine has a fixed shape. [An AI research agent reads](/blog/agent-handed-me-year-old-stories/) eight sources of AI news every morning and writes a digest. Through the week, candidate stories go into a database with notes on the evidence and the angle. On Friday, five are chosen for the following Monday to Friday.
 
 Each one becomes a blog post, a Facebook version and a LinkedIn version, plus a picture card for each. The social posts publish themselves at 3am Cambodia time, once scheduled. The blog goes up later the same morning through the website.
 
@@ -33,7 +33,7 @@ Most of it, once I wrote it down.
 
 The research agent kept running. It does not know what day production happens, and it does not need to. The posts already scheduled for that week kept going out on time, because the scheduling tool does not care where I am.
 
-Most of the production itself also ran with very little from me. Drafting the five blog posts and cutting them down for each platform, checking each source, writing the database records, rendering the cards and running the house style checks all happened in one working session.
+Most of the production itself also ran with very little from me. Drafting the five blog posts and cutting them down for each platform, [checking each source](/blog/locked-out-since-19-august/), writing the database records, rendering the cards and running the house style checks all happened in one working session.
 
 Two moments from that session are worth describing, because they are the part people tend to assume needs a person.
 
@@ -57,7 +57,7 @@ Three things, and all three were choices rather than tasks.
 
 This is the pile that is easiest to forget, and the one moving a day exposed.
 
-Every Friday, before anything else, I check what actually went out the previous week against what was planned. Nothing does that automatically. A scheduled post that fails tends to fail quietly, and the only way to know is to look.
+Every Friday, before anything else, I check what actually went out the previous week against what was planned. Nothing does that automatically. [A scheduled post that fails](/blog/nobody-had-the-job/) tends to fail quietly, and the only way to know is to look.
 
 Producing a day early meant that check could not cover the previous week's Friday post, because on Thursday it had not run yet. Friday's research digest also arrived after the week's choices were made, so it rolls into next week instead. Neither is a problem. Both are the kind of thing that becomes a problem if nobody notices they moved.
 

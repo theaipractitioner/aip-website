@@ -17,7 +17,7 @@ Because nobody bought it as AI, nobody owns it. Last week a regulator in this re
 
 ## What MAS issued
 
-On 7 October the Monetary Authority of Singapore issued its Guidelines on Artificial Intelligence Risk Management. They apply to every financial institution it supervises, and to every form of AI the firm uses, including generative AI and agents.
+On 7 October the Monetary Authority of Singapore issued its [Guidelines on Artificial Intelligence Risk Management](https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions). They apply to every financial institution it supervises, and to every form of AI the firm uses, including generative AI and [agents](/blog/singapore-wrote-down-who-owns-every-ai-agent/).
 
 They follow a consultation that opened in November 2025. MAS kept its main expectations and refined the detail in response to feedback. The guidelines take effect on 7 October 2027, and firms may phase them in, with the later sections due by 7 October 2028.
 
@@ -41,7 +41,7 @@ Firms may use their existing governance structures if those give adequate oversi
 
 That is a regulator saying, in effect: do not stand up a programme. Find out what you have, decide which parts could hurt someone, and put your effort there.
 
-The guidelines also expect firms to identify their AI use and keep an inventory of it. That sounds dull. It is the step most organisations have skipped, because so much of their AI came in through a software update rather than a purchase decision.
+The guidelines also expect firms to identify their AI use and keep an inventory of it. That sounds dull. It is the step most organisations have skipped, because so much of their AI came in through [a software update rather than a purchase decision](/blog/agent-in-the-shared-workspace/).
 
 ## If you do not work in finance
 
@@ -49,7 +49,7 @@ These guidelines bind financial institutions in Singapore and nobody else. A mar
 
 They are still one of the clearest statements in the region of a sensible baseline, written by a regulator that spent nearly a year listening to objections. And the problem they describe is not a banking problem. Every department now runs software from a handful of vendors, and many of those vendors have added AI features in the past year or two.
 
-Take a team that uses a customer support platform. Last year the vendor added a feature that drafts replies to customers. Somebody on the team turned it on because it saved time, and the drafts now go out with light edits. Ask who decided that was acceptable, who checks whether the drafts are accurate, and who would answer to a customer if one were wrong. In most teams, the honest answer to all three is nobody in particular.
+Take a team that uses a customer support platform. Last year the vendor added a feature that drafts replies to customers. Somebody on the team turned it on because it saved time, and the drafts now go out with light edits. Ask who decided that was acceptable, [who checks whether the drafts are accurate](/blog/budget-for-the-checking/), and who would answer to a customer if one were wrong. In most teams, the honest answer to all three is nobody in particular.
 
 Multiply that by every product the team uses and the gap becomes clear. None of that is negligence. It is what happens when a capability arrives without a decision attached. The MAS guidelines are, at heart, a request to attach the decision.
 
