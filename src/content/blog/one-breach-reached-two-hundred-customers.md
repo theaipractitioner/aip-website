@@ -17,7 +17,7 @@ company's customers.
 None of those 200 organisations were breached. None of them made a mistake. None of them had any
 say in it, and most would have had no way to know it had happened.
 
-That figure comes from Anthropic's threat intelligence report, published on 10 September, covering
+That figure comes from Anthropic's [threat intelligence report](https://www.anthropic.com/threat-intelligence-report-september-2026), published on 10 September, covering
 operations it disrupted between December 2025 and August 2026.
 
 ## Why a security report is a procurement story
@@ -61,7 +61,7 @@ half an hour. That conversation has a shape and you know how to have it.
 
 Three questions fit inside it without needing anyone technical in the room.
 
-What AI systems do you run that touch our data? Not what AI features do you offer us. What is
+[What AI systems do you run](/blog/seven-weeks-to-find-out-what-the-product-does/) that touch our data? Not what AI features do you offer us. What is
 running on your side, on our information.
 
 Who audits that, and when did they last do it? An answer naming an external party and a date is
@@ -83,7 +83,7 @@ It does not mean your data is currently compromised. It means the route exists a
 deliberately, which is a different claim and a smaller one.
 
 And it does not mean the answer is a policy. A policy about supplier AI exposure written by someone
-who has not asked any supplier the three questions above is a document about an imagined situation.
+[who has not asked any supplier](/blog/only-thing-between-the-model-and-the-internet/) the three questions above is a document about an imagined situation.
 Ask first. Write afterwards, if the answers turn out to warrant it.
 
 ## Who is telling you this

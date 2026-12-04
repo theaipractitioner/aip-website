@@ -13,7 +13,7 @@ featured: false
 
 Eighty-four per cent of businesses in Asia Pacific believe their AI agents recognise returning customers and their history. Seven in ten consumers in the same region say they routinely have to start a new AI conversation from scratch.
 
-Both numbers come from the same survey, published by Twilio in September 2026. One side is reporting what its systems tell it. The other side is reporting what happened to them.
+Both numbers come from the same survey, [published by Twilio](https://technode.global/2026/09/24/twilio-apac-ai-amnesia-consumer-trust/) in September 2026. One side is reporting what its systems tell it. The other side is reporting what happened to them.
 
 That gap is the most useful thing a manager can take from the research, and it has very little to do with artificial intelligence.
 
@@ -53,7 +53,7 @@ The practical question is not which tool to choose. It is how you will find out 
 
 That is an old management instrument pointed at a new place. Contact centres have always known they cannot read everything: traditional quality assurance reviews something like two to five per cent of interactions, which is a sample, not a view.
 
-Michael Cowell of the outsourcer TDCX offers a sharper test for whether AI has actually been built into a process or bolted onto one. His question: "if you switched the AI off tomorrow, what would break?" In an operation that has simply added tools, things get slower. In one designed around the AI, the process stops.
+Michael Cowell of the outsourcer TDCX offers a sharper test for whether AI has actually been built into a process or bolted onto one. His question: "if you switched the AI off tomorrow, what would break?" In an operation that has simply added tools, things get slower. In one [designed around the AI](/blog/redesign-the-workflow-first/), the process stops.
 
 Ask it about your own customer journey. If switching the AI off would change nothing the customer notices, you have not automated the work, you have added a layer. If it would stop the process, you should know exactly who is watching that process and what tells them it is going wrong.
 
@@ -63,7 +63,7 @@ Ask it about your own customer journey. If switching the AI off would change not
 
 **Read the handovers, not the resolutions.** Sixty-five per cent of consumers in the survey had to repeat themselves after being passed from an AI agent to a person. The handover is where the joins show, and it is almost never where the reporting looks. Pull ten transcripts from the point of transfer and read what the person had to ask again.
 
-**Decide who owns the outside view.** Name a person whose job is knowing what customers experienced this month, with time set aside for it. If nobody owns it, the dashboard wins by default, because it is the only account of events anyone is reading.
+**[Decide who owns the outside view](/blog/i-automated-the-publishing/).** Name a person whose job is knowing what customers experienced this month, with time set aside for it. If nobody owns it, the dashboard wins by default, because it is the only account of events anyone is reading.
 
 ## Being straight about the source
 

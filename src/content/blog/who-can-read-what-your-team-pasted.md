@@ -11,9 +11,9 @@ readingTime: 4
 featured: true
 ---
 
-OpenAI uses hundreds of contractors to read real ChatGPT conversations and score the replies, according to reporting by 404 Media on 14 September.
+OpenAI uses hundreds of contractors to read real ChatGPT conversations and score the replies, according to reporting by [404 Media on 14 September](https://www.404media.co/inside-project-lily-the-humans-reading-your-chatgpt-chats/).
 
-The work is known internally as Project Lily. Reviewers summarise what the person was asking for and rate the response, on a scale of one to seven according to TechRepublic. 404 Media obtained the reviewer instructions, internal messages and the scoring system. Some of the conversations reviewers saw contained sensitive personal information, including chats where the person had asked ChatGPT to keep the exchange confidential.
+The work is known internally as Project Lily. Reviewers summarise what the person was asking for and rate the response, on a scale of one to seven according to [TechRepublic](https://www.techrepublic.com/article/news-openai-chatgpt-human-review-privacy/). 404 Media obtained the reviewer instructions, internal messages and the scoring system. Some of the conversations reviewers saw contained sensitive personal information, including chats where the person had asked ChatGPT to keep the exchange confidential.
 
 OpenAI says reviewers do not see usernames and that it tries to remove personal information before conversations reach them. According to 404 Media, it also acknowledged that sensitive details can still get through.
 
@@ -35,7 +35,7 @@ Most managers have not looked at this, and most staff have not either. The setti
 
 ## The cheapest argument you will get
 
-Every manager with a team has a version of the shadow AI problem. People are using AI tools for work, often on personal accounts, often without anyone having said what is and is not acceptable.
+Every manager with a team has a version of [the shadow AI problem](/blog/nearly-half-your-team-would-rather-not-tell-you/). People are using AI tools for work, often on personal accounts, often without anyone having said what is and is not acceptable.
 
 It is usually discussed in abstract terms: data leakage, compliance exposure, governance. Those words rarely move anyone to act.
 
@@ -53,7 +53,7 @@ Retention, training and human review are three different things, and it is worth
 
 Retention is how long a supplier keeps what you typed. Training is whether it can be used to improve the model. Human review is whether a person may read it along the way. A supplier can keep conversations for a month for safety monitoring without training on them. It can train on them while trying to remove personal details first.
 
-Last week I wrote about two mathematicians who could not rule out that a year of their drafts had helped improve a model. That was the training question. This is the human review question. When you ask a supplier about your data, ask about all three.
+Last week I wrote about [two mathematicians](/blog/a-year-of-drafts-went-into-the-tool/) who could not rule out that a year of their drafts had helped improve a model. That was the training question. This is the human review question. When you ask a supplier about your data, ask about all three.
 
 ## What to do this week
 

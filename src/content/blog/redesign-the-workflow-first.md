@@ -15,7 +15,7 @@ Cebu Pacific, the Philippine airline, says its legal team's contract review now 
 
 That is not a dramatic number. It is roughly half, not a tenth. That modesty is the first reason to take it seriously.
 
-The figure comes from an announcement, reported by TNGlobal on 16 September, of the airline's rollout of ChatGPT Enterprise across legal, engineering and project intake. The deployment was delivered with Thinking Machines Data Science, OpenAI's services partner in Asia Pacific. So three companies sit behind the story: the airline reporting results, the firm that sold the deployment, and the company that makes the product. That is worth holding in mind as we go.
+The figure comes from an announcement, [reported by TNGlobal](https://technode.global/2026/09/16/cebu-pacific-thinking-machines-openai-enterprise-ai-workflows/) on 16 September, of the airline's rollout of ChatGPT Enterprise across legal, engineering and project intake. The deployment was delivered with Thinking Machines Data Science, OpenAI's services partner in Asia Pacific. So three companies sit behind the story: the airline reporting results, the firm that sold the deployment, and the company that makes the product. That is worth holding in mind as we go.
 
 ## The part that is not about the tool
 
@@ -23,11 +23,11 @@ The most useful sentence in the announcement is not a figure. The programme, it 
 
 Two more details follow. The checks on each workflow were set according to its risk. And the business teams worked hands-on with the designers before anything was rolled out more widely.
 
-Put those in order and you have a sequence most AI rollouts skip. Pick a workflow. Redesign it with the people who do it. Decide how much checking it needs, based on what goes wrong if it fails. Then roll it out.
+Put those in order and you have a sequence most AI rollouts skip. Pick a workflow. Redesign it with the people who do it. Decide [how much checking](/blog/i-automated-the-publishing/) it needs, based on what goes wrong if it fails. Then roll it out.
 
-The usual order is the reverse. Buy the licences, run a training session, and wait to see what people do. That produces individuals who are quicker at individual tasks, and very little change in how the department's work gets done.
+The usual order is the reverse. Buy the licences, [run a training session](/blog/ford-hired-350-veteran-engineers-back/), and wait to see what people do. That produces individuals who are quicker at individual tasks, and very little change in how the department's work gets done.
 
-Harvard Business Review ran an argument along the same lines two days earlier. Masha Shunko of the University of Washington and Serguei Netessine of Wharton write that companies miss enterprise-wide returns because they automate individual tasks instead of redesigning the workflows that produce value. Their headline says it more bluntly: stop automating old processes, and design new ones instead.
+[Harvard Business Review ran an argument](https://hbr.org/2026/09/stop-automating-old-processes-design-new-ones-instead) along the same lines two days earlier. Masha Shunko of the University of Washington and Serguei Netessine of Wharton write that companies miss enterprise-wide returns because they automate individual tasks instead of redesigning the workflows that produce value. Their headline says it more bluntly: stop automating old processes, and design new ones instead.
 
 ## The rest of the numbers
 

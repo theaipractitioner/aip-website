@@ -19,7 +19,7 @@ If you are not an architect in Singapore, that reads like somebody else's proble
 
 The old way had a natural forcing point. Drawings came together, each discipline checked its own part, and the conflicts surfaced when the submission was assembled. Late, but the deadline made everyone resolve them.
 
-Under the new platform, the coordination has to happen inside a shared digital model, and it has to happen earlier. Jonathan Ng, who runs Southeast Asia for the design software company Nemetschek, puts it plainly: "Teams must now resolve that spatial conflict in the digital environment weeks or months earlier than they used to."
+Under the new platform, the coordination has to happen inside a shared digital model, and it has to happen earlier. [Jonathan Ng](https://technode.global/2026/09/22/nemetschek-jonathan-ng-corenet-x-ai-assisted-compliance-digital-delivery-qa/), who runs Southeast Asia for the design software company Nemetschek, puts it plainly: "Teams must now resolve that spatial conflict in the digital environment weeks or months earlier than they used to."
 
 Nothing in that sentence is about artificial intelligence. It is about when work happens and who has to agree with whom. The regulator moved the moment of truth forward by a month or two, and everything upstream of it has to move as well.
 
@@ -47,7 +47,7 @@ The AI reading your monthly report cannot tell that two divisions count headcoun
 
 None of those are technology problems. They were problems before anyone bought anything, and the tool simply moves them downstream faster.
 
-This is also why the "just try it and see" approach produces such mixed results. When the information underneath is inconsistent, a capable tool gives you confident output built on it, and confident output is harder to challenge than a messy spreadsheet.
+This is also why the "just try it and see" approach produces such mixed results. When the information underneath is inconsistent, a capable tool gives you [confident output](/blog/the-reviewer-could-not-tell-it-still-sold-less/) built on it, and confident output is harder to challenge than a messy spreadsheet.
 
 ## Who feels it first
 
@@ -55,7 +55,7 @@ The firms under the most pressure here are the small practices, the ones without
 
 If your team is not using AI yet, that is your position too. Somebody else sets a date. Nobody sets aside time to work out what it means for how the work flows. The date arrives anyway.
 
-The answer is not to buy faster. It is to spend the afternoon on the workflow, which costs nothing and is the part nobody schedules.
+The answer is not to buy faster. It is to spend the afternoon on [the workflow](/blog/redesign-the-workflow-first/), which costs nothing and is the part nobody schedules.
 
 ## What I would do this week
 
