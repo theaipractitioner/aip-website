@@ -39,11 +39,11 @@ The programme's figures do not say why people stopped, so this part is reasoning
 
 A long course competes with a full diary, and the diary wins. A first session that teaches general ideas does not feel useful on a Tuesday afternoon with a deadline. Nobody asks whether it was finished, so there is no cost to stopping.
 
-None of these is a failing in the person. They are design problems, and a manager can change every one of them. Shorter first steps, protected time and a question about what was learned all raise the finish rate.
+None of these is a failing in the person. They are design problems, and a manager can change every one of them. Shorter first steps, [protected time](/blog/singapore-workers-use-ai-few-trained/) and a question about what was learned all raise the finish rate.
 
 ## Why this matters in your department
 
-If you have started training your team on AI, you probably have a sign-up count. It will look good, because sign-ups always do.
+If you have started [training your team on AI](/blog/change-programme-not-software-rollout/), you probably have a sign-up count. It will look good, because sign-ups always do.
 
 That number can mislead you in two ways. It tells you who was willing to click a link, not who learned anything. And it makes a team feel further along than it is, which makes the next step harder to ask for.
 
@@ -85,4 +85,4 @@ A programme with 15,000 sign-ups and about 80 completions has not failed, but it
 
 Count the finish, and count the use. The sign-ups will take care of themselves.
 
-*Source: TNGlobal, 28 August 2026, reporting the Institute of Singapore Chartered Accountants. All enrolment, badge and completion figures are the institute's own.*
+*Source: [TNGlobal](https://technode.global/2026/08/28/isca-ai-fluency-accountancy-15000-professionals-two-months/), 28 August 2026, reporting the Institute of Singapore Chartered Accountants. All enrolment, badge and completion figures are the institute's own.*

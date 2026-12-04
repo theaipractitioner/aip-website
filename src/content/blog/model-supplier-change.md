@@ -37,7 +37,7 @@ That structure is common. Many of the AI tools a department buys are wrappers ar
 
 The effects of a supplier change are rarely dramatic. They are usually small and awkward.
 
-The tool may get slower or more expensive. A feature may disappear because it depended on one model. The answers may change in tone or accuracy, and a process your team built around the old behaviour may stop working.
+The tool may get slower or [more expensive](/blog/what-can-the-ai-cost-in-a-month/). A feature may disappear because it depended on one model. The answers may change in tone or accuracy, and a process your team built around the old behaviour may stop working.
 
 In this story, most customers are not affected, because the share of traffic is small. That is why it is a governance story and not an outage story. The point is that you would not know whether you were in the affected group unless you had asked beforehand.
 
@@ -55,7 +55,7 @@ The cost of finding out in advance is an afternoon. The cost of finding out afte
 
 You can answer these in an afternoon, and the answers stay useful.
 
-**Whose model is underneath?** Ask the supplier directly. Some will name the model, and some will say it varies. Either answer tells you something.
+**[Whose model is underneath?](/blog/mas-ai-inside-suppliers-software/)** Ask the supplier directly. Some will name the model, and some will say it varies. Either answer tells you something.
 
 **What happens to us if that changes?** Does the supplier promise notice? Can you leave without a penalty? Is there a second model they could switch to?
 
@@ -77,4 +77,4 @@ The Cursor story will be settled between large companies, and your department wi
 
 You cannot control who sits underneath your tools. You can know who they are, and you can decide in advance what you will do if one of them leaves.
 
-*Source: reporting by CNBC (29 August 2026), Engadget, Benzinga and The Rundown on OpenAI's decision about Cursor. OpenAI's own announcement was not read. The 5% traffic figure is attributed to Cursor's chief executive. Dates and details may have changed since this was written.*
+*Source: reporting by CNBC (29 August 2026), Engadget, Benzinga and [The Rundown](https://www.therundown.ai/articles/openai-cuts-out-spacex-owned-cursor) on OpenAI's decision about Cursor. OpenAI's own announcement was not read. The 5% traffic figure is attributed to Cursor's chief executive. Dates and details may have changed since this was written.*

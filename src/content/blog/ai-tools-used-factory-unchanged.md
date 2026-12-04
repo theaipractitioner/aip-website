@@ -29,7 +29,7 @@ Same firms, same questionnaire. Use of AI tools is high. Change to how things ge
 
 Among the firms using AI tools, the survey reports ChatGPT at 83%, Gemini at 50%, Copilot at 47%, Claude at 25% and DeepSeek at 20%. The shares add up to more than 100% because firms use more than one.
 
-Look at what the list contains. These are general-purpose assistants that a person can open in a browser on any day, usually for free or at low cost.
+Look at what the list contains. These are general-purpose assistants that a person can open in a browser on any day, usually [for free or at low cost](/blog/the-free-tier-your-team-researches-on/).
 
 Nobody has to redesign a production line to use one. A manager does not need a budget, a supplier or an approval. That is why the tool figure is high and the change figure is not.
 
@@ -37,7 +37,7 @@ Nobody has to redesign a production line to use one. A manager does not need a b
 
 It is tempting to read the 62% as the first step on a road that ends at the 36%. The survey does not say that, and the pattern does not need it to be true.
 
-Two different things happened. Staff picked up a cheap tool on their own initiative. The organisation did not change how it works.
+Two different things happened. Staff picked up a cheap tool [on their own initiative](/blog/nearly-half-your-team-would-rather-not-tell-you/). [The organisation did not change how it works](/blog/not-missed-the-boat/).
 
 Only one of those costs money, and only one needs a decision from the person running the department. When someone says "we have adopted AI", they usually mean the first.
 
@@ -87,4 +87,4 @@ High use of cheap tools and low change in how work is done is a reasonable place
 
 Count the change, and keep the use as a separate line.
 
-*Source: TNGlobal, 4 September 2026, reporting the Federation of Malaysian Manufacturers' 29th Business Conditions Survey, fielded 15 July to 14 August 2026. The survey covers Malaysian manufacturers only. The 36% and 38% figures measure Industry 4.0 implementation, not AI use.*
+*Source: [TNGlobal](https://technode.global/2026/09/04/malaysian-manufacturing-sector-sees-business-use-of-ai-outpaces-factory-transformation/), 4 September 2026, reporting the Federation of Malaysian Manufacturers' 29th Business Conditions Survey, fielded 15 July to 14 August 2026. The survey covers Malaysian manufacturers only. The 36% and 38% figures measure Industry 4.0 implementation, not AI use.*

@@ -39,7 +39,7 @@ None of this means PLDT is wrong. It means you cannot yet tell.
 
 **Against what baseline?** "Two to ten days" is a wide range, and the best case of the old method may be a slow case of the new one. Ask what the old process was timed on, and who timed it.
 
-**Checked by whom?** An estimate made by the team that built the system differs from a figure the finance team signed off. Ask who verified it and how.
+**Checked by whom?** [An estimate made by the team that built the system](/blog/wipro-freed-capacity/) differs from a figure the finance team signed off. Ask who verified it and how.
 
 These questions cost nothing and take a minute. A vendor with a solid result will answer them quickly. A vendor without one will move to the next slide.
 
@@ -55,7 +55,7 @@ This is the habit to build. When a number arrives as a range, ask where in the r
 
 There is a second lesson in the story, and it holds even if every figure is rounded up.
 
-Look at what PLDT chose to work on. Proposal writing, customer support research and the annual risk review are not technical systems. They are administrative work that every department has, and all three are slow, repetitive and already complained about.
+Look at what PLDT chose to work on. Proposal writing, customer support research and the annual risk review are not technical systems. They are [administrative work that every department has](/blog/nobody-pointed-the-ai-budget-at-the-middle-office/), and all three are slow, repetitive and already complained about.
 
 Nobody needed to be persuaded that those tasks were a problem. Choosing work like that gives you an easy comparison, a willing team and a result you can check.
 
@@ -71,4 +71,4 @@ Nobody needed to be persuaded that those tasks were a problem. Choosing work lik
 
 If PLDT's numbers hold up, they are impressive. If they do not, the asking costs you a minute. Either way you will know more than the slide told you.
 
-*Source: TNGlobal, 10 September 2026, reporting a UiPath announcement. Figures are PLDT's own estimates and have not been independently verified.*
+*Source: [TNGlobal](https://technode.global/2026/09/10/pldt-reports-faster-operations-from-three-uipath-ai-systems/), 10 September 2026, reporting a UiPath announcement. Figures are PLDT's own estimates and have not been independently verified.*

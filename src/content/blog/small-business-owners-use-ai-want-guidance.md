@@ -47,7 +47,7 @@ So the 84% tells you that many owners have tried it. It does not tell you that A
 
 ## The comparison to make
 
-Government figures tell a more cautious story. Singapore's own data, which we covered earlier this month, found fewer than 4 in 100 firms with AI in their core operations. That is a different measure, which is why the two figures sit so far apart.
+Government figures tell a more cautious story. Singapore's own data, which we covered earlier this month, found [fewer than 4 in 100 firms](/blog/not-missed-the-boat/) with AI in their core operations. That is a different measure, which is why the two figures sit so far apart.
 
 Meta counts owners who use AI for a task. The government counts firms that have built it into the way the work runs. Both can be true at once. Many owners have started, and few businesses have changed how they operate.
 
@@ -57,7 +57,7 @@ That gap is where most teams actually are, and it is a better description of you
 
 The finding that 86% want more guidance is a statement about support, not access. Owners have the tools. They are asking someone to show them how to use them well.
 
-If you run a team, you are probably the someone. Nobody in the survey says the barrier is that AI is unavailable. The barrier is that nobody has shown them what good use looks like.
+If you run a team, you are probably the someone. Nobody in the survey says the barrier is that AI is unavailable. The barrier is that [nobody has shown them what good use looks like](/blog/singapore-workers-use-ai-few-trained/).
 
 ## What to do this month
 

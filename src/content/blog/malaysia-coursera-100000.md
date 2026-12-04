@@ -41,7 +41,7 @@ Using AI well at work depends on knowing your process, your data and your decisi
 
 ## A familiar pattern
 
-Consider a finance team given a new AI assistant for reporting. The first weeks go to the tool: which button does what, how to phrase a request. Then someone asks the assistant to reconcile two spreadsheets and the result is plausible but wrong.
+Consider a finance team given a new AI assistant for reporting. The first weeks go to the tool: which button does what, how to phrase a request. Then someone asks the assistant to reconcile two spreadsheets and the result is [plausible but wrong](/blog/ask-chatgpt-about-your-firm/).
 
 The tool was not at fault. The team had never written down how the reconciliation is meant to work, so nobody could say whether the answer was right. The learning that would have helped was about the process, and it was available all along.
 
@@ -65,7 +65,7 @@ For anyone responsible for a team's learning, the lesson is not to copy a nation
 
 **Measure finishing.** Track who completes, not who signs up. If you offer a hundred places and ten people finish, you have learned something about time and priority, not about interest.
 
-**Give time inside the working week.** The Singapore survey this week found that lack of time was one of the top reasons people did not train. A course taken on a Sunday is a course that gets dropped.
+**Give time inside the working week.** [The Singapore survey this week](/blog/singapore-workers-use-ai-few-trained/) found that lack of time was one of the top reasons people did not train. A course taken on a Sunday is a course that gets dropped.
 
 **Revisit in a quarter.** Ask what people changed in their work as a result. One concrete change is worth more than a certificate.
 
@@ -73,4 +73,4 @@ For anyone responsible for a team's learning, the lesson is not to copy a nation
 
 A government spending public money on a library of courses found that people reached for foundations. That is not proof, but it agrees with experience. Before a team asks what AI can do for its work, it helps to be able to say clearly what the work is.
 
-*Source: Ministry of Digital, Malaysia, statement reported by TNGlobal on 8 October 2026. Enrolment figures are the ministry's own and describe the first three weeks of the programme.*
+*Source: Ministry of Digital, Malaysia, statement reported by [TNGlobal](https://technode.global/2026/10/08/malaysias-digital-ministry-to-provide-coursera-courses-to-100000-learners-in-ai-boost/) on 8 October 2026. Enrolment figures are the ministry's own and describe the first three weeks of the programme.*

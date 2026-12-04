@@ -41,9 +41,9 @@ In an operation that is genuinely built around AI, the process stops. It was des
 
 Most departments that have "adopted AI" fall into the first group. The tool sits beside the work. It helps, and people would miss it, but the work goes on without it.
 
-That is not a failure. It is a description. It tells you the tool has made an existing process faster and has not yet changed the process.
+That is not a failure. It is a description. It tells you the tool has made an existing process faster and [has not yet changed the process](/blog/redesign-the-workflow-first/).
 
-The second group has made a bigger bet. The process now depends on the tool, which creates a new risk: if the tool fails, changes, or is withdrawn, the work stops. Someone should know that, and have a plan.
+The second group has made a bigger bet. The process now depends on the tool, which creates a new risk: if the tool fails, [changes, or is withdrawn](/blog/model-supplier-change/), the work stops. Someone should know that, and have a plan.
 
 Either answer is informative. The mistake is not knowing which one you have.
 
@@ -89,4 +89,4 @@ Ask what would break if you switched the AI off tomorrow. If the answer is "we w
 
 Neither is wrong. Know which one you have.
 
-*Source: TNGlobal, 17 September 2026, an interview with Michael Cowell, Managing Director of TDCX Hong Kong. TDCX sells AI-enabled contact-centre delivery, and the claims about its own operation are its own.*
+*Source: [TNGlobal](https://technode.global/2026/09/17/tdcx-michael-cowell-ai-native-customer-experience-qa/), 17 September 2026, an interview with Michael Cowell, Managing Director of TDCX Hong Kong. TDCX sells AI-enabled contact-centre delivery, and the claims about its own operation are its own.*

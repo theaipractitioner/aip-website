@@ -45,7 +45,7 @@ The customer's account is more modest than the vendor's numbers. Mounir Ziani, w
 
 That is a small claim, and small claims are easier to trust. He does not say the software replaced the safety team or ran the site. He says the team heard about problems earlier than before.
 
-This is the pattern to look for in any case study. A manager who describes an earlier warning has told you what changed in their week. A vendor who promises transformation has told you what they want you to buy.
+This is the pattern to look for in [any case study](/blog/ai-case-study-three-questions/). A manager who describes an earlier warning has told you what changed in their week. A vendor who promises transformation has told you what they want you to buy.
 
 ## The question about watching people
 
@@ -59,7 +59,7 @@ You are probably not running a construction site. The lesson still travels, beca
 
 Think about what your team already has that records something. Cameras are one example. So are shared inboxes, booking systems, quality checklists, delivery logs and weekly spreadsheets. Each one holds a stream of events that somebody checks late, unevenly or not at all.
 
-AI is often good at the checking and poor at the deciding. Pointing it at a stream you already own gives you a way to start that needs no new equipment and no new process. The people still make the call.
+AI is often good at the checking and poor at the deciding. Pointing it at a stream you already own gives you a way to start that needs no new equipment and no new process. [The people still make the call](/blog/qualified-person-change-ai-recommendation/).
 
 ## What to do this month
 
@@ -67,7 +67,7 @@ AI is often good at the checking and poor at the deciding. Pointing it at a stre
 
 **Pick one check that happens late or unevenly.** Choose something where an earlier warning would change what your team does. A late delivery flagged on the day is more useful than one found at month end.
 
-**Count the baseline before you start.** Write down how many problems you find now, over a fixed period. This is the number the vendor in this story did not share, and it is the one you will need to judge any result.
+**[Count the baseline before you start](/blog/ai-spending-up-returns-unproven/).** Write down how many problems you find now, over a fixed period. This is the number the vendor in this story did not share, and it is the one you will need to judge any result.
 
 **Write the small claim.** Finish the sentence "we would hear about this sooner by", in one line. If you cannot, the project is too big for a first attempt.
 
@@ -79,4 +79,4 @@ The percentages in this story are unproven. The shape of the project is sound: u
 
 If a supplier offers you a bigger claim than that for a first project, ask for the baseline.
 
-*Source: TNGlobal, 28 September 2026, reporting viAct and Alliad. The figures are the companies' own and were not independently audited. Details of the deployment were not disclosed.*
+*Source: [TNGlobal](https://technode.global/2026/09/28/viact-alliad-ai-video-safety-cote-divoire/), 28 September 2026, reporting viAct and Alliad. The figures are the companies' own and were not independently audited. Details of the deployment were not disclosed.*

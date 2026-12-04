@@ -21,7 +21,7 @@ Workday says 86% of ASEAN employees report that AI has improved their work exper
 
 The same research reports a second finding. One in five employees lose more than seven hours a week managing data across disconnected systems. Over 80% move information between systems on a regular basis, and 82% regularly spend significant time reconciling information that does not match.
 
-Only 30% of organisations, in Workday's figures, have embedded AI into core business operations. The rest have layered tools on top of how they already work.
+Only 30% of organisations, in Workday's figures, have [embedded AI into core business operations](/blog/not-missed-the-boat/). The rest have layered tools on top of how they already work.
 
 The article does not state the survey's sample size or method. Keep that in mind before you quote any of it.
 
@@ -31,7 +31,7 @@ O'Reilly's diagnosis is simple. The fragmentation between HR, finance and IT was
 
 Picture a monthly report that took two hours to draft. With a tool, the draft takes ten minutes. The person feels faster, and says so.
 
-The afternoon that follows is unchanged. They still check the figures against two other systems, retype a few entries, and ask a colleague which version is current. The task got quicker. The work around it did not.
+The afternoon that follows is unchanged. They still [check the figures against two other systems](/blog/budget-for-the-checking/), retype a few entries, and ask a colleague which version is current. The task got quicker. The work around it did not.
 
 That is the gap between 86% and one in five. People are reporting the part they can feel. The seven hours sit in the joins between systems, which the AI never touched.
 
@@ -85,4 +85,4 @@ When everyone says AI helped and nothing measurable has changed, look at the joi
 
 Measure rework, reconciling and handoffs for one month. Task speed will tell you the tool is fast. These three will tell you whether the department changed.
 
-*Source: TNGlobal, 2 September 2026, a Q&A with Jess O'Reilly, General Manager for ASEAN at Workday. All figures are reported by Workday. The article does not state the survey's sample size or method.*
+*Source: [TNGlobal](https://technode.global/2026/09/02/workday-jess-oreilly-ai-productivity-disconnected-systems-qa/), 2 September 2026, a Q&A with Jess O'Reilly, General Manager for ASEAN at Workday. All figures are reported by Workday. The article does not state the survey's sample size or method.*

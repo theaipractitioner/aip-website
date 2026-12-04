@@ -47,9 +47,9 @@ Without that protection, the fast pace can become the measure applied to everyon
 
 ## Three: teach inside the work
 
-Annual courses and single workshops date quickly. The authors recommend short, repeated learning tied to a person's role and built into the working week. Their examples come from Salesforce, including a platform that suggests courses, assignments or mentoring through its messaging tool.
+Annual courses and single workshops date quickly. The authors recommend short, repeated learning tied to a person's role and [built into the working week](/blog/ai-skills-inside-your-own-role/). Their examples come from Salesforce, including a platform that suggests courses, assignments or mentoring through its messaging tool.
 
-They add an important condition. People who fear replacement have little reason to learn, so they must believe that getting better with AI benefits them.
+They add an important condition. [People who fear replacement](/blog/cutting-jobs-is-not-an-ai-strategy/) have little reason to learn, so they must believe that getting better with AI benefits them.
 
 ## What ties them together
 
@@ -68,7 +68,7 @@ Some people do object to AI, for reasons of quality, ethics or job security. Cal
 The examples come from large technology companies. What follows is our translation for a smaller team, and the authors do not propose it.
 
 1. **Name one watcher.** Give one person an hour a week to follow AI developments and report once a month. Everyone else may ignore the announcements in between.
-2. **Set two dates.** Pick a quick trial you can drop without cost. Separately, name one tool or process that will not change before a stated review date.
+2. **Set two dates.** Pick [a quick trial you can drop without cost](/blog/learn-faster-than-you-commit/). Separately, name one tool or process that will not change before a stated review date.
 3. **Book the learning.** Put twenty minutes into an existing weekly meeting for one person to show one real task.
 4. **Say what is safe.** Tell people what you know about their roles, and what you do not yet know.
 
@@ -90,4 +90,4 @@ Before you decide that someone is resisting, ask which change they are still abs
 
 If that list is long, another launch will probably add to it. Choosing what stays still for a while is a management decision, and it is yours to make.
 
-*Source: Rory McDonald and Will Drover, "When AI Disruption Never Ends", MIT Sloan Management Review, 10 September 2026.*
+*Source: Rory McDonald and Will Drover, "[When AI Disruption Never Ends](https://sloanreview.mit.edu/article/when-ai-disruption-never-ends/)", MIT Sloan Management Review, 10 September 2026.*

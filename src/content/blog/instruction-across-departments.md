@@ -29,11 +29,11 @@ Nobody in the story did anything foolish. That is the point.
 
 Procurement worried about supplier terms. Finance worried about cash. Legal worried about contracts, and merchandising worried about what would sell. Each concern was fair, and each one reshaped the instruction a little.
 
-By the time the order reached the people who could act on it, it had become seven partial instructions. No one owned the whole decision. The work that decided the outcome sat between departments, and nobody's job covered the space between.
+By the time the order reached the people who could act on it, it had become seven partial instructions. [No one owned the whole decision](/blog/nobody-had-the-job/). The work that decided the outcome sat between departments, and nobody's job covered the space between.
 
 ## The authors' argument about AI
 
-Here the article turns to AI. The authors argue that most companies have pointed AI at individual tasks inside each function. A tool drafts contracts for legal, or forecasts demand for merchandising.
+Here the article turns to AI. The authors argue that most companies have pointed AI at [individual tasks inside each function](/blog/nobody-pointed-the-ai-budget-at-the-middle-office/). A tool drafts contracts for legal, or forecasts demand for merchandising.
 
 That, they say, is the wrong target. The work that decides performance is the work that crosses functions, and that is where little has improved. They claim a new generation of agent tools can carry a decision across departments.
 
@@ -61,7 +61,7 @@ Task-level AI is easy to start. One person tries a tool on one job, and the resu
 
 Cross-department work is the reverse. It needs agreement about who decides, what counts as done and who can say no. Those are management questions, and a tool does not settle them.
 
-That is why the order matters. Decide the route and the owner first. If agents do arrive that can carry a decision across functions, they will carry whatever route you have defined, clear or muddled.
+That is why the order matters. [Decide the route and the owner first](/blog/redesign-the-workflow-first/). If agents do arrive that can carry a decision across functions, they will carry whatever route you have defined, clear or muddled.
 
 ## What to do this month
 
@@ -81,4 +81,4 @@ The authors may be right that AI can carry decisions across departments. Whether
 
 Draw the route, name the owner, and then see what a tool can add.
 
-*Source: Kris Johnson Ferreira and Jordan Tong, Harvard Business Review, September to October 2026 issue, published 1 September 2026. The article is paywalled beyond its opening, and the evidence for its claim about AI agents was not seen. The scenario is the authors' illustration, not a reported case.*
+*Source: Kris Johnson Ferreira and Jordan Tong, [Harvard Business Review](https://hbr.org/2026/09/how-ai-agents-orchestrate-work-across-silos), September to October 2026 issue, published 1 September 2026. The article is paywalled beyond its opening, and the evidence for its claim about AI agents was not seen. The scenario is the authors' illustration, not a reported case.*

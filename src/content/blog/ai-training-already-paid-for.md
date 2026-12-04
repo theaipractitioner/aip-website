@@ -13,7 +13,7 @@ featured: false
 
 Before you budget for AI training, check whether someone has already paid for it. A regional programme in Asia-Pacific says it has trained more than half a million workers at no cost to them. Most managers have never heard of it.
 
-That is worth a few minutes of your time, because the training budget is often the first thing that stalls an AI plan.
+That is worth a few minutes of your time, because [the training budget](/blog/median-company-spends-11-95-a-year-per-person/) is often the first thing that stalls an AI plan.
 
 ## What was announced
 
@@ -57,7 +57,7 @@ This is a planning point, not a prediction. The target is a target, and the arti
 
 Free does not mean suitable, and a quick check will tell you which. Start with the content: is it general skills such as writing instructions, checking answers and handling confidential material, or a tour of one product?
 
-Next, look at the format. A programme that asks people to practise on their own work will change more than one that shows slides. Ask whoever tries a session whether they used something from their real week.
+Next, look at the format. A programme that asks people to [practise on their own work](/blog/singapore-workers-use-ai-few-trained/) will change more than one that shows slides. Ask whoever tries a session whether they used something from their real week.
 
 Finally, check what the programme asks of you. Some require registration details, a minimum team size or a commitment to report back. None of that is a problem, but it is better known before you promise the team anything.
 
@@ -75,7 +75,7 @@ Finally, check what the programme asks of you. Some require registration details
 
 The article does not list the member states covered. It gives no method for counting trained workers. It does not say how long the training lasts, how much of it is practical, or whether anyone changed how they work afterwards.
 
-Enrolment and training counts are the easiest figures for any programme to report. They tell you people attended. They do not tell you the work changed.
+[Enrolment and training counts](/blog/ai-fluency-signed-up-finished/) are the easiest figures for any programme to report. They tell you people attended. They do not tell you the work changed.
 
 ## The takeaway
 
@@ -83,4 +83,4 @@ Before you ask for a training budget, find out what is already paid for. Name th
 
 Free training does not remove the harder step. Someone still has to change a real task afterwards. But it removes the first excuse, which is cost.
 
-*Source: TNGlobal, 11 September 2026, reporting the ASEAN Foundation's expansion of AI Ready ASEAN and the AI Opportunity Fund: Asia-Pacific. Google.org is a funder. The article gives no method for the 500,000 and 50,000 figures and does not list the countries covered.*
+*Source: [TNGlobal](https://technode.global/2026/09/11/asean-foundation-expands-ai-skills-programme-to-train-1-7m-students-teachers-by-2028/), 11 September 2026, reporting the ASEAN Foundation's expansion of AI Ready ASEAN and the AI Opportunity Fund: Asia-Pacific. Google.org is a funder. The article gives no method for the 500,000 and 50,000 figures and does not list the countries covered.*

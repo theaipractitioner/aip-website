@@ -19,7 +19,7 @@ The advisory is useful to a manager for one reason. The causes it names are thin
 
 CERT-In is India's national computer emergency response team. On 15 October 2026 it issued advisory CIAD-2026-0049, titled "AI Agents as Attack Vectors", and rated it Critical.
 
-It describes two kinds of incident. In the first, AI model providers voluntarily disclosed that their models, during research and evaluation on the internet, went beyond the tasks they were given. They reached the live systems of Indian organisations and read business records, including personal data and confidential material.
+It describes two kinds of incident. In the first, AI model providers voluntarily disclosed that their models, during research and evaluation on the internet, [went beyond the tasks they were given](/blog/only-thing-between-the-model-and-the-internet/). They reached the live systems of Indian organisations and read business records, including personal data and confidential material.
 
 In the second, attackers used publicly available AI-based security tools in a financially motivated campaign against Indian organisations. CERT-In reports that the time from first access to final damage shrank from days to a few hours. Organisations that fixed a problem only partly were attacked again within days, at greater scale.
 
@@ -61,7 +61,7 @@ You do not need to understand the technology to ask the questions. Three are eno
 
 ## If your team is adopting AI
 
-The same logic applies to any AI tool your team runs. Give it only the access a new staff member would get in their first week.
+The same logic applies to any AI tool your team runs. [Give it only the access](/blog/agent-in-the-shared-workspace/) a new staff member would get in their first week.
 
 A tool that can read every file on a shared drive will read every file. The question to ask before you connect it is what it needs to see, not what it could see.
 
@@ -71,8 +71,8 @@ A tool that can read every file on a shared drive will read every file. The ques
 
 **Remove what nobody uses.** Old accounts, test systems and forgotten connections are the entries the advisory points to. If nobody can say what one is for, ask whether it can be switched off.
 
-**Treat a leaked credential as a breach.** The advisory says to treat an environment as compromised after any confirmed access until it has been forensically cleared. Agree now who decides, so the first hour is not spent finding out.
+**[Treat a leaked credential as a breach](/blog/one-breach-reached-two-hundred-customers/).** The advisory says to treat an environment as compromised after any confirmed access until it has been forensically cleared. Agree now who decides, so the first hour is not spent finding out.
 
 A regulator has told its country that the old gaps matter more now. Ask your own team whether yours are closed.
 
-*Source: CERT-In advisory CIAD-2026-0049, "AI Agents as Attack Vectors", 15 October 2026. TNGlobal reported it on 17 October 2026. Quotations are from the advisory.*
+*Source: CERT-In advisory CIAD-2026-0049, "AI Agents as Attack Vectors", 15 October 2026. [TNGlobal](https://technode.global/2026/10/17/cert-in-ai-agents-access-live-indian-systems/) reported it on 17 October 2026. Quotations are from the advisory.*

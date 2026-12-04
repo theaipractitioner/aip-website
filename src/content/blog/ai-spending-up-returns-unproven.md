@@ -47,7 +47,7 @@ The survey does not say why so few can show results, so this part is reasoning, 
 
 Spending is simple to count. Returns need a before and an after, and many teams never wrote down the before. A tool arrives, people use it, and nobody can say what the work looked like last year.
 
-Time saved is the next trap. An hour saved for one person is not money unless the hour goes somewhere. If it vanishes into the day, the return is real for the person and invisible to the budget.
+[Time saved](/blog/wipro-freed-capacity/) is the next trap. An hour saved for one person is not money unless the hour goes somewhere. If it vanishes into the day, the return is real for the person and invisible to the budget.
 
 ## What you can do with that
 
@@ -65,8 +65,8 @@ Organisations that cannot show returns have usually skipped one step. They decid
 
 **Set a date to look.** Put a review in the diary for 60 or 90 days. If the numbers are not there, you have lost a small amount. If they are, you can ask for more with evidence.
 
-**Ask your suppliers for their figures.** When a vendor says customers see strong returns, ask how many customers, measured how, and by whom.
+**Ask your suppliers for their figures.** When a vendor says customers see strong returns, [ask how many customers, measured how, and by whom](/blog/ai-case-study-three-questions/).
 
 The survey does not tell you to hold back. It tells you that going slowly, with a number in mind, is closer to the norm than it looks.
 
-*Source: TNGlobal, 22 September 2026, reporting Digital Realty's 2026 Global Data Insights Survey. Digital Realty is a data-centre company, and the survey respondents are IT decision-makers.*
+*Source: [TNGlobal](https://technode.global/2026/09/22/apac-enterprises-ai-spending-digital-realty-survey-2026/), 22 September 2026, reporting Digital Realty's 2026 Global Data Insights Survey. Digital Realty is a data-centre company, and the survey respondents are IT decision-makers.*

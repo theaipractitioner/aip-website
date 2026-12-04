@@ -27,7 +27,7 @@ Here I need to be plain about what I have read. The article is behind a paywall,
 
 You do not need the paywalled detail to see why the claim has force. Think about how an AI decision travels through a company.
 
-A senior leader announces that the company will adopt AI. A vendor is chosen and a training course is bought. None of that changes what anyone does on Monday morning.
+A senior leader announces that the company will adopt AI. A vendor is chosen and [a training course is bought](/blog/ai-fluency-signed-up-finished/). None of that changes what anyone does on Monday morning.
 
 What changes Monday is a manager saying yes to a new way of working, or not. That manager decides whether the team has time to learn, whether a mistake will be forgiven, and whether the old process may be dropped. The decision lands in their diary, not in the strategy document.
 
@@ -35,7 +35,7 @@ What changes Monday is a manager saying yes to a new way of working, or not. Tha
 
 The article is reported to look at how different managers respond. I cannot tell you its categories, so here is a frame of my own. It is not a summary of the article. These four questions cover most of what makes a manager say yes or no.
 
-**What is the risk to me?** If a tool produces a wrong answer in your team's name, who answers for it? A manager who carries that risk alone will hold back, and sensibly so.
+**What is the risk to me?** If a tool produces a wrong answer in your team's name, [who answers for it](/blog/singapore-wrote-down-who-owns-every-ai-agent/)? A manager who carries that risk alone will hold back, and sensibly so.
 
 **What is the evidence?** Have you seen the tool do a task from your own work, with your own material? A vendor demonstration is not evidence about your department.
 
@@ -59,7 +59,7 @@ You may think your role is to pass instructions down. On AI, your role is closer
 
 That is not a comfortable position, and it is not meant to be blame. It means a small change from you has more effect than a large announcement from above.
 
-It also means doing nothing is a decision. A team whose manager neither encourages nor forbids AI will drift into a mix of private use and avoidance.
+It also means doing nothing is a decision. A team whose manager neither encourages nor forbids AI will drift into a mix of [private use](/blog/nearly-half-your-team-would-rather-not-tell-you/) and avoidance.
 
 ## What to do this month
 
@@ -83,4 +83,4 @@ The decision about AI in your team sits with you, whether or not you asked for i
 
 Start with the weakest answer and one real task. That is enough for a month.
 
-*Source: Gleb Tsipursky, Harvard Business Review, 1 September 2026. The article is paywalled and only its headline, standfirst and opening lines were read. The four questions are the writer's own and are not a summary of the article.*
+*Source: Gleb Tsipursky, [Harvard Business Review](https://hbr.org/2026/09/middle-managers-will-make-or-break-ai-adoption), 1 September 2026. The article is paywalled and only its headline, standfirst and opening lines were read. The four questions are the writer's own and are not a summary of the article.*

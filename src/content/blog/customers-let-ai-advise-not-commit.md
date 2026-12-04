@@ -80,4 +80,4 @@ The finding comes from consumer surveys paid for by payments companies. It tells
 
 What it does give you is a sorting rule. Before you automate the last step of a process, find out whether it advises or commits, and who agreed to that.
 
-*Sources: Alipay+ and S&P Global report, published 1 to 2 September 2026, as reported by [The Paypers](https://thepaypers.com/fraud-and-fincrime/news/alipay-and-sp-global-report-finds-trust-gap-in-ai-commerce) (4 September) and Business Wire distribution. Checkout.com, "Agentic Commerce 2026", June 2026, as reported by Fintech News Singapore. Both Alipay+ and Checkout.com sell payment technology.*
+*Sources: Alipay+ and S&P Global report, published 1 to 2 September 2026, as reported by [The Paypers](https://thepaypers.com/fraud-and-fincrime/news/alipay-and-sp-global-report-finds-trust-gap-in-ai-commerce) (4 September) and Business Wire distribution. Checkout.com, "Agentic Commerce 2026", June 2026, as reported by [Fintech News Singapore](https://fintechnews.sg/137054/ai/trust-and-control-emerge-as-key-barriers-to-ai-enabled-commerce/). Both Alipay+ and Checkout.com sell payment technology.*

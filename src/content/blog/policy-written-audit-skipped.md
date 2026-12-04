@@ -51,7 +51,7 @@ The report's own analysis includes a point that cuts the other way. It says the 
 
 An audit does not need a software licence. At its smallest, it is one person, one hour and a sample.
 
-Take five recent pieces of work that involved AI: a draft report, a customer reply, a summary of a meeting. Compare each with your rule. Did the person check the facts? Did they remove anything confidential? Did they say AI was used where your rule asks them to?
+Take five recent pieces of work that involved AI: a draft report, a customer reply, a summary of a meeting. Compare each with your rule. Did the person check the facts? Did they [remove anything confidential](/blog/who-can-read-what-your-team-pasted/)? Did they [say AI was used](/blog/nearly-half-your-team-would-rather-not-tell-you/) where your rule asks them to?
 
 Write down what you find, even when everything is fine. A record that says "five checked, five fine" is worth keeping, because it shows the habit exists. It also gives you something to compare against next month.
 
@@ -61,7 +61,7 @@ You probably do not run a governance programme. You probably do have some rule a
 
 Ask yourself when someone last checked that the rule was being followed. If the honest answer is "when we wrote it", you have the same gap the report describes, on a smaller scale.
 
-The question is not whether to buy software. It is who looks, how often, and what happens to what they find.
+The question is not whether to buy software. It is [who looks, how often](/blog/budget-for-the-checking/), and what happens to what they find.
 
 ## What to do this month
 
@@ -79,4 +79,4 @@ Trust scores can rise while checks fall. When that happens, the improvement is o
 
 Set a date for the next check before you finish reading this, and put a name beside it.
 
-*Source: SAS and IDC, second annual Data and AI Impact Report, Southeast Asia analysis released 15 September 2026, as reported by TNGlobal. SAS sells AI governance software. The Southeast Asia figures combine Singapore, Malaysia and Thailand, with 122 respondents in 2026.*
+*Source: SAS and IDC, second annual Data and AI Impact Report, Southeast Asia analysis released 15 September 2026, as reported by [TNGlobal](https://technode.global/2026/09/15/southeast-asia-sas-trustworthy-ai-index-roi-audits/). SAS sells AI governance software. The Southeast Asia figures combine Singapore, Malaysia and Thailand, with 122 respondents in 2026.*
