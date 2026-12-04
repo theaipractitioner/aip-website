@@ -49,7 +49,7 @@ This is one case, anonymised, from a research project based on 15 interviews wit
 
 It does show that it can happen to a careful, regulated business with a good website. And it shows that the cause can be traced and sometimes fixed, which is better than assuming nothing can be done.
 
-The researchers also found that many leaders were relying on traffic figures that cannot see any of this. Analytics count the people who arrive. They say nothing about the answers given to those who never did.
+The researchers also found that many leaders were relying on [traffic figures](/blog/safest-looking-department/) that cannot see any of this. Analytics count the people who arrive. They say nothing about the answers given to those who never did.
 
 ## The five-minute check
 
@@ -61,7 +61,7 @@ You do not need a tool, a budget or a specialist. You need a list of questions a
 
 **Compare against the facts.** Put the answers beside your actual prices, terms and policies. Mark each as right, wrong or missing. Pay particular attention to numbers, because that is where the Stakewise errors were.
 
-**Trace the wrong ones.** Ask the assistant where it got the claim, or search for the wrong phrase yourself. Often the origin is an old page, a comparison site or a directory listing that nobody updated.
+**[Trace the wrong ones](/blog/locked-out-since-19-august/).** Ask the assistant where it got the claim, or search for the wrong phrase yourself. Often the origin is an old page, a comparison site or a directory listing that nobody updated.
 
 **Correct the source and repeat.** Fix the page you control. Ask the owner of the page you do not control to change it. Check again in a month.
 
@@ -77,4 +77,4 @@ In most firms nobody does. Marketing owns the website, sales owns the price list
 
 You may find everything is accurate. That is worth knowing too. If it is not, you have learned something about your business that no dashboard would have told you, and found it before a customer did.
 
-*Source: Shahper Richter, Alla Lvovich, Wietske Van Osch and Alex Richter, "The New Rules of Brand Visibility in AI Search", MIT Sloan Management Review, 13 October 2026. The full article is partly paywalled; this post uses the sections readable without a subscription.*
+*Source: Shahper Richter, Alla Lvovich, Wietske Van Osch and Alex Richter, ["The New Rules of Brand Visibility in AI Search"](https://sloanreview.mit.edu/article/the-new-rules-of-brand-visibility-in-ai-search/), MIT Sloan Management Review, 13 October 2026. The full article is partly paywalled; this post uses the sections readable without a subscription.*

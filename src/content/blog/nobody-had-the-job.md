@@ -79,10 +79,10 @@ Three questions, and they take a conversation rather than a project.
 
 ## The part I would rather not write
 
-Two of the last four Friday posts here have been about something of ours that did not work. The last one was about automating a publishing step and forgetting to automate the checking.
+Two of the last four Friday posts here have been about something of ours that did not work. The last one was about [automating a publishing step and forgetting to automate the checking](/blog/i-automated-the-publishing/).
 
 This is not the same lesson, though it is close enough to be uncomfortable. That was a missing check inside one system. This is a job falling into the gap between two teams, plus a check that existed and ran on the wrong day.
 
-I keep writing these because they are the honest record of a small operation building things in public, and because the failures are more instructive than the successes. The alternative is to only publish the weeks that went well, which would make this a brochure.
+I keep writing these because they are the honest record of a small operation building [things in public](/blog/we-launched-a-website-with-two-pages-switched-off/), and because the failures are more instructive than the successes. The alternative is to only publish the weeks that went well, which would make this a brochure.
 
 Automating a step does not remove the work. It moves it. What is left is the job of noticing, and that job is easy to leave unassigned, because until the day it matters, nobody notices that nobody is noticing.

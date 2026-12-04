@@ -45,9 +45,9 @@ That second phrase is the practical one. It describes a person, not a policy doc
 
 You may work in a team of twelve, not a corporation of twelve thousand. The survey does not describe your firm. It describes where the pressure is heading.
 
-Large organisations are the customers, suppliers and regulators of smaller ones. If their boards are now asking who owns each AI use and who is told when it fails, they will ask the same of the businesses they buy from. Expect it in tender forms, supplier questionnaires and contract clauses.
+Large organisations are the customers, suppliers and regulators of smaller ones. If their boards are now asking [who owns each AI use](/blog/mas-ai-inside-suppliers-software/) and who is told when it fails, they will ask the same of the businesses they buy from. Expect it in tender forms, supplier questionnaires and contract clauses.
 
-More directly, the pattern in the 40% is common at any size. Something goes wrong, people are annoyed, and nothing is written down. Six months later the same thing happens again.
+More directly, the pattern in the 40% is common at any size. Something goes wrong, people are annoyed, and [nothing is written down](/blog/it-happened-in-may/). Six months later the same thing happens again.
 
 ## What the survey leaves out
 
@@ -77,4 +77,4 @@ That is the small version of an incident that reaches the board and leads to no 
 
 An incident reaching the top is no longer unusual. What a team does next is the part that varies, and it does not require a board to start.
 
-*Source: IBM press release of 15 October 2026 on research conducted by Censuswide on behalf of IBM, 3,221 executives at organisations of 1,000 or more employees in eight countries, fieldwork 14 to 24 September 2026. Figures are IBM's.*
+*Source: [IBM press release of 15 October 2026](https://newsroom.ibm.com/2026-10-14-ibm-study-eight-in-ten-emea-enterprises-escalate-ai-incidents-to-board-or-c-suite-as-ai-agents-test-governance) on research conducted by Censuswide on behalf of IBM, 3,221 executives at organisations of 1,000 or more employees in eight countries, fieldwork 14 to 24 September 2026. Figures are IBM's.*

@@ -15,7 +15,7 @@ When Takeda set out to rebuild its research and development around data and AI, 
 
 It did not do that. Andrew Plump, Takeda's President of R&D, became the digital lead himself. So did the heads of commercial, manufacturing, supply chain and the corporate functions, each for their own area.
 
-That decision is the most useful thing in a new MIT Sloan Management Review case study of the Japanese drug maker. It is also the one part of a very large company's programme that a manager anywhere can copy without a budget.
+That decision is the most useful thing in a new [MIT Sloan Management Review case study](https://sloanreview.mit.edu/projects/takeda-pharmaceutical-reimagining-rd-with-ai/) of the Japanese drug maker. It is also the one part of a very large company's programme that a manager anywhere can copy without a budget.
 
 ## Three hats, one review
 
@@ -35,7 +35,7 @@ Plump's own description is the line worth keeping:
 
 Most organisations do the opposite, and for understandable reasons. AI looks technical, so it goes to the technical people. Or it goes to an enthusiast, a "champion", who has the interest but not the authority.
 
-Both arrangements share a weakness. The person who owns the AI programme is not the person who owns the function. The champion can suggest a change to how the team works, but cannot make it. The IT lead can deliver a tool, but cannot decide that the process around it should change.
+Both arrangements share a weakness. The person who owns the AI programme is not the person who owns the function. The champion can suggest [a change to how the team works](/blog/change-programme-not-software-rollout/), but cannot make it. The IT lead can deliver a tool, but cannot decide that [the process around it should change](/blog/redesign-the-workflow-first/).
 
 The function head, meanwhile, can reasonably say the AI programme belongs to someone else. Everyone is involved and nobody is accountable.
 

@@ -15,7 +15,7 @@ If you feel your team is behind on AI, the most useful number published this wee
 
 That is the share of Singapore firms that have integrated AI into their core operations, according to the Ministry of Manpower's 2026 establishment survey. The rest, the report notes, mostly "remained at the planning or pilot stage."
 
-The figure appears in a report published on 30 September by AMRO, the ASEAN+3 Macroeconomic Research Office. AMRO is a regional body set up by the governments of Southeast Asia, China, Japan and South Korea to monitor their economies, and it has nothing to sell.
+The figure appears in [a report published on 30 September](https://www.amro-asia.org/amros-2026-annual-consultation-report-on-singapore) by AMRO, the ASEAN+3 Macroeconomic Research Office. AMRO is a regional body set up by the governments of Southeast Asia, China, Japan and South Korea to monitor their economies, and it has nothing to sell.
 
 ## Singapore is the hard case, which makes it the useful one
 
@@ -35,13 +35,13 @@ In plain terms, most organisations that say they use AI have staff using a chat 
 
 There is a simple test for which side of that line a team is on. If the chat tool disappeared tomorrow, would any process stop, or would people go back to doing the same work the slow way? If it is the second, you are where more than 96 in every 100 Singapore firms are.
 
-Moving into core operations looks different. A process is designed around the tool, someone is responsible for it, there is a defined check on what it produces, and there is a fallback for when it fails. None of that requires custom software. It requires someone to decide it is worth doing properly.
+Moving into core operations looks different. [A process is designed around the tool](/blog/redesign-the-workflow-first/), someone is responsible for it, there is a defined check on what it produces, and there is a fallback for when it fails. None of that requires custom software. It requires someone to decide it is worth doing properly.
 
 AMRO is careful about the distinction. Beyond initial adoption, it writes, "few firms have begun using AI to transform their core business processes." The barriers it lists are not exotic: high implementation costs, limited in-house expertise and concerns about data governance, felt most by smaller firms.
 
 ## The jobs finding is calmer than the headlines
 
-The report also looked at what happened to work in firms that had adopted AI. Only 6.2% reported reduced headcount. Three times as many, 18.9%, reported redesigning jobs, and 13.9% reported creating AI-related roles.
+The report also looked at what happened to work in firms that had adopted AI. Only 6.2% reported reduced headcount. Three times as many, 18.9%, reported [redesigning jobs](/blog/change-programme-not-software-rollout/), and 13.9% reported creating AI-related roles.
 
 That fits what most managers see. The change shows up inside jobs, in which tasks a person does and which they check, well before it shows up as a smaller team.
 
@@ -51,7 +51,7 @@ AMRO does flag one group to watch. "Entry-level roles often involve routine task
 
 Faced with a fast-moving field, it is tempting to wait for the tools to settle. The evidence suggests they will not.
 
-This week Google announced its newest model, Gemini 4 Argon, and is releasing it in stages. It goes first to a set of trusted cyber defenders, then to paying developers and its top subscribers, with everyone else to follow "as soon as possible". The version on your team's screens is never the frontier, so waiting for the next one is a permanent state, not a plan.
+This week Google announced its newest model, [Gemini 4 Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/), and is releasing it in stages. It goes first to a set of trusted cyber defenders, then to paying developers and its top subscribers, with everyone else to follow "as soon as possible". The version on your team's screens is never the frontier, so waiting for the next one is a permanent state, not a plan.
 
 AMRO's long-run numbers make the same point for a whole economy. It estimates AI could raise Singapore's potential output by 1.06% in the long run, with 0.65% realised by 2040 and 0.78% by 2050. Those gains take decades to arrive, and they go to the organisations that move from trying to building.
 

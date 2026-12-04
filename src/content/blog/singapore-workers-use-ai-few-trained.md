@@ -19,7 +19,7 @@ The 2026 Singapore Digital Economy Report, published this month by the country's
 
 In 2026, 85.7% of surveyed workers said they use AI tools at work. A year earlier the figure was 77.6%. Most of them use it often: 35.6% daily and 34.1% weekly.
 
-Training did not keep pace. Only 36.7% of surveyed workers had attended AI-related training or courses in the past 12 months, whether their employer arranged it or they found it themselves. Meanwhile more than two-thirds said they need to train in AI.
+Training did not keep pace. Only 36.7% of surveyed workers had attended AI-related training or courses in the past 12 months, whether [their employer](/blog/nearly-half-your-team-would-rather-not-tell-you/) arranged it or they found it themselves. Meanwhile more than two-thirds said they need to train in AI.
 
 So most people are using the tools, most of them want to be better at it, and about a third have had any instruction. The report describes the result as uneven capability.
 
@@ -45,7 +45,7 @@ Read that as a manager. People want the training, and the three main obstacles a
 
 ## What it looks like in an ordinary team
 
-Picture a team of eight in a finance or operations function. The manager believes nobody uses AI, because nobody has asked for a licence. In practice, five of the eight paste meeting notes into a free chatbot to tidy them, and two use it to draft replies to suppliers.
+Picture a team of eight in a finance or operations function. The manager believes nobody uses AI, because nobody has asked for a licence. In practice, five of the eight [paste meeting notes into a free chatbot](/blog/who-can-read-what-your-team-pasted/) to tidy them, and two use it to draft replies to suppliers.
 
 None of them is doing anything reckless. Each found the tool on their own, each decided for themselves what was safe to paste, and each learned to check the result by being caught out once. Three different people hold three different rules.
 
@@ -73,4 +73,4 @@ What does travel is the shape. When a tool is free, easy and useful, people adop
 
 The report's gap between 86% and 37% is a description of the average workplace in a country that is trying hard. Yours may well look the same. The sensible move is to catch up with what is already happening, deliberately, before it settles into habits you did not choose.
 
-*Source: Singapore Digital Economy Report 2026, Infocomm Media Development Authority, chapter on AI usage among workers. Figures are the report's own, from a worker survey by the Ministry of Digital Development and Information.*
+*Source: [Singapore Digital Economy Report 2026](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/sgde-ar-2026), Infocomm Media Development Authority, chapter on AI usage among workers. Figures are the report's own, from a worker survey by the Ministry of Digital Development and Information.*

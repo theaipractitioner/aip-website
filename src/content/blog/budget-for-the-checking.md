@@ -15,7 +15,7 @@ The software teams furthest ahead on AI in this region still have a person revie
 
 They also save a great deal of time. Fifty-five per cent now save at least seven hours a week, up from 18% a year earlier.
 
-Both figures come from the Agoda AI Developer Report 2026, and they belong in the same sentence. The time saving is real and has tripled in a year. It sits alongside near-universal checking, not instead of it.
+Both figures come from the [Agoda AI Developer Report 2026](https://technode.global/2026/09/25/asian-developers-lean-on-ai-agents-still-86-needs-human-review-agoda/), and they belong in the same sentence. The time saving is real and has tripled in a year. It sits alongside near-universal checking, not instead of it.
 
 ## Why look at developers at all
 
@@ -29,7 +29,7 @@ Agoda's chief technology officer, Idan Zalzberg, put the cost in two sentences: 
 
 ## The same point from the other side of the table
 
-A separate piece of research, published in MIT Sloan Management Review on 29 September, arrives at the same place from a different direction.
+A separate piece of research, [published in MIT Sloan Management Review](https://sloanreview.mit.edu/article/how-to-outcompete-your-clients-ai/) on 29 September, arrives at the same place from a different direction.
 
 It opens with Alturas Capital Partners, a real estate investment firm whose in-house lawyers used to rely on outside counsel for much of their lease work. With generative AI they now do that work internally, "saving the firm hundreds of thousands of dollars in spending and compressing lease work that once stalled for weeks."
 
@@ -39,17 +39,17 @@ Read that last phrase from the client's side. When Alturas brought the lease wor
 
 ## What this means for a business case
 
-Most proposals for an AI tool are costed on two lines: the licence, and the hours saved. The checking appears on neither.
+Most proposals for an AI tool are costed on two lines: [the licence, and the hours saved](/blog/median-company-spends-11-95-a-year-per-person/). The checking appears on neither.
 
 That is how a project can save seven hours a week on paper and still disappoint. The review time was always going to be there. It was just never written down, never assigned, and never protected when the team got busy.
 
-When nobody owns the checking, it gets skipped. The first sign is usually a mistake that reaches a customer.
+[When nobody owns the checking](/blog/i-automated-the-publishing/), it gets skipped. The first sign is usually a mistake that reaches a customer.
 
 The developers in Agoda's survey are not checking because the tools are poor. Sixty-two per cent say AI-generated code is usable often or almost always. They check because "usable most of the time" is not the same as "safe to send without looking", and they have built the looking into how they work.
 
 ## Checking is a skill, not a formality
 
-Some of the hours saved come straight back as review, and review done badly is worse than none. It produces a tick in a box and a false sense that someone looked.
+Some of the hours saved come straight back as review, and [review done badly](/blog/polished-work-hides-who-can-do-it/) is worse than none. It produces a tick in a box and a false sense that someone looked.
 
 Three things make review work in practice. The reviewer knows the subject well enough to spot an error that looks plausible. They have the source to compare against, not just the output. And they have enough time that reading carefully is the expected thing rather than the heroic one.
 

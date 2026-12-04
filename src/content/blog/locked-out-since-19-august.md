@@ -11,7 +11,7 @@ readingTime: 4
 featured: false
 ---
 
-Every morning at six, an AI agent I built reads eight sources of AI news and writes me a digest. Since 19 August, one of those sources has refused to let it in.
+Every morning at six, [an AI agent I built](/blog/agent-handed-me-year-old-stories/) reads eight sources of AI news and writes me a digest. Since 19 August, one of those sources has refused to let it in.
 
 OpenAI's website answers every request from the agent with the same error: 403 Forbidden. I do not know why. It could be a rule about automated visitors, or something about where the requests come from. I have not tried to get round it, and neither has the agent.
 
@@ -21,7 +21,7 @@ What the agent does instead is worth describing, because it is a habit most team
 
 The agent has a simple instruction for a source it cannot read. Try once, record the failure, and do not substitute someone else's summary as though it were the original.
 
-So for six weeks, everything this project knows about OpenAI has come second-hand, and every claim says so. When OpenAI disclosed that its agents had reached US government websites, the digest cited Nextgov, the publication that reported it. When OpenAI held its developer conference, the details came from Simon Willison's live blog and were labelled that way.
+So for six weeks, everything this project knows about OpenAI has come second-hand, and every claim says so. When OpenAI disclosed that its agents had reached US government websites, the digest cited [Nextgov](https://www.nextgov.com/cybersecurity/2026/09/openai-says-its-advanced-models-may-have-gone-after-government-websites/416250/), the publication that reported it. When OpenAI held its developer conference, the details came from Simon Willison's [live blog](https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/) and were labelled that way.
 
 When a newsletter reported which subscription plans include OpenAI's new team agents, the digest wrote "unconfirmed at OpenAI" beside it. Some claims never got past that label. One newsletter described further incidents that I could not find at any primary source, so they stayed marked unconfirmed and never reached a post.
 
@@ -33,7 +33,7 @@ That is a small amount of extra writing. It changes what you can safely do with 
 
 The second example came from a source with no lock on the door.
 
-On 28 September Anthropic released a new model, Claude Sonnet 5.5. It never appeared on Anthropic's own news page. The launch had a separate page of its own, and the newsroom listing simply did not show it.
+On 28 September Anthropic released a new model, [Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5). It never appeared on Anthropic's own news page. The launch had a separate page of its own, and the newsroom listing simply did not show it.
 
 A check that read only the listing would have reported "nothing new from Anthropic" and been confidently wrong. The digest caught it because it looks for launches in more than one place. The general point holds either way: a source being reachable is not the same as having read the thing you needed from it.
 
@@ -45,7 +45,7 @@ The summary arrives fluent and complete. It does not tell you which parts the to
 
 Take a team using an AI tool to summarise a regulator's new guidance. If the tool opened the guidance itself, the summary is a reading of the rules. If it could only find a law firm's article about the guidance, the summary is a reading of the law firm's reading. That may be accurate, but it is a different thing, and nothing on the page says so.
 
-The fix is not a better tool. It is a label. Every claim you did not see yourself carries "as reported by" and the name of whoever reported it. When the original is closed to you, the honest move is to say where you got it, not to write as though you had read it.
+[The fix is not a better tool](/blog/i-automated-the-publishing/). It is a label. Every claim you did not see yourself carries "as reported by" and the name of whoever reported it. When the original is closed to you, the honest move is to say where you got it, not to write as though you had read it.
 
 That label does three jobs. It tells the reader how much weight to put on the claim. It tells you what to go back and check if the claim turns out to matter. And it stops a second-hand claim from quietly becoming a first-hand fact three documents later.
 

@@ -13,7 +13,7 @@ featured: false
 
 Ask a room of managers which function AI will change last, and marketing comes up quickly. It looks like the creative one, the human one, the part of the business that depends on judgement and taste.
 
-Fifteen chief marketing officers, interviewed by Kimberly Whitler of the University of Virginia's Darden School for MIT Sloan Management Review, describe something closer to the opposite. In Whitler's summary, marketing as a whole, "along with even the most granular of measurement tasks, is perhaps being transformed most deeply by the rise of AI".
+Fifteen chief marketing officers, [interviewed by Kimberly Whitler](https://sloanreview.mit.edu/article/five-urgent-priorities-for-cmos-in-2027/) of the University of Virginia's Darden School for MIT Sloan Management Review, describe something closer to the opposite. In Whitler's summary, marketing as a whole, "along with even the most granular of measurement tasks, is perhaps being transformed most deeply by the rise of AI".
 
 Fifteen interviews is fifteen interviews, and I will come back to that. The value here is not statistical. It is that a group of senior people in one function have named what is changing, and two of the five things they named apply well outside marketing.
 
@@ -33,7 +33,7 @@ When people ask an AI assistant instead, and the assistant answers, that click d
 
 For a marketing team this is an emergency, because the numbers in the monthly report stop describing the work. For everyone else it is quieter, but it is the same problem. If your team measures its usefulness by traffic to a page, downloads of a document, or hits on an internal resource, you are counting a behaviour that people are starting to skip.
 
-There is a related observation from Simon Willison, who measured how ChatGPT searches behave and found a large rise in searches restricted to specific named domains rather than the open web. Treat that as his measurement rather than the company's, and check it before quoting it. The direction is what matters: being the place an assistant already trusts is becoming more valuable than ranking well on a list of results.
+There is a related observation from Simon Willison, who [measured how ChatGPT searches behave](https://simonwillison.net/2026/Aug/20/chatgpt-search-now-uses-the-siteoperator-at-scale/) and found a large rise in searches restricted to specific named domains rather than the open web. Treat that as his measurement rather than the company's, and check it before quoting it. The direction is what matters: being the place an assistant already trusts is becoming more valuable than ranking well on a list of results.
 
 The practical move is not technical. It is deciding, before the numbers get worse, what you will count instead. Enquiries that mention something you published. Questions that arrive already half-answered. People who turn up knowing what you do. Those are harder to count and closer to the thing you actually care about.
 
@@ -45,7 +45,7 @@ The constraint these CMOs name is not software budget. It is people: the difficu
 
 That should be reassuring to anyone who has been told the answer is a platform. It also puts the effort somewhere less comfortable. Buying a tool is a decision you can make in a week. Changing what your team is good at takes a year, and it is the part that cannot be outsourced to a supplier.
 
-If your department is planning for next year, the question is not which tools to adopt. It is which skills you want your team to have by the end of it, and what you will stop doing to make room for that.
+If your department is planning for next year, the question is not which tools to adopt. It is [which skills you want your team to have](/blog/polished-work-hides-who-can-do-it/) by the end of it, and what you will stop doing to make room for that.
 
 ## Why this particular function goes first
 
@@ -53,7 +53,7 @@ There is a reason marketing is early rather than special, and it is worth unders
 
 Marketing sits at the point where the organisation meets the outside world, and that outside world now runs largely through machines: search, feeds, recommendations, assistants. When the machines in the middle change how they work, the function pressed up against them feels it immediately, whatever anyone decided internally.
 
-Any function with that shape is on the same path. Recruitment, where candidates now arrive having had an assistant read the job description and prepare them. Customer service, where people turn up already half-answered. Sales, where a buyer has compared you against competitors before the first conversation.
+Any function with that shape is on the same path. Recruitment, where candidates now arrive having had an assistant read the job description and prepare them. [Customer service, where people turn up already half-answered](/blog/dashboard-says-it-works/). Sales, where a buyer has compared you against competitors before the first conversation.
 
 The pattern is not that creative work is at risk. It is that whoever meets the outside world gets the change first, and usually without being consulted.
 
