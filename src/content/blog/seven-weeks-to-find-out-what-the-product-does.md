@@ -12,7 +12,7 @@ featured: false
 ---
 
 Simon Willison spent seven weeks working out what ChatGPT Work actually does, then published 2,234
-words explaining it. He is a working software developer with twenty years of practice at reading
+[words explaining it](https://simonwillison.net/2026/Aug/30/understanding-chatgpt-work/). He is a working software developer with twenty years of practice at reading
 technical documentation.
 
 His complaint is not that the product is bad. He describes it as extraordinarily confusing and very
@@ -21,7 +21,7 @@ capability, and does not publish the system prompt or the tool descriptions, so 
 establish what they are getting.
 
 If it takes him seven weeks, the question for the rest of us is not whether to buy it. It is what we
-have already got.
+[have already got](/blog/the-free-tier-your-team-researches-on/).
 
 ## The guidance is circular
 
@@ -48,7 +48,7 @@ software is rather than what it can produce.
 The first is a persistent filesystem. Files survive between conversations. His own account had
 accumulated 171 folders without any deliberate act of filing.
 
-The second is scheduled prompts, which run on their own. Work does not end when the conversation
+The second is [scheduled prompts](/blog/agent-handed-me-year-old-stories/), which run on their own. Work does not end when the conversation
 ends.
 
 Most people picture a chat window: you ask, it answers, you close the tab, nothing continues. Both of
@@ -57,7 +57,7 @@ outcomes.
 
 ## Then he looked in the cache folder
 
-A week later, Willison opened the runtime cache of the same company's desktop application and found
+A week later, Willison opened the [runtime cache](https://simonwillison.net/2026/Sep/1/codex-libreoffice/) of the same company's desktop application and found
 1.7GB of bundled software.
 
 A full Python installation, at 440.6MB. A full Node.js installation, at 446.4MB. And 771MB of native

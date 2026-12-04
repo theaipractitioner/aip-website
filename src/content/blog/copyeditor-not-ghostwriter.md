@@ -11,7 +11,7 @@ readingTime: 4
 featured: false
 ---
 
-Thomas and Erin Ptacek published a short guide on 17 September called "How To Write With An LLM". It has two rules, and I break the first one every week.
+Thomas and Erin Ptacek published a short guide on 17 September called "[How To Write With An LLM](https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm/)". It has two rules, and I break the first one every week.
 
 Their first rule is to reject every word or phrase the model suggests. Not most of them. All of them. Their reasoning is that readers detect machine phrasing at the level of word choice, long before they could tell you what feels wrong.
 
@@ -59,9 +59,9 @@ A banned-word list will stop the grand verb. It will not stop a paragraph that s
 
 This is where their second rule earns its place. The most dangerous moment in any AI-assisted draft is when it reads smoothly. Smooth is not the same as right, and a model will not be the one to say so.
 
-So the expensive part of our process is not the word search. It is the source checking. Every figure is traced, every quotation is checked against the original, and every claim is tested against what the source actually said.
+So the expensive part of our process is not the word search. It is [the source checking](/blog/agent-handed-me-year-old-stories/). Every figure is traced, every quotation is checked against the original, and every claim is tested against what the source actually said.
 
-That paid for itself this week. Wednesday's post quotes an MIT Sloan Management Review article, and our notes had two of its quotations attributed to the three authors. Checking the article showed they belonged to someone the authors had interviewed. The draft read perfectly well either way. It would simply have been wrong.
+That paid for itself this week. Wednesday's [post quotes an MIT Sloan Management Review](/blog/polished-work-hides-who-can-do-it/) article, and our notes had two of its quotations attributed to the three authors. Checking the article showed they belonged to someone the authors had interviewed. The draft read perfectly well either way. It would simply have been wrong.
 
 ## If you are starting to write with AI
 

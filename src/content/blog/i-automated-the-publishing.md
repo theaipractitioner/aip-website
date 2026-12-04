@@ -56,7 +56,7 @@ exactly the space no system owns.
 
 ## Why this is not really about publishing
 
-Automating a process and automating the confirmation that the process worked are two separate
+[Automating a process](/blog/agent-handed-me-year-old-stories/) and automating the confirmation that the process worked are two separate
 projects. Almost everyone does the first, calls it finished, and does not notice that the second was
 never started.
 
@@ -73,7 +73,7 @@ single system being able to see both ends at once.
 
 ## This is the second time
 
-I would rather report this as bad luck. It is not, because it has happened before, in the other
+I would rather report this as bad luck. It is not, because [it has happened before](/blog/we-launched-a-website-with-two-pages-switched-off/), in the other
 direction.
 
 Between the 3rd and the 27th of August, 74 social posts published normally and every one of them sat

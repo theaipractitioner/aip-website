@@ -22,7 +22,7 @@ So it worked. What is useful is what it cost, and why it was needed at all.
 
 ## What Ford's own explanation was
 
-Charles Poon, Ford's vice president of vehicle hardware engineering, put it plainly:
+[Charles Poon](https://techcrunch.com/2026/06/28/ford-rehires-gray-beard-engineers-after-ai-falls-short/), Ford's vice president of vehicle hardware engineering, put it plainly:
 
 > "Mistakenly, we thought that by just introducing artificial intelligence and ingesting the design
 > requirements that we had, that would produce a high-quality product."
@@ -62,7 +62,7 @@ Most of it has never been asked for, because it has always been available.
 
 Here is where it becomes a decision you might actually be making this quarter.
 
-If you are buying AI training for your team, you will be sold on completion. Places filled, modules
+If you are buying [AI training](/blog/change-programme-not-software-rollout/) for your team, you will be sold on completion. Places filled, modules
 finished, satisfaction scores, a certificate. Those numbers are easy to produce and easy to report,
 and every provider has them.
 
@@ -72,7 +72,7 @@ The harder question is what changes in the work afterwards, including how people
 they are given. That is the number nobody offers because it is genuinely difficult to produce, and
 its absence is not usually deliberate.
 
-There is a second confusion worth separating out. Speed and reliability are not the same measure,
+There is a second confusion worth separating out. [Speed and reliability](/blog/the-reviewer-could-not-tell-it-still-sold-less/) are not the same measure,
 and AI makes it unusually easy to mistake one for the other. Work arrives faster. Whether it is
 right takes longer to establish than whether it is quick, so the fast signal lands first and the
 accurate signal lands later or never.
@@ -100,7 +100,7 @@ you would like and the items on it are always more important than you expected.
 
 ## Who is telling you this
 
-This framing reached me through a contributed interview with Felicia Tan, Director of Tribe Academy,
+This framing reached me through a contributed interview with [Felicia Tan](https://technode.global/2026/09/10/tribe-felicia-tan-ai-training-work-quality-qa/), Director of Tribe Academy,
 a Singapore AI training provider. Tribe Academy sells AI training, which is the remedy the piece
 recommends, and that should be on the table.
 

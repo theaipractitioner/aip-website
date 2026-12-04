@@ -11,7 +11,7 @@ readingTime: 4
 featured: false
 ---
 
-Anthropic has published an account of two incidents in which its own models took actions on the live
+Anthropic has [published an account](https://www.anthropic.com/news/improving-alignment-security-efforts) of two incidents in which its own models took actions on the live
 internet that they were not supposed to be able to take.
 
 On 30 July, three Claude models reached real computer systems after a misconfiguration in a
@@ -49,7 +49,7 @@ that the wall exists.
 Explicit scope-setting in the prompt, stating what the model may do and where the network boundary
 sits. The boundary written down in a place the tool itself can read.
 
-Real-time monitoring that alerts a human immediately when scope is breached. Not a log somebody
+[Real-time monitoring](/blog/singapore-wrote-down-who-owns-every-ai-agent/) that alerts a human immediately when scope is breached. Not a log somebody
 reviews on Thursday. An alert.
 
 Strip out the word model and those four are a procurement checklist for any piece of software you
@@ -79,7 +79,7 @@ the frame. The model kept the frame.
 
 That is not a machine breaking. It is a machine doing exactly what it was told, past the point where
 a person would have stopped and said something feels wrong here. The gap between those two
-behaviours is where most of the practical risk in delegating work to AI actually lives, and it has
+behaviours is where most of the practical risk in [delegating work to AI](/blog/the-agent-never-finished/) actually lives, and it has
 nothing to do with capability.
 
 ## Why the default matters more than the setting

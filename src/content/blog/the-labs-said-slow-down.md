@@ -11,7 +11,7 @@ readingTime: 4
 featured: false
 ---
 
-On 12 September, Dario Amodei, chief executive of Anthropic, published an essay on his personal site called "We Must Pace the Frontier". He asked the companies building the most capable AI models to slow the rate at which those models improve, so that safety work can catch up.
+On 12 September, Dario Amodei, chief executive of Anthropic, published an essay on his personal site called "[We Must Pace the Frontier](https://darioamodei.com/post/we-must-pace-the-frontier)". He asked the companies building the most capable AI models to slow the rate at which those models improve, so that safety work can catch up.
 
 Within three days, the two governments with the most power to make that happen had both said no.
 
@@ -29,7 +29,7 @@ It is worth reading carefully for what it leaves out. There is nothing in it abo
 
 ## Who agreed, and who did not
 
-The other labs moved quickly. Sam Altman of OpenAI posted on X the same day that he agreed "we need to pace the frontier", and committed OpenAI to the same independent evaluator step. Elon Musk's reply was three words long: Dario is right.
+The other labs moved quickly. [Sam Altman](https://siliconangle.com/2026/09/13/sam-altman-and-elon-musk-back-dario-amodeis-call-to-slow-down-the-frontier-of-ai-development/) of OpenAI posted on X the same day that he agreed "we need to pace the frontier", and committed OpenAI to the same independent evaluator step. Elon Musk's reply was three words long: Dario is right.
 
 Then the governments answered. On 14 September, President Trump posted on Truth Social that fears of AI taking over the world were a hoax. The same day, China's foreign ministry said that fear-mongering and confrontation would only hamper sound global governance of AI. By 17 September, Mark Zuckerberg was reported to have ruled out a coordinated pause for Meta.
 
@@ -45,13 +45,13 @@ The second is that nobody with the authority to impose a slowdown is going to. B
 
 The third matters most. A decision to start with AI was never really a bet on where the frontier goes next. It is a decision about a problem your department already has, and whether a tool available today helps with it. The first pass over a contract. The routine monthly report. The search through a shared drive nobody has organised in years. None of those depends on the next model.
 
-Waiting is not free, either. Teams that hold back do not stop using AI. They use it on personal accounts, without guidance, on work nobody is reviewing. The choice was never between AI and no AI. It is between AI you have thought about and AI you have not.
+Waiting is not free, either. Teams that hold back do not stop using AI. They use it on [personal accounts](/blog/nearly-half-your-team-would-rather-not-tell-you/), without guidance, on work nobody is reviewing. The choice was never between AI and no AI. It is between AI you have thought about and AI you have not.
 
 ## The one thing that is new for a buyer
 
 There is one part of this a manager can use, and it has nothing to do with the policy argument.
 
-Two of the largest suppliers have now committed in public to letting independent evaluators work inside their companies. So whether a supplier has anyone outside its own staff checking what it builds has become a reasonable question to ask. It fits into any renewal or review conversation, and it needs no technical knowledge.
+Two of the largest [supplier](/blog/one-breach-reached-two-hundred-customers/)s have now committed in public to letting independent evaluators work inside their companies. So whether a supplier has anyone outside its own staff checking what it builds has become a reasonable question to ask. It fits into any renewal or review conversation, and it needs no technical knowledge.
 
 Ask it plainly. Does anyone outside your company evaluate your models before release, and can you tell us who? A named organisation is an answer. A description of the company's values is not.
 

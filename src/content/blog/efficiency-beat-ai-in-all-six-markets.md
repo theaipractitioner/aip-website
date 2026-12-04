@@ -22,7 +22,7 @@ AI in every one of the six countries, and AI is a minority priority in all of th
 
 ## What was actually measured
 
-The study is The Great Restructuring: ASEAN Consumer and Business Pulse Survey 2026, run by
+The study is [The Great Restructuring](https://en.antaranews.com/news/432613/new-asean-study-reveals-businesses-are-rethinking-hiring-and-investment-as-growth-priorities-shift): ASEAN Consumer and Business Pulse Survey 2026, run by
 Reeracoen Group with panel supplied by Rakuten Insight. It covers Indonesia, Malaysia, the
 Philippines, Singapore, Thailand and Vietnam, and was fielded in June 2026.
 
@@ -50,7 +50,7 @@ stage or a supplier's deck.
 
 The feeling that you have missed something is the most expensive emotion in this subject.
 
-It produces two bad decisions and they look opposite. The first is buying quickly to catch up,
+It produces two bad decisions and they look opposite. The first is [buying quickly to catch up](/blog/median-company-spends-11-95-a-year-per-person/),
 usually the thing that was demonstrated most recently, without a problem attached. The second is
 avoiding the subject entirely because the gap feels too large to close, which compounds quietly for
 a year.
@@ -75,7 +75,7 @@ growth and work-life balance as the leading reason to move.
 Read that from the employer's side. In one of these six markets, the technology is already a bigger
 driver of people leaving than money is.
 
-Not because they are being replaced. Because of what it means for what their job becomes, whether
+Not because they are being replaced. Because of what it means for [what their job becomes](/blog/legal-grew-108-times-engineering-grew-five/), whether
 their skills still count, and whether anyone has told them what the plan is.
 
 If your team is in Vietnam, that is a retention issue with a number attached and it is live now. If

@@ -19,7 +19,7 @@ The thing that failed was invisible to the people it failed on.
 
 ## How the study was built
 
-Ipsos ran it with Syracuse University's Newhouse School: 20 advertisements across 10 brands, tested
+Ipsos ran it with [Syracuse University](https://news.syr.edu/2026/05/18/newhouse-research-finds-ai-ads-fall-short-on-sales-impact/)'s Newhouse School: 20 advertisements across 10 brands, tested
 on 3,000 respondents in the United States. The brands are ordinary and recognisable. Cheerios,
 Chewy, Febreze, Fiat, H&M, Old Navy, Herbal Essences, Ray-Ban Meta, TurboTax and Visa.
 
@@ -76,7 +76,7 @@ attention even if you never commission an advertisement.
 
 The risk everybody prepares for is obviously bad output. Wrong facts, clumsy writing, an image with
 too many fingers. That risk is largely handled, because somebody notices. It is the failure mode
-every review process was built to catch.
+every [review process](/blog/people-take-bad-news-better-from-a-machine/) was built to catch.
 
 The risk nobody has a process for is output that looks good enough to approve.
 
@@ -85,7 +85,7 @@ judgement. That judgement is the instrument, and it is the only instrument in th
 3,000 people establishing that the instrument does not detect the problem, because the problem is not
 visible in the artefact. It shows up later, in whether the thing worked.
 
-Approval and effectiveness have come apart. Only one of them is observable in the meeting.
+[Approval and effectiveness](/blog/the-agent-never-finished/) have come apart. Only one of them is observable in the meeting.
 
 ## What that means in practice
 
@@ -124,7 +124,7 @@ Three things to be straight about before any of these numbers get repeated.
 The research is from 18 May 2026. The article that brought it back into view is from September. The
 findings are four months old and should be described that way rather than as new research.
 
-That article was written by Adam Peruta, one of the study's own authors, so the write-up and the
+That article was written by [Adam Peruta](https://hbr.org/2026/09/research-ai-generated-ads-perform-worse-than-human-made-ones-even-when-customers-cant-tell-them-apart), one of the study's own authors, so the write-up and the
 evidence come from the same place. It is a fair account, and it is not independent coverage.
 
 Ipsos is a commercial research firm, a co-author of the study, and the benchmark the advertisements

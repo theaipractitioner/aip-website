@@ -17,7 +17,7 @@ The problem is that AI makes work look finished before it is.
 
 ## The skills end
 
-In MIT Sloan Management Review on 14 September, three consultants describe what they call a capability mirage. Melissa Swift runs Anthrome Insight. Teryluz Andreu and Dolores Hernandez work at Axialent. Both firms sell advice on organisational culture, which is worth knowing as you read.
+In MIT Sloan Management Review on 14 September, three consultants describe what they call a [capability mirage](https://sloanreview.mit.edu/article/how-ai-creates-a-capability-mirage/). Melissa Swift runs Anthrome Insight. Teryluz Andreu and Dolores Hernandez work at Axialent. Both firms sell advice on organisational culture, which is worth knowing as you read.
 
 Their argument is simple. When anyone can produce polished work for routine tasks, the quality of the output stops telling you much about the skill of the person who produced it. Colleagues lose the ability to judge each other, trust weakens, and underlying capability can erode while the work still looks fine. AI, in their phrase, is less an improver of work than an amplifier.
 
@@ -29,7 +29,7 @@ It is still worth taking seriously, because it names a question managers will re
 
 ## The process end
 
-The second piece has stronger evidence. In Harvard Business Review on 16 September, researchers from Erasmus University and Vrije Universiteit Amsterdam, with a colleague at RTL Nederland, summarise a year spent inside RTL's creative department.
+The second piece has stronger evidence. In [Harvard Business Review on 16 September](https://hbr.org/2026/09/research-gen-ai-is-collapsing-creative-processes), researchers from Erasmus University and Vrije Universiteit Amsterdam, with a colleague at RTL Nederland, summarise a year spent inside RTL's creative department.
 
 They observed how staff used AI tools day to day, interviewed them, and analysed 207 AI-generated images along with the prompts and decisions around them. The peer-reviewed study appeared in Academy of Management Discoveries in the spring. So the research is not new this week, but the HBR piece brings it to a management audience.
 
@@ -45,7 +45,7 @@ A report that used to go from an analyst to a manager to a director now reaches 
 
 And the cost lands downstream, on whoever has to deliver what was promised.
 
-That is the connection between the two pieces. The consultants describe what polished output does to your view of people. The researchers describe what it does to your process. Both come from the same fact. The look of finished work used to be evidence that the work had been through a process. It is not any more.
+That is the connection between the two pieces. The consultants describe what polished output does to your view of people. The researchers describe what it does to your process. Both come from the same fact. [The look of finished work](/blog/the-reviewer-could-not-tell-it-still-sold-less/) used to be evidence that the work had been through a process. It is not any more.
 
 ## What to do before the first draft
 
@@ -57,7 +57,7 @@ Separate the look of the work from the judgement in it. When someone brings you 
 
 Make the review a conversation, not a form. A checklist that asks "has this been reviewed?" will be ticked. A ten-minute conversation in which someone explains the work to a colleague will surface the weak points, because explaining is where people find out what they do not understand.
 
-Keep some work done without the tool. Not as a test, and not everywhere. But if a skill matters to your team, somebody should still be using it often enough that you would notice if it faded.
+Keep some work done without the tool. Not as a test, and not everywhere. But if [a skill matters to your team](/blog/ford-hired-350-veteran-engineers-back/), somebody should still be using it often enough that you would notice if it faded.
 
 Warn the client, or the boss, early. A convincing draft invites commitment. Saying "this is a direction, not a design" at the start costs one sentence and can save a rebuild later.
 

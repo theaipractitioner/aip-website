@@ -27,7 +27,7 @@ sessions.
 ## The answer, in two parts
 
 OpenAI denied that its researchers or its agents had seen the work. Sebastien Bubeck of OpenAI, to
-Fortune:
+[Fortune](https://fortune.com/2026/09/08/openai-says-it-cracked-navier-stokes-math-grand-challenge-buckmaster-accusation-cheating-intimidation-tao-lament/):
 
 > "We did not use their prompts or proofs to prompt our models or direct our agents."
 
@@ -63,7 +63,7 @@ That is more concrete than any policy document a vendor publishes, and it is quo
 ## The clause may be covering the wrong thing
 
 There is a second idea worth holding alongside this, and it comes from a Harvard Business School
-lecturer, William Marks, writing in HBR the same week.
+lecturer, William Marks, [writing in HBR](https://hbr.org/2026/09/is-your-ai-training-the-competition) the same week.
 
 His argument is that the contract everybody signed addresses the wrong asset. Companies have spent
 years worrying about whether their data goes into someone else's training set, and have largely
@@ -98,7 +98,7 @@ question has never been put.
 ## What this is not
 
 This is not an argument for banning the tools. The two mathematicians used Codex for a year and did
-serious work with it, and Ford's problem last week was that it had too little institutional
+serious work with it, and [Ford's problem](/blog/ford-hired-350-veteran-engineers-back/) last week was that it had too little institutional
 knowledge in its systems rather than too much.
 
 It is not an accusation against OpenAI. The denial is clear and there is no evidence contradicting
@@ -111,7 +111,7 @@ and the useful part of this needs none of it.
 ## One more thing worth noting
 
 OpenAI's own announcement could not be read for this piece. openai.com has returned a 403 error to
-us for three weeks. Everything above comes from Fortune's reporting, from Simon Willison's write-up,
+us for three weeks. Everything above comes from Fortune's reporting, from [Simon Willison's write-up](https://simonwillison.net/2026/Sep/8/on-navier-stokes/),
 and from Buckmaster's own signed statement hosted at NYU.
 
 That is worth stating rather than hiding, and it is faintly relevant to the theme: the company at
