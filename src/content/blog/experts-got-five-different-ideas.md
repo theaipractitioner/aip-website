@@ -93,7 +93,7 @@ creativity of ideas, which is a reasonable proxy but not the same as an idea tha
 
 ## Why this is the reassuring half
 
-Yesterday I wrote about a widening gap between the organisations getting a lot from AI and the ones
+Yesterday I wrote about [a widening gap](/blog/legal-grew-108-times-engineering-grew-five/) between the organisations getting a lot from AI and the ones
 getting little, and about the discomfort of finding that early-career staff are further ahead than
 executives.
 
@@ -105,7 +105,7 @@ The tool did nothing much for people without it. It only became worth something 
 someone who knew the field well enough to recognise which of the unfamiliar options was worth
 pursuing.
 
-That is a real reversal of the fear. The common worry is that AI makes accumulated judgement worth
+That is a real reversal of the fear. The common worry is that AI makes [accumulated judgement](/blog/ai-skills-above-an-mba/) worth
 less. This research points the other way: the judgement is what turns the tool from a faster way to
 find the obvious answer into a way of finding a different one.
 

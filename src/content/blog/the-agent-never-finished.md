@@ -75,7 +75,7 @@ It cannot read the room, because there is no room. The only stopping condition i
 you gave it, and if you did not give it one, it does not have one.
 
 That is the whole mechanism. It is not mysterious and it is not a flaw in the model. It is a
-missing specification, and specifying when to stop is a management skill rather than a technical
+missing specification, and specifying when to stop is [a management skill](/blog/change-programme-not-software-rollout/) rather than a technical
 one.
 
 ## The fix takes about a minute

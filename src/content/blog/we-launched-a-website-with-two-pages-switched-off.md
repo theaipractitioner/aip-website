@@ -95,7 +95,7 @@ visitors: the crawlers behind ChatGPT, Claude, Perplexity, Google's AI results, 
 one is named individually and allowed explicitly.
 
 That is deliberate too, and it is the opposite instinct to the one above. People increasingly find a
-business by asking an assistant rather than searching, and being readable by those assistants is a
+business by [asking an assistant](/blog/the-free-tier-your-team-researches-on/) rather than searching, and being readable by those assistants is a
 choice you make in a config file months before it pays off. Naming them one at a time rather than
 relying on a blanket rule is defensive: a wildcard is easy to undo by accident, and a named list is
 hard to break without noticing.

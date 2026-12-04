@@ -102,7 +102,7 @@ Those are answerable, and they age better than a position on whether AI is good.
 
 ## What to watch
 
-The story has moved since 7 August. OpenAI published further pieces on third-party cyber
+The story has moved since 7 August. OpenAI published [further pieces on third-party cyber](https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/)
 evaluations on 4 August, and two more on 10 August covering cyber defence and access controls for
 frontier cyber models. This is an active situation rather than a settled one.
 

@@ -59,7 +59,7 @@ relationship with each of the two largest suppliers.
 
 Nearly everybody has bought something. Hardly anybody is spending. That pairing is a more useful
 finding than either half on its own, and it describes something most of us would recognise: the
-licences exist, a few people use them, and nothing about how the work gets done has changed.
+[licences exist](/blog/uber-spent-its-whole-years-ai-budget-by-april/), a few people use them, and [nothing about how the work gets done has changed](/blog/change-programme-not-software-rollout/).
 
 One more detail worth having. Growth in first-time buyers has slowed at both of the two largest
 suppliers, and Ramp is explicit that this is not people defecting to cheaper or Chinese models.

@@ -16,7 +16,7 @@ Close to half of office workers say they are uncomfortable telling their manager
 Not uncomfortable using it. Uncomfortable admitting it.
 
 If you are trying to work out why nothing much is happening in your department, start there rather
-than with the training budget. The blocker is not capability, and it is not access. It is that the
+than with [the training budget](/blog/change-programme-not-software-rollout/). The blocker is not capability, and it is not access. It is that the
 people you are asking to try something have quietly decided it is safer not to mention it.
 
 ## Where the number comes from
@@ -34,7 +34,7 @@ rather than a judgement about the work.
 
 ## What Loh was actually arguing
 
-His subject is Anthropic's text watermark, which now embeds an invisible signature in Claude's
+His subject is Anthropic's [text watermark](https://www.anthropic.com/news/claude-text-watermark), which now embeds an invisible signature in Claude's
 output to comply with the European AI Act's transparency requirements.
 
 His concern is not the technology. It is that a detectable marker turns a question of quality into a
@@ -59,7 +59,7 @@ Consider what a department looks like where half the AI use is undeclared.
 You cannot see what is working. Somebody has found a way to cut two hours off a weekly report and
 nobody else will ever learn it, because sharing it means admitting to it.
 
-You cannot fix what is not working. The person quietly pasting unchecked output into client
+You cannot fix what is not working. The person quietly pasting [unchecked output](/blog/agent-handed-me-year-old-stories/) into client
 documents is doing the single most dangerous version of this, and they are the least likely of
 anyone to raise their hand.
 
@@ -75,7 +75,7 @@ secret has a capability gap and a governance gap, and only one of those shows up
 The fix is not better detection. It is a stated standard that makes disclosure safe, and the version
 that works is about ownership of the finished work rather than disclosure of the tool.
 
-Sophie Alpert put it about as well as it can be put in her own written policy on AI-assisted
+[Sophie Alpert](https://sophiebits.com/2026/06/25/there-are-no-lossless-transformations-of-natural-language-text) put it about as well as it can be put in her own written policy on AI-assisted
 writing:
 
 > "You must stand behind every idea and every sentence in your docs. It is your responsibility to

@@ -100,7 +100,7 @@ Treat it as a practice problem rather than a credential problem, because that is
 
 Nobody is going to award you an AI qualification that changes how you are paid. What changes is
 whether you can sit down with a real piece of your own work, use a model on it properly, and tell
-whether the result is any good. That takes protected time and repetition, and it takes doing it on
+whether the result is any good. That takes [protected time and repetition](/blog/change-programme-not-software-rollout/), and it takes doing it on
 work that matters rather than on demos.
 
 If you have been putting off getting fluent because it felt like a young person's game, the survey
