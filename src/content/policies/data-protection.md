@@ -1,7 +1,7 @@
 ---
 title: "Data Protection Policy"
 policyId: "AIP-PS-003"
-version: "1.1"
+version: "1.2"
 effectiveDate: 4 December 2026
 nextReview: "8 December 2027, or sooner on material change"
 owner: "Tim Parkin, Director"
@@ -163,7 +163,7 @@ The register below is the confirmed production position as at the effective date
 
 **Not current systems.** Slack is a future possibility only and is not in use; it is not an AIP information asset and must not be treated as one until it is approved and added here. Perplexity and Grok are likewise not in production use; accounts may exist, but neither is an approved AI service (Section 11).
 
-**Linked governance records.** The AI Tool Register and the Digital Workers Register both exist and are in active use, and are treated as extensions of this register rather than duplicates of it. The AI Tool Register records the approval status and conditions attaching to each AI service; the Digital Workers Register records each configured agent or automation operating on AIP's behalf, including Hermes, which is operational. A digital worker with access to personal data is subject to the same approval, access-control and lifecycle requirements as a human user (Sections 11 to 13).
+**Linked governance records.** The AI Tool Register and the Digital Workers Register both exist and are in active use, and are treated as extensions of this register rather than duplicates of it. The AI Tool Register records the approval status and conditions attaching to each AI service; the Digital Workers Register records each configured agent or automation operating on AIP's behalf, including the Chief of Staff, which is operational. A digital worker with access to personal data is subject to the same approval, access-control and lifecycle requirements as a human user (Sections 11 to 13).
 
 When a system is retired, its entry is not deleted — it is marked retired, with disposition evidence retained for accountability.
 
@@ -393,7 +393,7 @@ As a sole-director business, Tim commits to staying current with UK GDPR and PEC
 
 ## 23. Related Policies
 
-This policy should be read alongside our Privacy Policy (AIP-PS-001) and Cookie Policy (AIP-PS-002) — see Section 1 for how the three relate — and our Terms of Business (AIP-PS-005), which carries the client-facing confidentiality and AI provisions. Our AI Usage & Governance Policy (AIP-PS-006) and Digital Workers Policy (AIP-PS-007), both published at Version 1.0, set out in more depth how AI tools and digital workers interact with personal data in client delivery.
+This policy should be read alongside our Privacy Policy (AIP-PS-001) and Cookie Policy (AIP-PS-002) — see Section 1 for how the three relate — and our Terms of Business (AIP-PS-005), which carries the client-facing confidentiality and AI provisions. Our AI Usage & Governance Policy (AIP-PS-006) and Digital Workers Policy (AIP-PS-007), both published on our website, set out in more depth how AI tools and digital workers interact with personal data in client delivery.
 
 ## 24. Changes to This Policy
 
@@ -419,6 +419,7 @@ This version is approved by Director approval. No external legal review has been
 | 0.4 | 18/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Introduced a staged website-launch versus trading-commencement distinction; removed the assumed hosting provider pending final selection; made consent evidence conditional; corrected a Terms of Business cross-reference. |
 | 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Published as Version 1.0, effective 1 September 2026. |
 | 1.1 | 4/Dec/2026 | Tim Parkin, Director | Approved | Systems register, booking and security statements updated. See Section 24.1. |
+| 1.2 | 4/Dec/2026 | Tim Parkin, Director | Approved | Chief of Staff replaces Hermes (Section 9); Tier 2 version numbers removed (Section 23). |
 
 ## 25. Policy Owner
 

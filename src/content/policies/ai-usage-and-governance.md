@@ -1,9 +1,9 @@
 ---
 title: "AI Usage & Governance Policy"
 policyId: "AIP-PS-006"
-version: "1.0"
-effectiveDate: 31 July 2026
-nextReview: "31 July 2027, or sooner on material change"
+version: "1.1"
+effectiveDate: 4 December 2026
+nextReview: "4 December 2027, or sooner on material change"
 owner: "Tim Parkin, Director"
 appliesTo: "All AIP personnel, contractors and associates using AI tools in connection with any AIP business activity, including client delivery, research, administration, marketing and business operations"
 summary: "How we use AI tools in our own work: which tools are approved, what client data may go near them, and who is accountable for the output."
@@ -33,7 +33,7 @@ This policy applies to:
 
 - Tim Parkin and any future employees of Groundframe Ltd;
 - Contractors, freelancers and associates engaged to deliver AIP work;
-- Any AI tool, model or AI-enabled feature used in connection with any AIP business activity, including client delivery, research, administration, marketing and business operations, including general-purpose assistants (for example Claude, ChatGPT, Gemini, Perplexity) and AI features embedded within other business software (for example Notion AI, AI features in office or CRM tools).
+- Any AI tool, model or AI-enabled feature used in connection with any AIP business activity, including client delivery, research, administration, marketing and business operations, including general-purpose assistants (for example Claude, ChatGPT, Gemini) and AI features embedded within other business software (for example Notion AI, AI features in office or CRM tools).
 
 It does not cover AI tools used by clients within their own organisations, which remain the client's responsibility, although AIP may advise clients on their own AI governance as part of its consultancy services.
 
@@ -41,7 +41,7 @@ It does not cover AI tools used by clients within their own organisations, which
 
 The following terms have the meanings set out below wherever they are used in this policy.
 
-- **AI Tool.** Any AI model, application or AI-enabled feature used by a human under their direct, session-by-session control to support their work, including general-purpose assistants (for example Claude, ChatGPT, Gemini, Perplexity) and AI features embedded within other business software.
+- **AI Tool.** Any AI model, application or AI-enabled feature used by a human under their direct, session-by-session control to support their work, including general-purpose assistants (for example Claude, ChatGPT, Gemini) and AI features embedded within other business software.
 - **AI-assisted.** Describes work to which an AI Tool has contributed — for example drafting, research or analysis — where a human has directed, reviewed and taken responsibility for the final output.
 - **AI-generated.** Describes content produced substantially or wholly by an AI Tool with limited human authorship, as distinct from AI-assisted content; see Section 10.
 - **Human Review.** The check a qualified human must carry out on AI-generated or AI-assisted content before it is relied upon, published or delivered, as required under Section 9.
@@ -52,16 +52,16 @@ The following terms have the meanings set out below wherever they are used in th
 
 - **Human accountability.** A human is always accountable for work AIP delivers, regardless of how much AI assistance was used in producing it. AI tools support AIP's judgement; they do not replace it.
 - **Proportionate transparency.** We are open with clients about our use of AI where it is material to the engagement or the deliverable, in line with Section 10.
-- **Data minimisation.** We give AI tools no more client or personal data than a task genuinely requires.
+- **Data minimisation.** We give AI tools no more information than a task genuinely requires.
 - **Verify before you rely.** AI-generated content is checked by a human before it is relied upon, published or sent to a client.
-- **Use the right tool for the sensitivity of the task.** Higher-sensitivity data requires a higher-trust tool and tier. See Section 8.
+- **No client information in AI services.** Identifiable, confidential or unpublished client information is never entered into any AI service. See Section 8.
 
 ## 7. Approved AI Tools and the Tool Register
 
 AIP maintains a working list of AI tools approved for use in AIP business. A tool must meet the following minimum bar before it is added to the list:
 
 - A published privacy policy and terms of service that AIP has reviewed;
-- An appropriate paid or organisational account wherever the tool will handle client-identifiable, confidential or commercially sensitive information. The applicable terms must provide suitable data protection, security and confidentiality controls and, where required, confirm that submitted content is not used to train the provider's general models;
+- An account tier whose terms provide suitable data protection, security and confidentiality controls for the intended use and, where AIP’s own commercially sensitive or unpublished material is involved, confirm that submitted content is not used to train the provider’s general models;
 - Multi-factor authentication support;
 - A clear basis for any international data transfer, consistent with the Data Protection Policy (AIP-PS-003).
 
@@ -71,12 +71,12 @@ AIP maintains a working list of AI tools approved for use in AIP business. A too
 
 ## 8. Client Data and Confidentiality
 
-AI tools must be treated as a third-party processor of any data placed into them. The following rules apply:
+AI tools must be treated as third-party services that receive whatever is placed into them. The following rules apply:
 
-- **No client-identifiable or confidential data** in free or consumer-tier AI tools. Only tools meeting the Section 7 bar may be used for anything beyond publicly available or fully anonymised information.
-- **Apply data minimisation, even to approved tools.** Only the minimum information necessary to complete the task should be entered into any AI tool, even where the tool has been approved for handling client data.
-- **Anonymise or generalise where possible.** Before entering client material into an AI tool, consider whether client names, identifying details or commercially sensitive figures can be removed or replaced without losing the value of the task.
-- **Check the client contract first.** Where a client engagement letter or NDA restricts the use of third-party tools or AI specifically, that contract takes precedence over this policy and must be followed.
+- **Client information stays out.** No identifiable, confidential or unpublished client information is entered into any AI service, whether approved or not, including AI features built into other software. There is no exception, and no client is asked to consent to one.
+- **What may be used.** AI use is limited to public information, synthetic or illustrative material, properly anonymised material, and AIP’s own non-client content. Even then, enter only what the task needs.
+- **Anonymise properly.** Material from a client may be used only once no client or individual can be identified from it and nothing confidential or unpublished remains. If that cannot be done, it is not entered.
+- **Check the client contract.** Any restriction in a Statement of Work, engagement letter or NDA applies in addition to the rules above, never in place of them.
 - **No training data for AIP's competitive material.** Do not input AIP's own commercially sensitive methodology, pricing or unpublished intellectual property into tools whose terms permit the vendor to use inputs for model training.
 
 This section operates alongside, and does not replace, the Privacy Policy (AIP-PS-001) and Data Protection Policy (AIP-PS-003).
@@ -88,7 +88,7 @@ AI-generated or AI-assisted content must always be reviewed by a human before it
 - Fact-check AI-generated claims, figures, citations and quotations before they appear in any client deliverable, proposal, or public content — AI models can produce plausible but incorrect statements (“hallucinations”).
 - AI output must never be the sole basis for advice that is legal, financial, regulatory, medical or safety-critical in nature. Such advice is either provided directly by a qualified human or clearly flagged to the client as requiring independent verification.
 - Code, data analysis, or calculations produced with AI assistance are tested or checked before being relied upon.
-- Where AI is used to summarise or analyse a client's own documents, the summary is checked against the source material before being presented as fact.
+- Where AI is used to summarise or analyse a client’s published or properly anonymised material (see Section 8), the summary is checked against the source material before being presented as fact.
 - Human review should also consider whether the output is appropriate for its intended audience, purpose and context, and whether it reflects AIP’s expected professional standards.
 - Human review must be undertaken by a person with appropriate competence, knowledge or authority for the subject matter being reviewed.
 
@@ -116,11 +116,11 @@ AI tools are subject to the same security expectations as any other business sys
 - AI tool accounts use a unique, strong password managed through a password manager — not a password reused from another service.
 - Browser extensions, plugins and third-party integrations connected to an AI tool are reviewed before installation, since they can widen the tool's access to AIP or client data.
 
-This section will be superseded by the Information Security Policy (AIP-PS-009) once adopted, which will set out AIP's wider security controls.
+An Information Security Policy is planned. Until it is adopted, this section applies.
 
 ## 13. Quality, Bias and Professional Judgement
 
-AI models can be confidently wrong, can reflect biases present in their training data, and can produce generic or superficial output if prompted poorly. AIP personnel remain professionally responsible for the quality, accuracy and fairness of any work product, however it was produced. Where AI is used to support advice on sensitive topics (for example, hiring, performance, or any topic touching on the protected characteristics set out in the Equality, Diversity & Inclusion Policy, AIP-PS-008), outputs are reviewed with particular care for bias before use.
+AI models can be confidently wrong, can reflect biases present in their training data, and can produce generic or superficial output if prompted poorly. AIP personnel remain professionally responsible for the quality, accuracy and fairness of any work product, however it was produced. Where AI is used to support advice on sensitive topics (for example, hiring, performance, or any topic touching on legally protected characteristics), outputs are reviewed with particular care for bias before use.
 
 ## 14. Relationship to the Digital Workers Policy
 
@@ -129,7 +129,7 @@ AIP distinguishes between two categories of AI use, governed by two separate pol
 | This policy (AI Usage & Governance, AIP-PS-006) | Digital Workers Policy (AIP-PS-007) |
 | --- | --- |
 | Governs AI used as a tool by a human, under that human's direct, session-by-session control. | Governs AI operating as a registered digital worker with an ongoing role, identity and delegated authority within AIP. |
-| Example: drafting a proposal with an AI assistant. | Example: Hermes, AIP's registered supervisory and governance worker. |
+| Example: drafting a proposal with an AI assistant. | Example: the Chief of Staff, AIP's registered supervisory and governance worker. |
 | No registration required. | Registration in the Digital Workers Register (DB01) is mandatory before deployment. |
 
 Where an AI tool moves from occasional assisted use towards an ongoing, named role with standing responsibilities, it should be assessed for registration as a Digital Worker under AIP-PS-007.
@@ -138,11 +138,11 @@ Where an AI tool moves from occasional assisted use towards an ongoing, named ro
 
 Any material AI-related incident, suspected incident or control failure — including but not limited to any suspected unauthorised disclosure, contractual breach or other material failure affecting client confidentiality, personal data, security or the integrity of AIP’s work — must be reported to Tim Parkin as soon as it is identified. This includes, in particular:
 
-- Client-identifiable or confidential data entered into an AI tool that did not meet the Section 7 or Section 8 bar;
+- Any identifiable, confidential or unpublished client information entered into an AI service;
 - An AI-generated error, fabrication or hallucination that reached a client before being caught;
 - Any suspected security incident involving an AI tool account or its connected data.
 
-Incidents will be handled in line with the breach-response approach in the Data Protection Policy (AIP-PS-003) and, once adopted, the Information Security Policy (AIP-PS-009).
+Incidents will be handled in line with the breach-response approach in the Data Protection Policy (AIP-PS-003).
 
 ## 16. Training and Awareness
 
@@ -155,7 +155,7 @@ As AIP grows beyond a sole-director operation, every person covered by Section 4
 
 ## 18. Controlled Exceptions
 
-Exceptions to this policy are expected to be exceptional and infrequent. Any temporary departure from the requirements of this policy must, wherever practicable, be approved in advance by Human Authority (currently the Director), documented with the reason, scope and duration of the exception, and reviewed once the exceptional circumstances have ended. Permanent changes to policy must be made only through the formal policy review and approval process.
+No exception may be made to the client information rule in Section 8. Other exceptions to this policy are expected to be exceptional and infrequent. Any temporary departure from the requirements of this policy must, wherever practicable, be approved in advance by Human Authority (currently the Director), documented with the reason, scope and duration of the exception, and reviewed once the exceptional circumstances have ended. Permanent changes to policy must be made only through the formal policy review and approval process.
 
 Where advance approval is genuinely impracticable, the record and review should be completed as soon as reasonably possible under AIP’s established governance arrangements.
 

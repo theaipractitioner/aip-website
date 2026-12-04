@@ -1,9 +1,9 @@
 ---
 title: "Digital Workers Policy"
 policyId: "AIP-PS-007"
-version: "1.0"
-effectiveDate: 31 July 2026
-nextReview: "31 July 2027, or sooner on material change"
+version: "1.1"
+effectiveDate: 4 December 2026
+nextReview: "4 December 2027, or sooner on material change"
 owner: "Tim Parkin, Director"
 appliesTo: "Every Digital Worker registered to operate within AIP, and every human who creates, supervises, reviews or retires one"
 summary: "How we govern AI that operates as a registered, semi-autonomous member of our workforce, rather than as a tool a human is driving."
@@ -29,7 +29,7 @@ The Director’s interpretation is an interim governance determination and does 
 
 ## 4. Scope
 
-This policy applies to every Digital Worker registered, or proposed for registration, within AIP's Digital Workers Register (DB01), and to every human who creates, owns, supervises, reviews, investigates an incident involving, or retires a Digital Worker. It applies irrespective of the underlying technology platform or AI provider used to implement a given worker.
+This policy applies to every Digital Worker registered, or proposed for registration, within AIP's Digital Workers Register (DB01), and to every human who creates, owns, supervises, reviews, investigates an incident involving, or retires a Digital Worker. It applies irrespective of the underlying technology platform or AI provider used to implement a given worker. The client information rule in Section 8 of the AI Usage & Governance Policy (AIP-PS-006) applies to every Digital Worker: no identifiable, confidential or unpublished client information is entered into a Digital Worker or the AI service it runs on.
 
 ## 5. Definitions
 
@@ -55,12 +55,12 @@ Where classification is unclear, the Director will determine whether the entity 
 
 | Entity | Classification |
 | --- | --- |
-| Hermes (supervisory and governance worker) | Worker |
+| Chief of Staff (supervisory and governance worker) | Worker |
 | Research Worker / Content Worker / Marketing Worker / Governance Worker | Worker |
 | Scheduled automation | Infrastructure |
 | Workflow | Infrastructure |
 | MCP connector | Infrastructure |
-| Claude Project / Perplexity Workspace / ChatGPT Project / Gemini Workspace | Infrastructure |
+| Claude Project / ChatGPT Project / Gemini Workspace | Infrastructure |
 
 ## 7. Relationship to the AI Usage & Governance Policy
 
@@ -107,7 +107,7 @@ Each Worker’s Governance Authority Level and Technical Permission Level must b
 - Every Operational Worker has an identified Supervisory Worker.
 - Every Supervisory Worker is subject to governance oversight by either a Governance Worker or Human Authority.
 - No Digital Worker may supervise Human Authority.
-- Hermes is AIP's primary coordination, supervisory and governance oversight worker, holding a dual classification as Supervisory Worker and Governance Worker — the highest Worker authority level below Human Authority. Hermes may coordinate, assign and review work and monitor governance compliance, but may not approve governance policy, approve expenditure, approve strategic direction, or create or retire Workers.
+- The Chief of Staff is AIP's primary coordination, supervisory and governance oversight worker, holding a dual classification as Supervisory Worker and Governance Worker — the highest Worker authority level below Human Authority. The Chief of Staff may coordinate, assign and review work and monitor governance compliance, but may not approve governance policy, approve expenditure, approve strategic direction, or create or retire Workers.
 
 ## 12. Registration and the Digital Workers Register
 
@@ -142,7 +142,7 @@ Human Authority may designate further categories of mandatory-approval activity 
 
 ## 15. Platform Neutrality
 
-A Worker's identity is permanent and is not defined by the technology platform it runs on. Migrating a Worker from one platform to another does not create a new Worker: the Worker ID, registration record, authority, ownership and governance history are unchanged, and only the platform attribute changes. AIP currently implements its Digital Workforce on the Hermes / Notion Workers platform; alternative agentic platforms are monitored through an ongoing Technology Watch process and reviewed annually, and migration will only be considered where there is a demonstrable governance, security, operational or strategic advantage.
+A Worker's identity is permanent and is not defined by the technology platform it runs on. Migrating a Worker from one platform to another does not create a new Worker: the Worker ID, registration record, authority, ownership and governance history are unchanged, and only the platform attribute changes. AIP currently implements its Digital Workforce on the OpenMausBot platform; alternative agentic platforms are monitored through an ongoing Technology Watch process and reviewed annually, and migration will only be considered where there is a demonstrable governance, security, operational or strategic advantage.
 
 ## 16. Review, Incidents and Retirement
 
@@ -160,7 +160,7 @@ A Worker's identity is permanent and is not defined by the technology platform i
 
 ## 18. Controlled Exceptions
 
-Exceptions to this policy are expected to be exceptional and infrequent. Any temporary departure from the requirements of this policy must, wherever practicable, be approved in advance by Human Authority (currently the Director), documented with the reason, scope and duration of the exception, and reviewed once the exceptional circumstances have ended. Permanent changes to policy must be made only through the formal policy review and approval process.
+No exception may be made to the client information rule referred to in Section 4. Other exceptions to this policy are expected to be exceptional and infrequent. Any temporary departure from the requirements of this policy must, wherever practicable, be approved in advance by Human Authority (currently the Director), documented with the reason, scope and duration of the exception, and reviewed once the exceptional circumstances have ended. Permanent changes to policy must be made only through the formal policy review and approval process.
 
 Where advance approval is genuinely impracticable, the record and review should be completed as soon as reasonably possible under AIP’s established governance arrangements.
 

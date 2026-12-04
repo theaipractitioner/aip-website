@@ -47,7 +47,7 @@ DOCS = [
     ),
     dict(
         slug="data-protection",
-        path=f"{T1}/AIP-PS-003-Data-Protection-Policy-v1.1.docx",
+        path=f"{T1}/AIP-PS-003-Data-Protection-Policy-v1.2.docx",
         group="legal",
         order=3,
         summary="How we handle personal data as a business: the standards we work "
@@ -69,7 +69,7 @@ DOCS = [
     ),
     dict(
         slug="ai-usage-and-governance",
-        path="Tier 2 - Strategic Differentiators/AIP-PS-006-AI-Usage-and-Governance-Policy-v1.0.docx",
+        path="Tier 2 - Strategic Differentiators/AIP-PS-006-AI-Usage-and-Governance-Policy-v1.1.docx",
         group="how-we-work",
         order=6,
         summary="How we use AI tools in our own work: which tools are approved, what "
@@ -77,7 +77,7 @@ DOCS = [
     ),
     dict(
         slug="digital-workers",
-        path="Tier 2 - Strategic Differentiators/AIP-PS-007-Digital-Workers-Policy-v1.0.docx",
+        path="Tier 2 - Strategic Differentiators/AIP-PS-007-Digital-Workers-Policy-v1.1.docx",
         group="how-we-work",
         order=7,
         summary="How we govern AI that operates as a registered, semi-autonomous member "
