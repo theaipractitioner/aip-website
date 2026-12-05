@@ -39,7 +39,7 @@ DOCS = [
     ),
     dict(
         slug="cookies",
-        path=f"{T1}/AIP-PS-002-Cookie-Policy-v1.1.docx",
+        path=f"{T1}/AIP-PS-002-Cookie-Policy-v1.2.docx",
         group="legal",
         order=2,
         summary="What this site stores on your device. It sets no cookies and "

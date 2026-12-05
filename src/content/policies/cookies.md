@@ -1,8 +1,8 @@
 ---
 title: "Cookie Policy"
 policyId: "AIP-PS-002"
-version: "1.1"
-effectiveDate: 4 December 2026
+version: "1.2"
+effectiveDate: 5 December 2026
 nextReview: "8 December 2027, or sooner on material change"
 owner: "Tim Parkin, Director"
 appliesTo: "theaipractitioner.ai and any cookies or similar technologies it uses"
@@ -82,7 +82,7 @@ So that nothing is described by omission, the following are **not** in use on th
 - CAPTCHA or bot-challenge technology
 - Local storage, session storage, web beacons and pixels
 
-The contact form is protected from automated spam by a hidden field that genuine visitors never see or fill in. It stores nothing on your device and reads nothing from it, which is why no consent applies to it — but we would rather mention it than have you discover an unexplained field in the page and wonder what it does.
+The contact form is protected from automated spam by automatic checks: a hidden field that genuine visitors never see or fill in, a check on how long the page was open before the form was sent, and checks on what was entered, such as certain links. None of these stores anything on your device. The timing check measures only the time between the page loading and you pressing send, and is used solely to block spam, which is why we do not ask for consent. If a message is rejected, the page asks you to email us instead.
 
 ## 7. External Services and Links
 
@@ -174,12 +174,11 @@ We may update this policy as our tools, services, or the law change. We distingu
 
 The version number and status shown in the document control table above reflect the current version. All changes, minor and material, are logged in the version history below.
 
-**14.1 What Changed at Version 1.1**
+**14.1 What Changed at Version 1.2**
 
-Version 1.1 updates this document to match the systems now in use. The changes were:
+Version 1.2 updates the description of the contact form’s spam protection. The changes were:
 
-- Booking updated: the account has moved from the Cal.eu environment to Cal.com.
-- Typefaces are now served from our own site; the Google Fonts entries are removed.
+- Section 6 now describes the timing and content checks added to the contact form, in addition to the hidden field.
 
 This version is approved by Director approval. No external legal review has been carried out.
 
@@ -193,6 +192,7 @@ This version is approved by Director approval. No external legal review has been
 | 0.4 | 18/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Reverted the technology table to placeholder wording pending final hosting and analytics selection; made consent logging conditional; strengthened the publication-readiness gate. |
 | 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Published as Version 1.0, effective 1 September 2026. |
 | 1.1 | 4/Dec/2026 | Tim Parkin, Director | Approved | Booking and typeface statements updated. See Section 14.1. |
+| 1.2 | 5/Dec/2026 | Tim Parkin, Director | Approved | Contact form spam checks described. See Section 14.1. |
 
 ## 15. Cookie-Related Complaints
 
