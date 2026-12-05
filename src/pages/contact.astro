@@ -237,6 +237,8 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
   const form = document.getElementById("contact-form");
   const status = document.getElementById("form-status");
   const button = form?.querySelector('button[type="submit"]');
+  // Time taken to fill the form, a spam check. Nothing is stored.
+  const loadedAt = performance.now();
 
   const show = (msg, ok) => {
     status.innerHTML = msg;
@@ -280,7 +282,10 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify(data),
+        body: JSON.stringify({
+          ...data,
+          elapsed: Math.round(performance.now() - loadedAt),
+        }),
       });
       if (!res.ok) throw new Error(String(res.status));
       form.reset();

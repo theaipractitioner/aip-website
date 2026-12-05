@@ -88,6 +88,35 @@ const notion = (env: Env, body: unknown) =>
     body: JSON.stringify(body),
   });
 
+/* Spam checks (December 2026). The honeypot alone was being walked
+   past. No third party, cookie or storage is involved. A rejected sender
+   is told to email instead, so a real person caught by mistake is not
+   lost. Returns the reason, for the log, or null. */
+const MIN_FILL_MS = 3000;
+const spamReason = (
+  elapsed: unknown,
+  name: string,
+  email: string,
+  organisation: string,
+  message: string
+) => {
+  // Set by the page script. Bots that post straight to this URL omit it.
+  const ms = Number(elapsed);
+  if (!Number.isFinite(ms) || ms < MIN_FILL_MS) return "too_fast_or_no_script";
+  const all = `${name}\n${organisation}\n${message}`;
+  if (/\b(t\.me|wa\.me|telegram\.me|bit\.ly|tinyurl\.com)\//i.test(all)) {
+    return "messaging_or_short_link";
+  }
+  if ((all.match(/https?:\/\/|www\./gi) ?? []).length > 2) return "many_links";
+  if (/https?:\/\/|www\./i.test(name)) return "link_in_name";
+  if (/^no[._-]?reply/i.test(email)) return "noreply_address";
+  // One word run together, "RobertGeoke", with a very short message.
+  if (/^[A-Z][a-z]+[A-Z][a-z]+$/.test(name) && message.length < 80) {
+    return "joined_name_short_message";
+  }
+  return null;
+};
+
 /** Plain-text notification. Never throws: the enquiry is already saved. */
 const notify = async (
   env: Env,
@@ -173,6 +202,12 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) {
     return reply({ ok: false, error: "invalid_email" }, 400);
+  }
+
+  const spam = spamReason(data.elapsed, name, email, organisation, message);
+  if (spam) {
+    console.log("contact: rejected as spam", spam);
+    return reply({ ok: false, error: "rejected" }, 400);
   }
 
   /* DB01 Organisation is a RELATION to DB02, so a typed-in company name
