@@ -89,7 +89,7 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
               <label
                 for="name"
                 class="font-body font-medium text-[13px] uppercase tracking-[0.06em] text-aip-navy"
-                >Name</label
+                >Full name <span class="normal-case tracking-normal font-light text-aip-grey">(first and last)</span></label
               >
               <input
                 id="name"
@@ -100,7 +100,7 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
                 autocomplete="name"
                 class="font-body text-[16px] text-aip-grey bg-aip-white border border-aip-cloud rounded-md px-4 py-3"
               />
-              <p id="err-name" class="hidden font-body text-[14px] text-aip-amber">Please enter your name.</p>
+              <p id="err-name" class="hidden font-body text-[14px] text-aip-amber">Please enter your full name.</p>
             </div>
 
             <div class="flex flex-col gap-2">
