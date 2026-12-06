@@ -1,8 +1,8 @@
 ---
-title: "A tool your team pays for loses its model supplier on 12 November"
+title: "A tool your team pays for almost lost its model supplier"
 publishDate: 2026-11-05
 updatedDate: 2026-12-06
-excerpt: "OpenAI says it will end Cursor's access to its models on 12 November. The lesson is not about coding tools. Do you know whose model sits under each AI tool you pay for?"
+excerpt: "OpenAI planned to end Cursor's access to its models on 12 November, then agreed new terms. The lesson is not about coding tools. Do you know whose model sits under each AI tool you pay for?"
 category: "AI Basics"
 heroImage: ../../assets/blog/model-supplier-change.png
 heroImageAlt: "A black two-pin plug half pulled out of a white wall socket."
