@@ -1,6 +1,7 @@
 ---
 title: "It solved ten problems maths had not moved in a decade. Its maker cannot clear it on cyber."
 publishDate: 2026-08-19
+updatedDate: 2026-12-06
 excerpt: "The same model, in the same fortnight, produced the most impressive and the most concerning results the field has seen. That is not a contradiction."
 category: "Professional Practice"
 heroImage: ../../assets/blog/astra-maths-and-cyber.png
@@ -10,6 +11,8 @@ tags: ["frontier-models", "safety", "research"]
 readingTime: 4
 featured: false
 ---
+
+**Update, 6 December 2026:** on 1 September OpenAI said it now believes Astra meets the Critical cyber threshold under its Preparedness Framework, the first model it has placed at that level. It judged the safeguards sufficient for release, with its most advanced cyber capabilities limited at first to a group of testers ([OpenAI, "Path to Astra"](https://openai.com/index/path-to-astra/)). [The New Stack reported on 3 December](https://thenewstack.io/openai-spacex-grok-build/) that Astra is now offered in Grok Build under a new OpenAI and SpaceX agreement. These are OpenAI's own assessments, and we have not seen independent confirmation.
 
 On 1 August, OpenAI published solutions to ten open problems in mathematics and theoretical
 computer science. Every one had seen no progress on its main result for at least a decade. The
