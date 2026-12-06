@@ -1,6 +1,7 @@
 ---
 title: "AS Watson says it doubled throughput with the same workforce"
 publishDate: 2026-12-02
+author: "Tim Parkin"
 excerpt: "The retailer reports big gains at its distribution centres. The figures are its own, unaudited, and much of the change is robotics. Here is how to read a claim like this."
 category: "Case Study"
 heroImage: ../../assets/blog/as-watson-same-workforce.png
@@ -35,7 +36,7 @@ That distinction matters when the story reaches your leadership team. "AS Watson
 
 Nobody outside the company, on the evidence available. TNGlobal states that the figures are company-supplied and have not been independently audited.
 
-No cost is disclosed, and no method for measuring the gains. The article gives no period or starting figure for the throughput result or the faster transfer task.
+No cost is disclosed, and no method for measuring the gains. The article gives no starting figure for the throughput result, and no period for it or for the faster transfer task.
 
 None of this shows the claims are wrong. It means you cannot yet say how large the effect is, how long it took or what it cost to get there.
 
@@ -88,4 +89,6 @@ Measure the whole job, including checking and rework. A task that is finished so
 
 Keep the claim, keep its owner's name attached, and keep your six questions beside it.
 
-*Source: TNGlobal, ["AS Watson expands AI and robotics across retail supply chain"](https://technode.global/2026/11/23/as-watson-ai-robotics-retail-supply-chain/), 23 November 2026. All operational figures are company-supplied and, as TNGlobal notes, not independently audited.*
+## Sources
+
+- [TNGlobal, "AS Watson expands AI and robotics across retail supply chain", 23 November 2026](https://technode.global/2026/11/23/as-watson-ai-robotics-retail-supply-chain/). All operational figures are company-supplied and, as TNGlobal notes, not independently audited.

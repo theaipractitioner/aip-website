@@ -1,6 +1,7 @@
 ---
 title: "\"She is not resistant to AI. She is worn out by it.\""
 publishDate: 2026-12-04
+author: "Tim Parkin"
 excerpt: "What looks like resistance to AI may be fatigue. Two MIT SMR authors say disruption no longer settles, and offer three practices that move the load off individuals."
 category: "Professional Practice"
 heroImage: ../../assets/blog/worn-out-not-resistant.png
@@ -90,4 +91,6 @@ Before you decide that someone is resisting, ask which change they are still abs
 
 If that list is long, another launch will probably add to it. Choosing what stays still for a while is a management decision, and it is yours to make.
 
-*Source: Rory McDonald and Will Drover, "[When AI Disruption Never Ends](https://sloanreview.mit.edu/article/when-ai-disruption-never-ends/)", MIT Sloan Management Review, 10 September 2026.*
+## Sources
+
+- [Rory McDonald and Will Drover, "When AI Disruption Never Ends", MIT Sloan Management Review, 10 September 2026](https://sloanreview.mit.edu/article/when-ai-disruption-never-ends/).
