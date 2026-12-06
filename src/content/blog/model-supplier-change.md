@@ -1,6 +1,7 @@
 ---
 title: "A tool your team pays for loses its model supplier on 12 November"
 publishDate: 2026-11-05
+updatedDate: 2026-12-06
 excerpt: "OpenAI says it will end Cursor's access to its models on 12 November. The lesson is not about coding tools. Do you know whose model sits under each AI tool you pay for?"
 category: "AI Basics"
 heroImage: ../../assets/blog/model-supplier-change.png
@@ -10,6 +11,8 @@ tags: ["supplier-risk", "ai-tools", "governance"]
 readingTime: 4
 featured: false
 ---
+
+**Update, 6 December 2026:** the 12 November cut-off did not take effect. OpenAI extended the date, and on 2 December it said it had agreed new terms with SpaceX that keep its models, including Astra, available in Cursor, which SpaceX has now folded into its Grok Build brand. [The New Stack reports](https://thenewstack.io/openai-spacex-grok-build/) that the cost changed instead: non-Grok models are no longer included in paid plans and are charged at standard API rates. The terms of the agreement have not been published, and the lesson below still stands.
 
 A tool your team pays for can lose its own supplier because of a dispute between two other companies. Nobody asks your opinion, and you may get about ten weeks' notice.
 
