@@ -1,6 +1,8 @@
 ---
 title: "Four habits of leaders who get comfortable with AI, none of them technical"
+seoTitle: "Four non-technical habits of leaders comfortable with AI"
 publishDate: 2026-12-01
+author: "Tim Parkin"
 excerpt: "You do not need a technical background to lead well with AI. An MIT SMR column points to four habits: learn in several ways, talk to people, practise by hand and keep your balance."
 category: "Professional Practice"
 heroImage: ../../assets/blog/four-habits-tech-savvy-leaders.png
@@ -88,4 +90,6 @@ Nor will they make anyone a technical expert. For security, data protection or s
 
 The narrower claim is the encouraging one. Feeling behind is not proof that you lack the background. It may only mean you have not yet built a routine, and a routine is something you can choose.
 
-*Source: Melissa Swift, ["Four Habits of Tech-Savvy Leaders"](https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/), MIT Sloan Management Review, 24 November 2026.*
+## Sources
+
+- [Melissa Swift, "Four Habits of Tech-Savvy Leaders", MIT Sloan Management Review, 24 November 2026](https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/).

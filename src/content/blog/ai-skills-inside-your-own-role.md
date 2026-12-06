@@ -1,6 +1,8 @@
 ---
 title: "54% of Singapore professionals surveyed are learning AI skills, says Robert Walters"
+seoTitle: "54% of Singapore professionals surveyed are learning AI"
 publishDate: 2026-12-03
+author: "Tim Parkin"
 excerpt: "A recruiter's survey reports that more than half are learning AI skills. The useful question for a manager is whether that learning reaches the work your own team does each week."
 category: "AI Basics"
 heroImage: ../../assets/blog/ai-skills-inside-your-own-role.png
@@ -35,7 +37,7 @@ The findings cover Singapore. If you work elsewhere, use them as a prompt to ask
 
 The same applies to marketing, HR, procurement and operations. Your existing knowledge tells you when an answer is wrong. A general course cannot give anyone that.
 
-TNGlobal's report adds that employers are looking at demonstrated capability and practical experience, as well as formal qualifications. It also describes demand for people who turn technology into business results, such as change managers.
+TNGlobal's report adds that employers are putting demonstrated capability and practical experience ahead of academic qualifications. It also describes demand for people who turn technology into business results, such as change managers.
 
 That is encouraging for experienced people. The ability to explain a tool's limits to colleagues is built on years of doing the work.
 
@@ -90,4 +92,6 @@ Ask what the person has tried on their own work, rather than which course they h
 
 More than half of those surveyed say they are learning. Your part is to give that learning somewhere to go.
 
-*Source: TNGlobal, ["AI reshapes Singapore job market as employers prioritize skills, productivity in 2027: survey"](https://technode.global/2026/11/23/ai-reshapes-singapore-job-market-as-employers-prioritize-skills-productivity-in-2027-survey/), 23 November 2026, reporting Robert Walters' 2027 Salary Survey (original not read).*
+## Sources
+
+- [TNGlobal, "AI reshapes Singapore job market as employers prioritize skills, productivity in 2027 - survey", 23 November 2026](https://technode.global/2026/11/23/ai-reshapes-singapore-job-market-as-employers-prioritize-skills-productivity-in-2027-survey/), reporting Robert Walters' 2027 Salary Survey (original not read).

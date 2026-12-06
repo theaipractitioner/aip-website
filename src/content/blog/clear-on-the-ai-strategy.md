@@ -1,6 +1,8 @@
 ---
 title: "Only 20% of Asia Pacific employees are clear on the AI strategy, says BCG"
+seoTitle: "Only 20% of APAC employees are clear on AI strategy: BCG"
 publishDate: 2026-11-30
+author: "Tim Parkin"
 excerpt: "BCG surveyed 6,349 employees. Staff who know the AI plan and their part in it report far more impact than tool access alone delivers. A department head can act on that before buying anything."
 category: "Professional Practice"
 heroImage: ../../assets/blog/clear-on-the-ai-strategy.png
@@ -88,4 +90,7 @@ Review the page after a month. Cross out anything that turned out to be wrong, a
 
 Start with the page. It costs an hour, needs no budget, and shows you quickly whether your team shares one picture of the plan.
 
-*Sources: Boston Consulting Group, ["For Asia-Pacific, Strategic Clarity Is the Key to Value"](https://www.bcg.com/press/24november2026-asia-pacific-strategic-clarity-key-value-ai), press release, 24 November 2026 (full report not read). [TNGlobal coverage](https://technode.global/2026/11/25/only-20-pct-of-apac-employees-have-strong-strategic-clarity-on-ai-survey/), 25 November 2026.*
+## Sources
+
+- [Boston Consulting Group, "For Asia-Pacific, Strategic Clarity Is the Key to Value", press release, 24 November 2026](https://www.bcg.com/press/24november2026-asia-pacific-strategic-clarity-key-value-ai). Full report not read.
+- [TNGlobal, coverage of the BCG survey, 25 November 2026](https://technode.global/2026/11/25/only-20-pct-of-apac-employees-have-strong-strategic-clarity-on-ai-survey/).
