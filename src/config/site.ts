@@ -108,6 +108,12 @@ export const SOCIAL_PROFILES = [
 export const LINKEDIN_URL = SOCIAL_PROFILES[0].url;
 export const CONTACT_EMAIL = "info@theaipractitioner.ai";
 
+/* Cloudflare Turnstile site key for the contact form. Public by design; the
+   matching secret is TURNSTILE_SECRET_KEY in Cloudflare Pages. Empty means no
+   widget. Set this and deploy BEFORE adding the secret, or the form will
+   reject everyone. See DEPLOYMENT.md §1. */
+export const TURNSTILE_SITE_KEY: string = "";
+
 export const LOCATION = {
   city: "Siem Reap",
   country: "Cambodia",
