@@ -8,6 +8,7 @@ import {
   LINKEDIN_URL,
   LOCATION,
   TRADING_NAME,
+  TURNSTILE_SITE_KEY,
   booking,
 } from "../config/site";
 
@@ -159,6 +160,14 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
               <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
             </div>
 
+            {/* Turnstile adds a hidden cf-turnstile-response input, which the
+                script below sends with the rest of the form. */}
+            {
+              TURNSTILE_SITE_KEY && (
+                <div class="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} data-size="flexible" />
+              )
+            }
+
             <div>
               <Button variant="primary" type="submit" class="w-full sm:w-auto">
                 Send message
@@ -233,6 +242,12 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
   </section>
 </BaseLayout>
 
+{
+  TURNSTILE_SITE_KEY && (
+    <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer />
+  )
+}
+
 <script is:inline define:vars={{ CONTACT_EMAIL }}>
   const form = document.getElementById("contact-form");
   const status = document.getElementById("form-status");
@@ -275,6 +290,13 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
       return;
     }
 
+    // The widget is there but has not issued a token yet, or was blocked.
+    if (form.querySelector(".cf-turnstile") && !data["cf-turnstile-response"]) {
+      show(`The security check has not finished. Please wait a moment and send again, or email
+        <a class="underline" href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`, false);
+      return;
+    }
+
     button.disabled = true;
     button.textContent = "Sending…";
 
@@ -293,6 +315,8 @@ const privacyPolicy = await getPolicyById("AIP-PS-001");
       button.textContent = "Sent";
     } catch {
       show(fallback, false);
+      // A token works once, so a retry needs a new one.
+      window.turnstile?.reset();
       button.disabled = false;
       button.textContent = "Send message";
     }

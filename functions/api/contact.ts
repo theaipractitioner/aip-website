@@ -28,6 +28,11 @@
 /*    NOTIFY_FROM      Sender on the verified domain, default          */
 /*                     "AIP website <enquiries@theaipractitioner.ai>"  */
 /*                                                                     */
+/*    TURNSTILE_SECRET_KEY  Turnstile secret, as a Secret. Once set,  */
+/*                     every enquiry needs a valid token. Without it  */
+/*                     there is no Turnstile check. Set the site key  */
+/*                     in src/config/site.ts first.                   */
+/*                                                                     */
 /*  REQUIRED environment variable, set in the Cloudflare Pages         */
 /*  dashboard under Settings → Environment variables. Never commit it. */
 /*                                                                     */
@@ -46,6 +51,7 @@ interface Env {
   RESEND_API_KEY?: string;
   NOTIFY_TO?: string;
   NOTIFY_FROM?: string;
+  TURNSTILE_SECRET_KEY?: string;
   NOTION_CONTACTS_DB_ID?: string;
   NOTION_INTERACTIONS_DB_ID?: string;
 }
@@ -115,6 +121,26 @@ const spamReason = (
     return "joined_name_short_message";
   }
   return null;
+};
+
+/** Asks Cloudflare whether the widget's token is genuine and unused. Fails
+    closed: the page then tells the sender to email instead. */
+const turnstilePassed = async (secret: string, token: string, ip: string | null) => {
+  if (!token || token.length > 2048) return false;
+  try {
+    const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+      method: "POST",
+      body: new URLSearchParams({ secret, response: token, ...(ip && { remoteip: ip }) }),
+    });
+    const outcome = (await res.json()) as { success?: boolean; "error-codes"?: string[] };
+    if (outcome.success !== true) {
+      console.log("contact: turnstile refused", outcome["error-codes"]);
+    }
+    return outcome.success === true;
+  } catch (err) {
+    console.error("contact: turnstile check threw", err);
+    return false;
+  }
 };
 
 /** Plain-text notification. Never throws: the enquiry is already saved. */
@@ -207,6 +233,18 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   const spam = spamReason(data.elapsed, name, email, organisation, message);
   if (spam) {
     console.log("contact: rejected as spam", spam);
+    return reply({ ok: false, error: "rejected" }, 400);
+  }
+
+  // Last of the checks, so a token is only spent on an otherwise good enquiry.
+  if (
+    env.TURNSTILE_SECRET_KEY &&
+    !(await turnstilePassed(
+      env.TURNSTILE_SECRET_KEY,
+      String(data["cf-turnstile-response"] ?? ""),
+      request.headers.get("CF-Connecting-IP")
+    ))
+  ) {
     return reply({ ok: false, error: "rejected" }, 400);
   }
 

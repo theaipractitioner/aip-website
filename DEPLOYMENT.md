@@ -39,6 +39,21 @@ enquiry reaches the CRM.
    - Without this Notion returns **404**, not 403, which reads like a wrong
      database id and sends you looking in the wrong place
 
+### Turnstile (spam check)
+
+Order matters. The secret without the site key rejects every enquiry.
+
+1. Cloudflare dashboard → Turnstile → Add widget. Mode **Managed**, hostname
+   `theaipractitioner.ai`, pre-clearance off.
+2. Put the **site key** in `TURNSTILE_SITE_KEY` in `src/config/site.ts` and deploy.
+3. Check the widget shows on `/contact/`.
+4. Add the **secret key** to Pages as `TURNSTILE_SECRET_KEY`, type Secret,
+   Production only, then redeploy.
+5. Send one test enquiry and check it arrives.
+
+Preview and `pages.dev` addresses are not in the widget's hostnames, so the form
+does not send from them. To turn the check off, delete the secret and redeploy.
+
 ### What the function writes
 
 Verified against the live schema on 6 August 2026 — all property names, types
@@ -251,6 +266,7 @@ command: setting it to `astro build` would silently skip every check in
 | Name | Where | Secret | Required for |
 |---|---|---|---|
 | `NOTION_TOKEN` | Cloudflare Pages | Yes | Contact form |
+| `TURNSTILE_SECRET_KEY` | Cloudflare Pages | Yes | Spam check on the contact form (set the site key first) |
 | `RESEND_API_KEY` | Cloudflare Pages | Yes | Enquiry notification email to info@ (no key, no email) |
 | `NOTIFY_TO` / `NOTIFY_FROM` | Cloudflare Pages | No | Override recipient / sender |
 | `NOTION_CONTACTS_DB_ID` | Cloudflare Pages | No | Optional override; defaults to DB01 |
