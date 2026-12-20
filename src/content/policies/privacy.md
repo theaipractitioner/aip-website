@@ -1,8 +1,8 @@
 ---
 title: "Privacy Policy"
 policyId: "AIP-PS-001"
-version: "1.1"
-effectiveDate: 4 December 2026
+version: "1.2"
+effectiveDate: 20 December 2026
 nextReview: "8 December 2027, or sooner on material change"
 owner: "Tim Parkin, Director"
 appliesTo: "theaipractitioner.ai and all personal data processed in the course of AIP's business"
@@ -63,6 +63,7 @@ We collect the following categories of personal data. Some of this data is requi
 | Category | Examples | Source |
 | --- | --- | --- |
 | Enquiry / contact form | Name, organisation, email address and message content | Provided directly by you |
+| Contact form security check | IP address, browser and device signals, and connection characteristics | Collected automatically by Cloudflare Turnstile on the contact page |
 | Client engagement data | Name, contact details, role, organisation, and information shared during a consulting engagement | Provided directly by you or your organisation |
 | Booking data | Name, email address, and the meeting details you give when booking a session through our external booking page | Provided directly by you |
 | Billing and transaction data | Invoice details, payment records, bank or payment-provider references | Provided directly by you, or generated through Xero or Stripe |
@@ -115,6 +116,7 @@ Where we rely on legitimate interests as our lawful basis in the table below, we
 | Understanding and improving website performance using cookieless, aggregated analytics | Legitimate interests — running and improving our own website, with no tracking of individuals |
 | Business development, such as identifying and approaching prospective corporate clients | Legitimate interests — AIP's interest in growing the business, balanced against your interests |
 | Preventing fraud and maintaining security | Legitimate interests |
+| Protecting the contact form from automated spam | Legitimate interests — keeping the form usable and our systems secure |
 
 Where we rely on legitimate interests, our specific interest is stated in the table above. Where we rely on consent, that consent is sought separately and specifically for the purpose described, and you can withdraw it at any time by contacting us — this does not affect the lawfulness of processing carried out before withdrawal.
 
@@ -136,6 +138,8 @@ Some personal data is required for us to provide our services, and we cannot pro
 ## 9. Automated Decision-Making and Profiling
 
 AIP does not make solely automated decisions about individuals — that is, decisions made without meaningful human involvement — that produce legal effects or similarly significantly affect you.
+
+The contact form has automated spam checks, including Cloudflare Turnstile, which can stop a message being sent. This does not produce a legal or similarly significant effect: you can always email us at info@theaipractitioner.ai instead.
 
 Where AI tools are used in our service delivery, as described in Section 10, they support our work under meaningful human oversight; a person remains responsible for reviewing outputs and for decisions that affect you. If this position changes in future — for example, if we introduce a tool that makes automated decisions with legal or similarly significant effect — we will review and update this policy, and identify the additional rights that would apply, before that use begins.
 
@@ -162,7 +166,9 @@ Because of that restriction, AI providers do not receive identifiable client per
 
 **Booking.** Our booking page is provided by Cal.com and is hosted on Cal.com's own domain. It is linked from our website, not embedded within it. When you follow that link you are on Cal.com's site, and Cal.com's own privacy and cookie practices apply there.
 
-**No cookie banner.** There is no cookie banner on theaipractitioner.ai. That is not an oversight: a production verification of the live site found no consent-requiring storage or tracking technology in use — no advertising pixels, no social embeds, no marketing tags, no CAPTCHA and no embedded booking widget. If we ever deploy a technology that requires consent, we will update this policy and our Cookie Policy and put a compliant consent mechanism in place **before** it goes live. Full detail is in our companion Cookie Policy (AIP-PS-002).
+**Contact form security.** The contact page uses Cloudflare Turnstile to block automated spam. Cloudflare processes signals from your browser for us, as our processor, to decide whether a visitor is a person. It also uses those signals to improve its bot detection, and for that purpose it is a controller in its own right under its Turnstile Privacy Addendum (https://www.cloudflare.com/turnstile-privacy-policy/).
+
+**No cookie banner.** There is no cookie banner on theaipractitioner.ai. That is not an oversight: a production verification of the live site found no consent-requiring storage or tracking technology in use — no advertising pixels, no social embeds, no marketing tags, and no embedded booking widget. If we ever deploy a technology that requires consent, we will update this policy and our Cookie Policy and put a compliant consent mechanism in place **before** it goes live. Full detail is in our companion Cookie Policy (AIP-PS-002).
 
 ## 12. Who We Share Your Data With, and International Transfers
 
@@ -170,7 +176,7 @@ We share personal data only with the recipients below, and only to the extent ne
 
 | Recipient | What they do for us | Where processed and transfer basis |
 | --- | --- | --- |
-| Cloudflare, Inc. | Website hosting, content delivery, DNS and security; the /api/contact endpoint that receives enquiry submissions; Cloudflare Web Analytics | United States, over a global network with UK and EU points of presence. Transfers outside the UK are covered by the UK International Data Transfer Addendum to the EU Standard Contractual Clauses. |
+| Cloudflare, Inc. | Website hosting, content delivery, DNS and security; the /api/contact endpoint that receives enquiry submissions; Cloudflare Web Analytics; Turnstile security check on the contact form | United States, over a global network with UK and EU points of presence. Transfers outside the UK are covered by the UK International Data Transfer Addendum to the EU Standard Contractual Clauses. |
 | Notion Labs, Inc. | Our CRM and knowledge system, and the destination record created for each contact-form submission and client engagement | United States. Covered by the UK Addendum to the EU Standard Contractual Clauses. |
 | Namecheap, Inc. (Private Email) | Business email, including receiving the notification of a new enquiry. Namecheap also administers our domain | United States. Namecheap states that international transfers are made subject to appropriate standard contractual clauses. |
 | Resend (Plus Five Five, Inc.) | Sends us the email notification of a new enquiry | United States. Covered by the UK Addendum to the EU Standard Contractual Clauses. |
@@ -291,15 +297,12 @@ We distinguish between material and minor changes. A material change is one that
 
 Tim Parkin, Director, also owns AIP's internal Policy Evidence and Source Register, which records the supporting evidence, dates and references — for example ICO registration and processor terms — behind the commitments made in this policy and our other Tier 1 policies.
 
-**22.1 What Changed at Version 1.1**
+**22.1 What Changed at Version 1.2**
 
-Version 1.1 updates this document to match the systems now in use. The changes were:
+Version 1.2 adds a security check to the contact form. The changes were:
 
-- Booking updated: the account has moved from the Cal.eu environment to Cal.com.
-- Email and enquiry notifications updated: Namecheap Private Email, Resend and Apple iCloud replace Google Workspace.
-- Typefaces are now served from our own site, so Google Fonts is no longer a recipient.
-- Multi-factor authentication statement updated.
-- Wording on processor terms made more precise.
+- Cloudflare Turnstile added to the contact form to block automated spam.
+- Cloudflare’s own use of the signals, to improve its bot detection, described.
 
 This version is approved by Director approval. No external legal review has been carried out.
 
@@ -313,6 +316,7 @@ This version is approved by Director approval. No external legal review has been
 | 0.4 | 18/Jul/2026 | Tim Parkin, Director | Revised Working Draft | Reviewed with no structural or content changes required; confirmed ready to progress to Version 1.0 once the publication gates were satisfied. |
 | 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Published as Version 1.0, effective 1 September 2026. |
 | 1.1 | 4/Dec/2026 | Tim Parkin, Director | Approved | Booking, email, font, security and processor-terms statements updated. See Section 22.1. |
+| 1.2 | 20/Dec/2026 | Tim Parkin, Director | Approved | Cloudflare Turnstile added to the contact form. See Section 22.1. |
 
 **22.3 Privacy Governance Metrics**
 

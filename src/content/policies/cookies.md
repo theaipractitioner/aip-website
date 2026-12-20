@@ -1,8 +1,8 @@
 ---
 title: "Cookie Policy"
 policyId: "AIP-PS-002"
-version: "1.2"
-effectiveDate: 5 December 2026
+version: "1.3"
+effectiveDate: 20 December 2026
 nextReview: "8 December 2027, or sooner on material change"
 owner: "Tim Parkin, Director"
 appliesTo: "theaipractitioner.ai and any cookies or similar technologies it uses"
@@ -15,7 +15,7 @@ order: 2
 
 This Cookie Policy explains how Groundframe Ltd t/a The AI Practitioner (“AIP”, “we”, “us”, “our”) uses cookies and similar technologies on theaipractitioner.ai, and the choices available to you. It should be read together with our Privacy Policy (AIP-PS-001), which explains how we handle personal data more broadly.
 
-It is a short policy, because there is not much to describe. theaipractitioner.ai is a straightforward website: it has no accounts, no cart, no saved preferences, no advertising, no marketing tags and no embedded third-party widgets. This policy is written to comply with the UK Privacy and Electronic Communications Regulations (PECR) and UK GDPR, and it is deliberately conditional about the future — if we introduce a technology that changes the position described here, Section 9 sets out what we will do before that happens.
+It is a short policy, because there is not much to describe. theaipractitioner.ai is a straightforward website: it has no accounts, no cart, no saved preferences, no advertising and no marketing tags. It has one embedded third-party component: a security check on the contact form (see Section 6). This policy is written to comply with the UK Privacy and Electronic Communications Regulations (PECR) and UK GDPR, and it is deliberately conditional about the future — if we introduce a technology that changes the position described here, Section 9 sets out what we will do before that happens.
 
 ## 2. We Do Not Use Cookies for Advertising or Tracking
 
@@ -65,6 +65,7 @@ The table below reflects the technologies confirmed on the live site by the prod
 | Hosting, CDN and security | Cloudflare, Inc. | Serves the site and protects it from attack and abuse | No cookie is set in the current configuration | No — strictly necessary in any event |
 | Web fonts (Fraunces, Plus Jakarta Sans) | AIP (self-hosted) | Serves the site’s typefaces from our own site | No | No |
 | Contact form | AIP, via the Cloudflare /api/contact endpoint | Receives your enquiry and passes it to our systems | No cookie is set | No |
+| Cloudflare Turnstile (contact page only) | Cloudflare, Inc. | Checks that the contact form is being used by a person, not an automated program | We set no cookie. The check runs in your browser and reads technical information from it | No — strictly necessary to protect a form you have asked to use |
 
 Because no technology in the table stores or reads anything on your device that requires consent, there is nothing here for you to accept or reject. Section 8 explains why there is no cookie banner, and Section 10 explains why “cookieless” does not mean “no data is processed”.
 
@@ -79,10 +80,10 @@ So that nothing is described by omission, the following are **not** in use on th
 - Social media embeds, share widgets and tracking buttons
 - A newsletter sign-up form or email marketing service — AIP does not operate a mailing list
 - An embedded booking widget — booking is a link out to a third-party page, see Section 7.1
-- CAPTCHA or bot-challenge technology
-- Local storage, session storage, web beacons and pixels
+- CAPTCHA puzzles, or bot-challenge technology other than Cloudflare Turnstile on the contact page
+- Local storage, session storage, web beacons or pixels set by AIP
 
-The contact form is protected from automated spam by automatic checks: a hidden field that genuine visitors never see or fill in, a check on how long the page was open before the form was sent, and checks on what was entered, such as certain links. None of these stores anything on your device. The timing check measures only the time between the page loading and you pressing send, and is used solely to block spam, which is why we do not ask for consent. If a message is rejected, the page asks you to email us instead.
+The contact form is protected from automated spam in two ways. First, our own checks: a hidden field that genuine visitors never see, a check on how long the page was open before the form was sent, and checks on what was entered, such as certain links. These store nothing on your device. Second, Cloudflare Turnstile, which starts when the contact page loads. It runs checks in your browser and uses signals such as your IP address, browser details and connection characteristics to tell people from automated programs. Cloudflare states that it does not access what you type into the form. We use it with “pre-clearance” switched off, so it issues a one-time token and not a clearance cookie. Both are used solely for security, which is why we do not ask for consent. If a message is rejected, the page asks you to email us instead.
 
 ## 7. External Services and Links
 
@@ -101,6 +102,7 @@ Our typefaces are served from our own site. Loading a page sends no request to a
 For full detail, the relevant providers' own policies are:
 
 - Cloudflare — [cloudflare.com/privacypolicy](https://www.cloudflare.com/privacypolicy/)
+- Cloudflare Turnstile — cloudflare.com/turnstile-privacy-policy
 - Cal.com — [cal.com/privacy](https://cal.com/privacy)
 
 ## 8. Why There Is No Cookie Banner
@@ -174,11 +176,11 @@ We may update this policy as our tools, services, or the law change. We distingu
 
 The version number and status shown in the document control table above reflect the current version. All changes, minor and material, are logged in the version history below.
 
-**14.1 What Changed at Version 1.2**
+**14.1 What Changed at Version 1.3**
 
-Version 1.2 updates the description of the contact form’s spam protection. The changes were:
+Version 1.3 adds a security check to the contact form. The changes were:
 
-- Section 6 now describes the timing and content checks added to the contact form, in addition to the hidden field.
+- Cloudflare Turnstile added to the contact page, and the related statements in Sections 1, 6 and 7.3 updated.
 
 This version is approved by Director approval. No external legal review has been carried out.
 
@@ -193,6 +195,7 @@ This version is approved by Director approval. No external legal review has been
 | 1.0 | 31/Aug/2026 | Tim Parkin, Director | Approved | Published as Version 1.0, effective 1 September 2026. |
 | 1.1 | 4/Dec/2026 | Tim Parkin, Director | Approved | Booking and typeface statements updated. See Section 14.1. |
 | 1.2 | 5/Dec/2026 | Tim Parkin, Director | Approved | Contact form spam checks described. See Section 14.1. |
+| 1.3 | 20/Dec/2026 | Tim Parkin, Director | Approved | Cloudflare Turnstile added to the contact form. See Section 14.1. |
 
 ## 15. Cookie-Related Complaints
 
